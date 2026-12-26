@@ -43,8 +43,8 @@ def test_no_programmer_words():
 
 
 def test_order_and_left_out():
-    r = rec(f"<p>Call 0484 257 5622 or +44 1767 316422</p><p>Fax: 0484 257 5633</p>{LONG}", more=[("https://acmepumps.in/contact", "contact", "<title>Contact</title><p>0484 257 5611 sales@acmepumps.in priya.nair@acmepumps.in</p>")])
-    assert [p["value"] for p in r["phones"]][0] == "+914842575611" and [p["value"] for p in r["phones"]][-1] == "+441767316422"
+    r = rec(f"<p>Call 0484 257 5622 or +44 1767 200001</p><p>Fax: 0484 257 5633</p>{LONG}", more=[("https://acmepumps.in/contact", "contact", "<title>Contact</title><p>0484 257 5611 sales@acmepumps.in priya.nair@acmepumps.in</p>")])
+    assert [p["value"] for p in r["phones"]][0] == "+914842575611" and [p["value"] for p in r["phones"]][-1] == "+441767200001"
     assert r["emails"][0]["value"] == "sales@acmepumps.in" and r["emails"][1]["type"] == "personal_name"
     assert {"value": "+914842575633", "why": "a fax number", "url": "https://acmepumps.in/"} in r["left_out"]
 
@@ -53,17 +53,17 @@ def test_an_address_that_belongs_to_somebody_else():
     r = rec("فروشگاه لباس زنانه تهران " * 60 + "info@acmepumps.in", "مزون", {**C, "l0_phones": []})        # an expired address that another shop bought
     assert r["level"] == "L0" and "Persian or Arabic" in r["why_level"] and not r["phones"] + r["emails"]
     assert rec("पानी के पंप बनाते हैं " * 60 + "0484 257 5611", "Acme Pumps")["level"] == "L2"                              # Hindi in India is normal
-    r = rec("WEBSITE NOTICE. The website is currently unavailable. The domain and hosting services have reached their renewal stage. <a href='tel:+919916400001'>Call Us</a>", "Website Temporarily Unavailable")
+    r = rec("WEBSITE NOTICE. The website is currently unavailable. The domain and hosting services have reached their renewal stage. <a href='tel:+919922200031'>Call Us</a>", "Website Temporarily Unavailable")
     assert r["level"] == "L0" and not r["phones"]
 
 
 def test_a_page_about_the_company_on_another_website():
-    c = {"key": "designweek.in", "name": "Nitin Kohli Home", "country": "IN", "website": "https://designweek.in/content/nitin-kohli-home-delhi/", "l0_phones": ["9811098110"]}
+    c = {"key": "designpaper.in", "name": "Arun Rao Home", "country": "IN", "website": "https://designpaper.in/content/arun-rao-home-delhi/", "l0_phones": ["9922200022"]}
     def on(url, body, name="Design Week"):
-        head = f'<title>Nitin Kohli Home opens in Delhi</title><meta property="og:site_name" content="{name}">'
+        head = f'<title>Arun Rao Home opens in Delhi</title><meta property="og:site_name" content="{name}">'
         return build((c, [(url, url, "home", 1.0, "text/html", zlib.compress(f"{head}<body>{body}</body>".encode()))], {"ok": 1}))
-    r = on(c["website"], LONG + "subscriptions@designweek.in")
-    assert r["level"] == "L0" and "somebody else's website (designweek.in)" in r["why_level"] and not r["emails"]
-    assert on(c["website"], LONG + "Call 98110 98110")["level"] == "L2"                                       # its own listed phone is there
-    assert on("https://designweek.in/", LONG + "info@designweek.in")["level"] == "L2"                         # its front page, not one article
-    assert on(c["website"], LONG + "info@designweek.in", "Nitin Kohli Home")["level"] == "L2"                 # the site carries its name
+    r = on(c["website"], LONG + "subscriptions@designpaper.in")
+    assert r["level"] == "L0" and "somebody else's website (designpaper.in)" in r["why_level"] and not r["emails"]
+    assert on(c["website"], LONG + "Call 99222 00022")["level"] == "L2"                                       # its own listed phone is there
+    assert on("https://designpaper.in/", LONG + "info@designpaper.in")["level"] == "L2"                         # its front page, not one article
+    assert on(c["website"], LONG + "info@designpaper.in", "Arun Rao Home")["level"] == "L2"                 # the site carries its name

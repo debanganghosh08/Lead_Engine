@@ -198,16 +198,21 @@ def fields(objs):
     keep = [p for p in keep if not re.search(r"((^|\.)(\w*_)?[iI]ds?$|\w[a-z]Ids?$|logo|banner|image|icon|avatar|short_?id|hash|undefined)", p)] or keep   # our own columns, not the site's keys
     keep.sort(key=lambda p: (0 if re.fullmatch(r"(name|title|company_?name|text|label)", p, re.I) else 1 if re.search(r"(^|\.)(name|title|\w*url|slug)$", p, re.I) else 2))
     keep = [p for p in keep if not re.search(r"(blurhash|css|theme|tracking|seo|thumbnail|width|height|created_?by|updated_?by)", p, re.I)][:30]
-    out = {}
-    for p in keep:
-        parts = [x for x in p.replace("[]", "").split(".")]
-        n = snake(parts[-1])
-        if n in out or (n in ("name", "title", "id", "url", "value", "label") and len(parts) > 1):
-            n = snake("_".join(parts[-2:]))
-        while n in out:
+    return named(keep)
+
+
+def named(keep):
+    """["end_date", "festival.end_date"] -> {"end_date": .., "festival_end_date": ..}"""
+    names, last = {}, lambda p: snake(p.replace("[]", "").split(".")[-1])
+    for p in sorted(keep, key=lambda p: p.count(".")):                       # the row's own fields choose first
+        parts, n = p.replace("[]", "").split("."), last(p)
+        twice = sum(last(x) == n for x in keep) > 1
+        if len(parts) > 1 and (twice or n in ("name", "title", "id", "url", "value", "label") or re.search(r"(^|_)(date|dt|at|on|time|deadline|start|end)$", n)):
+            n = snake("_".join(parts if twice else parts[-2:]))              # a parent's date never stands under the plain name
+        while n in names:
             n += "_2"
-        out[n] = p
-    return out
+        names[n] = p
+    return {n: p for p in keep for n in names if names[n] == p}
 
 
 def numbers(o, pre=""):

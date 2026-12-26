@@ -78,3 +78,11 @@ def test_calls_with_a_key_are_never_sent(url, body, sent):
     w = Watch(Tab(), Fetch(), N(final_url="https://x.example/", body=b"", headers={}), print)
     asyncio.run(w.answer({"requestId": "1", "resourceType": "XHR", "request": {"url": url, "method": "POST" if body else "GET", "headers": {}, "postData": body}}))
     assert bool(asked) == sent and bool(blocked) != sent
+
+
+def test_a_parents_date_is_named_after_the_parent():
+    """unstop.com: the festival's end date stood under `end_regn_dt`, the hackathon's own under a longer name."""
+    from lead_engine.adapters.learn import named
+    got = named(["title", "festival.name", "festival.start_date", "festival.regn.end_dt", "end_date", "festival.end_date", "regn.end_dt", "regn.min_team"])
+    assert got == {"title": "title", "festival_name": "festival.name", "festival_start_date": "festival.start_date", "festival_regn_end_dt": "festival.regn.end_dt",
+                   "end_date": "end_date", "festival_end_date": "festival.end_date", "regn_end_dt": "regn.end_dt", "min_team": "regn.min_team"}

@@ -13,6 +13,7 @@ from dataclasses import dataclass, field
 from email.utils import parsedate_to_datetime
 
 from ..fetch.guard import host_of, owner_domain
+from .india import india_rule
 
 NAMES = {"greenhouse": "Greenhouse", "lever": "Lever", "ashby": "Ashby", "workable": "Workable", "personio": "Personio", "teamtailor": "Teamtailor",
          "recruitee": "Recruitee", "zoho": "Zoho Recruit", "workday": "Workday", "smartrecruiters": "SmartRecruiters", "keka": "Keka", "freshteam": "Freshteam",
@@ -171,6 +172,11 @@ def lever(r, slug):
     return rows, None, cut and not nxt, nxt
 
 
+def _shown_elsewhere(shown, a):
+    """d-Matrix shows "Santa Clara" and has Bangalore in the postal address of the same job: the shown place counts, the address is not used."""
+    return bool(a.get("addressLocality") and shown and india_rule("", [a.get("addressCountry")]) and not india_rule(shown) and not re.search(r"remote|anywhere|multiple|hybrid", shown, re.I))
+
+
 def ashby(r, slug):
     xs, _, cut = _load(r, "jobs")
     rows = []
@@ -181,6 +187,8 @@ def ashby(r, slug):
         more = x.get("secondaryLocations") or []
         sub = [((s.get("address") or {}).get("postalAddress") or s.get("address") or {}) for s in more if isinstance(s, dict)]
         loc = _join(x.get("location"), *(s.get("location") for s in more if isinstance(s, dict)), sep="; ")
+        if _shown_elsewhere(_t(x.get("location")), a):
+            a = {}
         rows.append(dict(id=x["id"], title=_t(x.get("title")), location=_t(loc, 500), city=_t(a.get("addressLocality")), country=_t(a.get("addressCountry")),
                          countries=[a.get("addressCountry"), *(s.get("addressCountry") for s in sub if isinstance(s, dict))], url=x.get("jobUrl"),
                          posted_at=_date(x.get("publishedAt")), remote=_remote(x.get("isRemote"), x.get("workplaceType"), text=loc), department=_t(x.get("department"))))

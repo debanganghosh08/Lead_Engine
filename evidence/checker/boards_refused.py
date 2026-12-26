@@ -14,3 +14,7 @@ for ats in ("workable", "recruitee", "keka", "zoho", "greenhouse", "ashby", "lev
         n["status equal"] += q[0] == http; n["within 60 s"] += abs((q[3] or q[2]) - at) < 60; size[st].append(q[1] or 0); last = max(last, q[2])
         if q[0] != http: odd.append((slug, feed, st, http, q[0]))
     print(f"\n{ats}: {len(rows)} clear |", dict(n), "| last asked", T(last)); [print("   ", k, len(v), "bytes min/median/max", min(v), int(S.median(v)), max(v)) for k, v in size.items()]; print("    odd:", odd[:3])
+# does workable say "empty" more often towards its refusal? (that would smell of throttling)
+w = b.execute("select state,lead,checked_at from board where ats='workable' and state in ('open','empty','gone') order by checked_at").fetchall()
+print("\nworkable, from first to last answer, in eighths: share empty", [round(sum(x[0] == "empty" for x in w[i:i+100]) / len(w[i:i+100]), 2) for i in range(0, 800, 100)], T(w[0][2]), T(w[-1][2]))
+print("by source of the name", collections.Counter((x[1][:30], x[0]) for x in w)); print("sum of clear answers with own request", b.execute("select count(*) from board where state in ('open','empty','gone')").fetchone())

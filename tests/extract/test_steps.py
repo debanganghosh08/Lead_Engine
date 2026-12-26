@@ -186,7 +186,7 @@ def test_paragraphs_and_bullets_are_text():
 
 
 def test_a_profile_keeps_its_facts_beside_the_text():
-    b = html(f"<h1>Abel Castings</h1><dl><div><dt>Website:</dt><dd>https://abel.example.com/</dd></div><div><dt>Email:</dt><dd><a href='mailto:office@abel.example.com'>office@abel.example.com</a></dd></div><div><dt>Phone:</dt><dd>+41 22 362 39 04</dd></div></dl>" + "".join(f"<p>{LONG}{LONG}</p>" for _ in range(6)))
+    b = html(f"<h1>Abel Castings</h1><dl><div><dt>Website:</dt><dd>https://abel.example.com/</dd></div><div><dt>Email:</dt><dd><a href='mailto:office@abel.example.com'>office@abel.example.com</a></dd></div><div><dt>Phone:</dt><dd>+41 22 555 00 01</dd></div></dl>" + "".join(f"<p>{LONG}{LONG}</p>" for _ in range(6)))
     r = extract_page(reply(b, "https://site.example.in/directory/abel"))
     assert len(r.rows) == 1 and r.rows[0]["email"] == "office@abel.example.com" and r.rows[0]["phone"].startswith("+41") and "matters to people" in r.rows[0]["text"]
 
@@ -227,7 +227,7 @@ def test_zero_dates_and_double_escapes():
 
 
 def test_a_list_below_about_us_is_not_the_contact_page():
-    b = html("<h1>Our members</h1>" + firms() + "<p>Call us: <a href='tel:+442073233770'>020 7323 3770</a></p>")
+    b = html("<h1>Our members</h1>" + firms() + "<p>Call us: <a href='tel:+442072000001'>020 7200 0001</a></p>")
     assert len(extract_page(reply(b, "https://trade.example.co.uk/about-us/our-members/")).rows) == 12
 
 

@@ -31,7 +31,7 @@ def _back(lines, i, first, exact=False):
     if up is not None and up < i - 1 and all(len(x) < 90 and not STOP.search(x) for x in lines[up + 1:i]):
         head = LABEL.sub("", lines[up]).strip()                             # all that stands between the word "Address" and the postcode
         return [x for x in (head, *lines[up + 1:i]) if x.strip()] + out
-    if exact and not re.search(r"\d|,", first[:-8]):                          # "Unit D, Chiltern Centre / Asheridge Road / Chesham / HP5 2PY": one part on each line
+    if exact and not re.search(r"\d|,", first[:-8]):                          # "Unit 1, Rose Centre / High Road / Anytown / postcode": one part on each line
         j, got = i - 1, []
         while j >= 0 and len(got) < 7 and lines[j].strip() and len(lines[j].split()) <= 7 and len(lines[j]) < 60 and not STOP.search(lines[j]) and not LABEL.match(lines[j]):
             if FIRM.search(lines[j]):

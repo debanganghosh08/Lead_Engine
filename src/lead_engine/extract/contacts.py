@@ -108,7 +108,7 @@ def email_type(e, own_domain=None):
             any(flat[:i] in ROLE and fits(flat[i:]) or fits(flat[:i]) and flat[i:] in ROLE for i in range(2, len(flat) - 1)):
         return "role"                                                       # sales, sales.uk, uksales, referralsupport; not md.imran or john.sales
     if brand and any(flat[:i] in brand and flat[i:] in brand for i in range(4, len(flat) - 3)):
-        return "brand"                                                      # penralltbooks@gmail.com of penralltgallerybookshop
+        return "brand"                                                      # rosebooks@ of rosegallerybookshop
     if brand and len(flat) >= 4 and (flat in brand or brand in flat or all(len(w) > 3 and w in brand or w in AREA or len(w) == 2 for w in words)):
         return "brand"
     if any(map(TRADE.fullmatch, words)) or TRADE.search(flat) and not re.fullmatch(r"[a-z]+[._][a-z]+", local):                                                  # roseclinickochi@gmail.com belongs to a clinic, not to a person
@@ -219,15 +219,15 @@ def guess_region(url, html, listed=None):
     valid = lambda x, r: pn.is_valid_number_for_region(pn.parse(x, r), r)     # noqa: E731
     dial = r"(?<![\d+(.-])%s(?![\d.-]|\s?%%)"
     votes["US"] += 2 * min(2, sum(valid(x, "US") for x in set(re.findall(dial % r"\(?(?:[2-5]\d\d|8(?:00|33|44|55|66|77|88))\)?[-. ]\d{3}[-. ]\d{4}", html)[:20])))
-    for x in list(dict.fromkeys(re.findall(r"(?<![\d+(.-])\([2-9]\d\d\) ?\d{3}-\d{4}(?![\d.-])", html)))[:2]:       # (613) 728-6946 is written like that in North America only
+    for x in list(dict.fromkeys(re.findall(r"(?<![\d+(.-])\([2-9]\d\d\) ?\d{3}-\d{4}(?![\d.-])", html)))[:2]:       # (613) 555-0146 is written like that in North America only
         n = pn.parse(x, "US")
         if pn.is_valid_number(n):
             votes[pn.region_code_for_number(n) or "US"] += 2
-    if not votes["IN"] and listed != "IN":                                    # 712-579-1322; in India a mobile number can look like that
+    if not votes["IN"] and listed != "IN":                                    # 712-555-0122; in India a mobile number can look like that
         votes["US"] += 2 * min(1, sum(valid(x, "US") for x in set(re.findall(dial % r"[6-9]\d\d-\d{3}-\d{4}", html)[:20])))
     home = {"GB": 0, "IN": 0}
     for x in set(re.findall(dial % r"\(?0\d{2,4}\)?[- ]\d{3,4}[- ]?\d{3,4}", html)[:30] + re.findall(dial % r"[6-9]\d{4} ?\d{5}", html)[:30]):
-        a, b = valid(x, "GB"), valid(x, "IN")                                 # 020 2544 2311 rings in Pune only, 020 7946 1234 in London only
+        a, b = valid(x, "GB"), valid(x, "IN")                                 # 020 2555 0011 rings in Pune only, 020 7946 1234 in London only
         if a != b:
             home["GB" if a else "IN"] += 1
     for k, n in home.items():
@@ -469,7 +469,7 @@ def read(html, url, region=None):
         return clean(text[max(0, i - 60):i].replace("\n", " "))[-45:]
 
     for m in EMAIL.finditer(text):
-        if re.match(r"\.\.|…", text[m.end():m.end() + 2]):                   # "enquiries@abhi.org..." is an address cut short
+        if re.match(r"\.\.|…", text[m.end():m.end() + 2]):                   # "enquiries@acme.example..." is an address cut short
             continue
         if _credit(text[max(0, m.start() - 110):m.start()], m.start() > tail):
             if clean_email(m.group(0)):

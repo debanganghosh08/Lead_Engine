@@ -22,6 +22,9 @@ evidence/graph/run3/companies.csv
 evidence/graph/run3/handcheck_sample.txt
 evidence/match/pairs100.csv
 evidence/match/plant_*.csv
+evidence/checker/a_private_*
+# rows read from other people's pages, with names in them
+evidence/checker/t11/
 evidence/checker/a_t10_pairs.txt
 evidence/checker/t11_scores.md
 evidence/checker/ten_urls.md

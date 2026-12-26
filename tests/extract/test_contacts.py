@@ -45,8 +45,8 @@ def test_no_role_inside_a_name(e):
 
 def test_brand():
     assert email_type("acmepumps.kochi@gmail.com", "acmepumps.in") == "brand"
-    assert email_type("roseclinickochi@gmail.com", "drsunny.com") == "brand"
-    assert email_type("kavithasuresh@gmail.com", "drsunny.com") == "personal_name"
+    assert email_type("roseclinickochi@gmail.com", "kochiteeth.example") == "brand"
+    assert email_type("kavithasuresh@gmail.com", "kochiteeth.example") == "personal_name"
 
 
 # --- microdata -------------------------------------------------------------------------------------------------------------
@@ -69,7 +69,7 @@ def test_microdata_of_a_person_or_another_company_is_not_taken():
 
 
 # --- not a phone, not theirs ---------------------------------------------------------------------------------------------------
-@pytest.mark.parametrize("t", ["GSTIN 9876501234", "GST No: 9876501234", "Order No. 9876501234", "Rs. 9876501234", "&#8377;9876501234/-", "Reg. No 9876501234", "VAT: NL 822 576 466 B01", "P.IVA e C.F. 02410140244",
+@pytest.mark.parametrize("t", ["GSTIN 9876501234", "GST No: 9876501234", "Order No. 9876501234", "Rs. 9876501234", "&#8377;9876501234/-", "Reg. No 9876501234", "VAT: NL 000 000 001 B01", "P.IVA e C.F. 00000010001",
                                "ISBN 9876501234", "Latitude 9.98765012 34", "2019-2024 1234 5678", "SKU: 9876501234"])
 def test_numbers_that_are_no_phones(t):
     assert phones(f"<p>{t}</p>") == {}
@@ -91,21 +91,21 @@ def test_phone_and_fax_in_one_line_stays():
 
 
 def test_maker_of_the_website():
-    b = """<p>Call 0484 257 5611</p><footer><p>&copy; 2026 Acme Pumps</p><p>Designed by <a href="https://pixelshop.in">Pixel Shop</a> <a href="tel:+919847012377">+91 98470 12377</a> hello@pixelshop.in</p></footer>"""
+    b = """<p>Call 0484 257 5611</p><footer><p>&copy; 2026 Acme Pumps</p><p>Designed by <a href="https://pixelshop.in">Pixel Shop</a> <a href="tel:+919922200012">+91 99222 00012</a> hello@pixelshop.in</p></footer>"""
     assert set(phones(b)) == {"+914842575611"} and emails(b) == {}
-    assert "maker of the website" in dropped(b)["+919847012377"]
+    assert "maker of the website" in dropped(b)["+919922200012"]
 
 
 def test_neighbour_of_a_foreign_address():
-    b = """<p>info@acmepumps.in 0484 257 5611</p><p>Insurance: Ravi Everard, 0484 242 7788, ravi.k@everardcover.in</p>"""
+    b = """<p>info@acmepumps.in 0484 257 5611</p><p>Insurance: Ravi Example, 0484 200 0077, ravi.k@madeupcover.in</p>"""
     assert set(phones(b)) == {"+914842575611"} and set(emails(b)) == {"info@acmepumps.in"}
 
 
 def test_page_that_lists_its_agents():
-    agents = "".join(f"<p>{n} Tel: +31 342 455 6{i}5 Email: sales@{n.lower()}.net</p>" for i, n in enumerate(("Mobaline", "Serpacor", "Dartronix")))
-    b = f"<p>sales@acmepumps.co.uk 01767 316422</p><h2>Agents</h2>{agents}"
+    agents = "".join(f"<p>{n} Tel: +31 20 555 00{i}5 Email: sales@{n.lower()}.net</p>" for i, n in enumerate(("Agentone", "Agenttwo", "Agentthree")))
+    b = f"<p>sales@acmepumps.co.uk 01767 200001</p><h2>Agents</h2>{agents}"
     p = read(page(b), "https://acmepumps.co.uk/")
-    assert [e["value"] for e in p["emails"]] == ["sales@acmepumps.co.uk"] and [x["value"] for x in p["phones"]] == ["+441767316422"]
+    assert [e["value"] for e in p["emails"]] == ["sales@acmepumps.co.uk"] and [x["value"] for x in p["phones"]] == ["+441767200001"]
 
 
 def test_sister_company_is_kept_and_marked():
@@ -118,13 +118,13 @@ def test_public_helpline():
 
 
 def test_agents_in_structured_data():
-    ld = '<script type="application/ld+json">[{"@type":"LocalBusiness","name":"Acme Pumps Ltd","telephone":"+91 484 257 5611"},{"@type":"LocalBusiness","name":"Capack Pty Ltd","telephone":"+27 11 476 3210"}]</script>'
-    b = "<p>Our partner Capack Pty Ltd</p>"
+    ld = '<script type="application/ld+json">[{"@type":"LocalBusiness","name":"Acme Pumps Ltd","telephone":"+91 484 257 5611"},{"@type":"LocalBusiness","name":"Partner Example Pty Ltd","telephone":"+27 11 555 0001"}]</script>'
+    b = "<p>Our partner Partner Example Pty Ltd</p>"
     assert set(phones(b, head=ld)) == {"+914842575611"}
 
 
 def test_list_of_dealers_is_marked():
-    b = "".join(f"<div>Dealer {i}, Main Road, New Delhi 1100{i}5<br><a href='tel:+91803763{i}085'>+91 80376 3{i}085</a></div>" for i in range(1, 6))
+    b = "".join(f"<div>Dealer {i}, Main Road, New Delhi 1100{i}5<br><a href='tel:+91992220{i}085'>+91 99222 0{i}085</a></div>" for i in range(1, 6))
     p = phones(b)
     assert len(p) == 5 and all(x["listed"] == 5 for x in p.values())
 
@@ -146,15 +146,15 @@ def test_cut_and_demo_addresses():
 
 # --- which country ---------------------------------------------------------------------------------------------------------
 @pytest.mark.parametrize("body, listed, want", [
-    ("<p>Tel 01283 704700, Burton DE14 2WD</p>", None, "GB"), ("<p>5202 Presidents Ct, Frederick, MD 21703. 571.612.3189</p>", "GB", "US"), ("<p>220 900th Street, Portsmouth, Iowa 51565. 712-579-1322</p>", "GB", "US"),
-    ("<p>Call 020 25442311, Pune</p>", None, "IN"), ("<p>+49 89 379100 1000</p>", None, "DE"), ("<p>nothing</p>", "GB", "GB"), ("<p>nothing</p>", None, "IN")])
+    ("<p>Tel 01632 960001, Exampleton DE14 2ZZ</p>", None, "GB"), ("<p>12 Example Ct, Sampletown, MD 21703. 571.555.0189</p>", "GB", "US"), ("<p>34 Example Street, Sampleville, Iowa 51565. 712-555-0101</p>", "GB", "US"),
+    ("<p>Call 020 25550001, Pune</p>", None, "IN"), ("<p>+49 89 555000 1000</p>", None, "DE"), ("<p>nothing</p>", "GB", "GB"), ("<p>nothing</p>", None, "IN")])
 def test_guess_region(body, listed, want):
     assert guess_region("https://acmepumps.com/", page(body), listed) == want
     assert guess_region("https://acmepumps.co.nz/", page(body), listed) == "NZ"
 
 
 def test_american_site_on_a_british_list():
-    assert set(phones("<p>Call Us Today! 214-638-3300 | Dallas, TX 75247</p>", url="https://acmepumps.com/", region="GB")) == {"+12146383300"}
+    assert set(phones("<p>Call Us Today! 214-200-0001 | Dallas, TX 75201</p>", url="https://acmepumps.com/", region="GB")) == {"+12142000001"}
 
 
 # --- is it their site --------------------------------------------------------------------------------------------------------
@@ -167,25 +167,25 @@ def test_ownership_speaks_plainly():
 
 def test_own_profiles_not_the_partners():
     foot = "<footer><a href='https://www.linkedin.com/company/acme-pumps/'>in</a><a href='https://twitter.com/'>x</a><a href='https://wa.me/?text=look'>share</a></footer>"
-    h = "<html><body><a href='https://www.facebook.com/sharer.php?u=1'>share</a><div class='modal'><dl><dd><a href='https://linkedin.com/company/dun-bradstreet/'>D&B</a></dd></dl></div>" + foot + "</body></html>"
+    h = "<html><body><a href='https://www.facebook.com/sharer.php?u=1'>share</a><div class='modal'><dl><dd><a href='https://linkedin.com/company/example-ratings/'>Ratings</a></dd></dl></div>" + foot + "</body></html>"
     assert read(h, "https://www.acmepumps.com/")["social"] == {"linkedin": "https://www.linkedin.com/company/acme-pumps/"}
 
 
 def test_north_american_brackets_and_mail_country():
-    h = "<html><body><p>PO Box 98961 | Vancouver, BC V5Y 0J9</p><p>Tel: (613) 728-6946</p></body></html>"
-    assert [p["value"] for p in read(h, "https://cari.example.org/")["phones"]] == ["+16137286946"]
-    h = "<html><body><p>Call 0161 348 7498 or write to <a href='mailto:admin@pensions.co.uk'>admin@pensions.co.uk</a></p></body></html>"
-    assert [p["value"] for p in read(h, "https://scheme.example.online/")["phones"]] == ["+441613487498"]
+    h = "<html><body><p>PO Box 10001 | Vancouver, BC V0V 0V0</p><p>Tel: (613) 200-0001</p></body></html>"
+    assert [p["value"] for p in read(h, "https://cari.example.org/")["phones"]] == ["+16132000001"]
+    h = "<html><body><p>Call 0161 200 0001 or write to <a href='mailto:admin@acmepensions.co.uk'>admin@acmepensions.co.uk</a></p></body></html>"
+    assert [p["value"] for p in read(h, "https://scheme.example.online/")["phones"]] == ["+441612000001"]
 
 
 def test_the_number_shown_wins_over_the_number_behind_the_link():
-    r = read(page('<p>Call</p><a href="tel:9876012345">+91-99222 00001</a> <a href="tel:9811098110">Call us now</a> <a href="tel:+919822012345">098220 12345</a>'), "https://pousada.com/", "IN")
-    assert {p["value"] for p in r["phones"]} == {"+919922200001", "+919811098110", "+919822012345"}
-    assert [d["why"] for d in r["dropped"] if d["value"] == "+919876012345"] == ["the link rings another number than the one it shows"]
-    r = read(page('<a href="tel:7615812345"><i></i><span>APD : 7374000022</span></a>'), "https://dhaba.com/", "IN")
-    assert [p["value"] for p in r["phones"]] == ["+917374000022"]
+    r = read(page('<p>Call</p><a href="tel:9922200021">+91-99222 00001</a> <a href="tel:9922200022">Call us now</a> <a href="tel:+919922200023">099222 00023</a>'), "https://guesthouse.example/", "IN")
+    assert {p["value"] for p in r["phones"]} == {"+919922200001", "+919922200022", "+919922200023"}
+    assert [d["why"] for d in r["dropped"] if d["value"] == "+919922200021"] == ["the link rings another number than the one it shows"]
+    r = read(page('<a href="tel:9922200024"><i></i><span>APD : 9922200025</span></a>'), "https://roadkitchen.example/", "IN")
+    assert [p["value"] for p in r["phones"]] == ["+919922200025"]
 
 
 def test_template_numbers_read_with_another_country():
-    r = read(page('<a href="tel:6035550123">Call</a> <a href="tel:+41223456677">Phone</a> <p>Call 98110 98110</p>'), "https://pousada.com/", "IN")
-    assert [p["value"] for p in r["phones"]] == ["+919811098110"]
+    r = read(page('<a href="tel:6035550123">Call</a> <a href="tel:+41223456677">Phone</a> <p>Call 99222 00022</p>'), "https://guesthouse.example/", "IN")
+    assert [p["value"] for p in r["phones"]] == ["+919922200022"]

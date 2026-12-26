@@ -52,7 +52,7 @@ def connect(path=None, memory="3GB", threads=8):
 
 
 def fix_phone(s, region="IN"):
-    """Any written form -> E.164, or None. '+6238603991' (country code lost) is read as an Indian number when it is one."""
+    """Any written form -> E.164, or None. '+6238600001' (country code lost) is read as an Indian number when it is one."""
     d = re.sub(r"\D", "", s or "")
     for t in (s, "+91" + d if len(d) == 10 else None):
         try:

@@ -192,7 +192,7 @@ def test_what_counts_as_a_british_address_and_number():
     assert address_near("Grades\nEN 10025 S690QL\nOur Works, Mill Road\nBilston\nWV14 7DR", GB_PC)[1] == "WV14 7DR"
     assert address_near("54 Higher Street\nCullompton\nEX151AJ", GB_PC)[1] == "EX151AJ"
     assert address_near("Quality\nHEAD OFFICE\nUnit 11\nForest Row Business Park\nRH18 5DW", GB_PC)[0] == "Unit 11, Forest Row Business Park, RH18 5DW"
-    assert not printed_local({"value": "+448006529755", "raw": "8006529755"}, "GB") and printed_local({"value": "+441325728577", "raw": "44 (0) 132.572.8577"}, "GB")
+    assert not printed_local({"value": "+448006520001", "raw": "8006520001"}, "GB") and printed_local({"value": "+441325720001", "raw": "44 (0) 132.572.0001"}, "GB")
     assert nice_name("JACOB UK banner 970x250") == "JACOB UK" and nice_name("United States") is None and nice_name("WW_logo_IFS") is None
 
 
@@ -204,7 +204,7 @@ def test_names_prefer_the_site_over_a_product_heading():
     assert own_name([h("Home", "Discover the market leader in portable dewpoint hygrometers")], "", "dew-point.com") is None
     assert own_name([h("Contact ez-Wheel")], "", "ez-wheel.com") == "ez-Wheel"
     assert own_name([h("Tantec UK | Plasma and Corona Surface Treatment Solutions")], "", "tantec-uk.com") == "Tantec UK"
-    html = "<title>Extrusion machinery</title><body>We manufacture steel moulds, pumps, valves, gears by CNC machining.<p>Technical Welding Services Ltd<br>Mill Road<br>Rochdale<br>OL11 4HJ</p><p>01706 655402</p></body>"
+    html = "<title>Extrusion machinery</title><body>We manufacture steel moulds, pumps, valves, gears by CNC machining.<p>Technical Welding Services Ltd<br>Mill Road<br>Rochdale<br>OL11 4HJ</p><p>01706 655001</p></body>"
     pages = [("https://tws-ltd.com/", "https://tws-ltd.com/", "home", 0.0, "text/html", zlib.compress(html.encode()))]
     r = grade(({"key": "tws-ltd.com", "name": "End caps", "website": "https://tws-ltd.com/"}, pages, {"ok": 1}, "engineering and manufacturing", place_of("United Kingdom"), ""))
     assert r["name"] == "Technical Welding Services Ltd" and r["level"] == "L3"

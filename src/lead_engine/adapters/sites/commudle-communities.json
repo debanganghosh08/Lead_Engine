@@ -11,7 +11,7 @@
  "fields": {
   "data_name": "data.name",
   "slug": "data.slug",
-  "tags_name": "data.tags[].name",
+  "data_tags_name": "data.tags[].name",
   "cursor": "cursor",
   "data_id": "data.id",
   "mini_description": "data.mini_description",
@@ -33,7 +33,7 @@
  "fixture_first": {
   "data_name": "GDG On Campus KCET",
   "slug": "gdg-kcet",
-  "tags_name": null,
+  "data_tags_name": null,
   "cursor": "W3sic2Vjb25kcyI6MTc5NzkyNDY3NywibmFub3NlY29uZHMiOjE5MTc4MzAwMH0sNTg3XQ",
   "data_id": 587,
   "mini_description": "Google Developer Groups (GDG) on Campus – Khalsa College of Engineering and Technology, Amritsar, is a student-led technology community dedicated to empowering students, developers, and tech enthusiasts through learning, innovation, and collaboration.",

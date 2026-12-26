@@ -193,7 +193,7 @@ def judge(rec, heads, text, niche, place, topic, terms=None):
     addr, code = address_near(text, pc, names) if pc else (None, None)
     here = host_of(rec.get("final_url") or rec.get("website") or "")
     at_home = here.endswith(tlds) or place.region == "GB" and bool(re.search(r"[-.]uk\.|uk\.(com|net)$", here) or re.search(r"\bUK\b", rec.get("name") or ""))
-    if not code and not at_home:                                          # 800 652 9755 on an American site is not a British number
+    if not code and not at_home:                                          # 800 652 0001 on an American site is not a British number
         rec["phones"] = [p for p in rec["phones"] if printed_local(p, place.region)]
     _own_emails(rec)
     if rec["level"] == "L2" and not rec["phones"] and not any(e["type"] in ("role", "brand") for e in rec["emails"]):
