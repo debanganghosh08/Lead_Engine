@@ -1,0 +1,482 @@
+  hub British Turned Parts Manufacturing Association (btma.org): 0 companies and 46 profile pages on one page, 0 new
+  hub British Turned Parts Manufacturing Association (btma.org): 26 companies and 0 profile pages on one page, 26 new
+  hub Engineering and Machinery Alliance (eama.info): 11 companies and 0 profile pages on one page, 3 new
+  hub Welding World Association (welding-world.com): 8 companies and 0 profile pages on one page, 8 new
+  hub British Turned Parts Manufacturing Association (btma.org): 0 companies and 55 profile pages on one page, 0 new
+  hub British Compressed Air Society (bcas.org.uk): 19 companies and 0 profile pages on one page, 19 new
+  hub British Fluid Power Association (bfpa.co.uk): 66 companies and 0 profile pages on one page, 65 new
+  hub British Fluid Power Association (bfpa.co.uk): 66 companies and 0 profile pages on one page, 0 new
+  hub Solids Handling & Processing Association (shapa.co.uk): 24 companies and 13 profile pages on one page, 23 new
+  hub Solids Handling & Processing Association (shapa.co.uk): 24 companies and 104 profile pages on one page, 0 new
+  hub Solids Handling & Processing Association (shapa.co.uk): 24 companies and 104 profile pages on one page, 0 new
+  hub PMMI, The Association for Packaging and Processing Technolog (pmmi.org): 11 companies and 0 profile pages on one page, 11 new
+  hub Process Equipment Manufacturers' Association (pemanet.org): 82 companies and 107 profile pages on one page, 81 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 38 companies and 0 profile pages on one page, 30 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  19:30:51 509 requests | 332 companies known, 83 read | new L3 43 (all L3 43, L2 4, L1 3, L0 21) | hubs with lists 9 of 57 tried | parallel 12, timeouts 0, 38 MB
+  hub Process Equipment Manufacturers' Association (pemanet.org): 82 companies and 107 profile pages on one page, 0 new
+  hub Process Equipment Manufacturers' Association (pemanet.org): 82 companies and 107 profile pages on one page, 0 new
+  hub Printing Industry Confederation (picon.com): 6 companies and 0 profile pages on one page, 0 new
+  hub PPMA Automation Robotics Trade Association (automate-uk.com): 0 companies and 556 profile pages on one page, 0 new
+  hub Gambica (gambica.org.uk): 6 companies and 0 profile pages on one page, 6 new
+  hub PPMA Automation Robotics Trade Association (automate-uk.com): 0 companies and 556 profile pages on one page, 0 new
+  hub Gambica (gambica.org.uk): 10 companies and 0 profile pages on one page, 10 new
+  hub Gambica (gambica.org.uk): 10 companies and 0 profile pages on one page, 10 new
+  hub PPMA Automation Robotics Trade Association (automate-uk.com): 0 companies and 556 profile pages on one page, 0 new
+  hub Gambica (gambica.org.uk): 10 companies and 0 profile pages on one page, 10 new
+  hub Gambica (gambica.org.uk): 9 companies and 1 profile pages on one page, 7 new
+  hub Gambica (gambica.org.uk): 10 companies and 0 profile pages on one page, 10 new
+  hub Gambica (gambica.org.uk): 7 companies and 2 profile pages on one page, 7 new
+  hub Gambica (gambica.org.uk): 9 companies and 1 profile pages on one page, 9 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Gambica (gambica.org.uk): 9 companies and 1 profile pages on one page, 9 new
+  hub Gambica (gambica.org.uk): 10 companies and 0 profile pages on one page, 10 new
+  hub Gambica (gambica.org.uk): 10 companies and 0 profile pages on one page, 8 new
+  hub Gambica (gambica.org.uk): 10 companies and 0 profile pages on one page, 9 new
+  hub Gambica (gambica.org.uk): 9 companies and 0 profile pages on one page, 8 new
+  hub Gambica (gambica.org.uk): 9 companies and 0 profile pages on one page, 9 new
+  hub Gambica (gambica.org.uk): 9 companies and 0 profile pages on one page, 9 new
+  hub Gambica (gambica.org.uk): 6 companies and 1 profile pages on one page, 5 new
+  hub Gambica (gambica.org.uk): 7 companies and 3 profile pages on one page, 7 new
+  hub Gambica (gambica.org.uk): 9 companies and 1 profile pages on one page, 9 new
+  hub Gambica (gambica.org.uk): 10 companies and 0 profile pages on one page, 7 new
+  hub Gambica (gambica.org.uk): 10 companies and 0 profile pages on one page, 8 new
+  hub Gambica (gambica.org.uk): 5 companies and 0 profile pages on one page, 5 new
+  hub Export Partners UK (exportpartnersuk.org.uk): 0 companies and 33 profile pages on one page, 0 new
+  hub Two Sides North America (twosidesna.org): 20 companies and 0 profile pages on one page, 16 new
+  19:31:22 1087 requests | 594 companies known, 165 read | new L3 84 (all L3 85, L2 18, L1 8, L0 42) | hubs with lists 14 of 71 tried | parallel 12, timeouts 0, 88 MB
+  hub BPIF Labels - British Printing Industries Federation (Labels (bpiflabels.org.uk): 0 companies and 5 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub The Materials Handling Engineers’ Association (MHEA) (mhea.co.uk): 0 companies and 77 profile pages on one page, 0 new
+  19:31:52 1539 requests | 722 companies known, 246 read | new L3 128 (all L3 129, L2 27, L1 14, L0 60) | hubs with lists 16 of 74 tried | parallel 12, timeouts 0, 147 MB
+  hub The Materials Handling Engineers’ Association (MHEA) (mhea.co.uk): 0 companies and 7 profile pages on one page, 0 new
+  hub Coventry and Warwickshire Chamber of Commerce (cw-chamber.co.uk): 19 companies and 0 profile pages on one page, 12 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Coventry and Warwickshire Chamber of Commerce (cw-chamber.co.uk): 25 companies and 0 profile pages on one page, 24 new
+  hub The Materials Handling Engineers’ Association (MHEA) (mhea.co.uk): 0 companies and 10 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub The Materials Handling Engineers’ Association (MHEA) (mhea.co.uk): 0 companies and 10 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub The Materials Handling Engineers’ Association (MHEA) (mhea.co.uk): 0 companies and 10 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub The Materials Handling Engineers’ Association (MHEA) (mhea.co.uk): 0 companies and 10 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub The Materials Handling Engineers’ Association (MHEA) (mhea.co.uk): 0 companies and 7 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  19:32:22 2117 requests | 883 companies known, 338 read | new L3 168 (all L3 169, L2 46, L1 21, L0 86) | hubs with lists 17 of 76 tried | parallel 12, timeouts 0, 196 MB
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Coventry and Warwickshire Chamber of Commerce (cw-chamber.co.uk): 19 companies and 0 profile pages on one page, 19 new
+  hub UK Trade Association For Building Engineering Services (thebesa.com): 13 companies and 0 profile pages on one page, 11 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Coventry and Warwickshire Chamber of Commerce (cw-chamber.co.uk): 25 companies and 0 profile pages on one page, 21 new
+  hub UK Trade Association For Building Engineering Services (thebesa.com): 69 companies and 3 profile pages on one page, 67 new
+  hub UK Trade Association For Building Engineering Services (thebesa.com): 0 companies and 11 profile pages on one page, 0 new
+  hub Build UK (builduk.org): 117 companies and 0 profile pages on one page, 85 new
+  hub UK Trade Association For Building Engineering Services (thebesa.com): 0 companies and 14 profile pages on one page, 0 new
+  hub British Constructional Steelwork Association (bcsa.org.uk): 0 companies and 9 profile pages on one page, 0 new
+  hub UK Trade Association For Building Engineering Services (thebesa.com): 0 companies and 11 profile pages on one page, 0 new
+  hub UK Trade Association For Building Engineering Services (thebesa.com): 0 companies and 20 profile pages on one page, 0 new
+  hub Construction Industry Council (cic.org.uk): 70 companies and 0 profile pages on one page, 48 new
+  hub British Constructional Steelwork Association (bcsa.org.uk): 0 companies and 68 profile pages on one page, 0 new
+  hub Association For Black and Minority Ethnic Engineers (afbe.org.uk): 55 companies and 0 profile pages on one page, 36 new
+  hub UK Nest (uknest.org): 26 companies and 0 profile pages on one page, 21 new
+  hub UK Trade Association For Building Engineering Services (thebesa.com): 0 companies and 11 profile pages on one page, 0 new
+  hub British Constructional Steelwork Association (bcsa.org.uk): 0 companies and 40 profile pages on one page, 0 new
+  hub UK Trade Association For Building Engineering Services (thebesa.com): 0 companies and 11 profile pages on one page, 0 new
+  hub IMarEST (imarest.org): 0 companies and 33 profile pages on one page, 0 new
+  hub UK Trade Association For Building Engineering Services (thebesa.com): 0 companies and 11 profile pages on one page, 0 new
+  hub Association management software and member websites (pixl8.com): 0 companies and 8 profile pages on one page, 0 new
+  hub UK Trade Association For Building Engineering Services (thebesa.com): 0 companies and 11 profile pages on one page, 0 new
+  hub UK Trade Association For Building Engineering Services (thebesa.com): 0 companies and 11 profile pages on one page, 0 new
+  hub UK Trade Association For Building Engineering Services (thebesa.com): 0 companies and 11 profile pages on one page, 0 new
+  hub OGUK (oeuk.org.uk): 0 companies and 30 profile pages on one page, 0 new
+  hub British Safety Industry Federation (bsif.co.uk): 9 companies and 0 profile pages on one page, 9 new
+  hub UK Trade Association For Building Engineering Services (thebesa.com): 0 companies and 12 profile pages on one page, 0 new
+  hub OGUK (oeuk.org.uk): 0 companies and 28 profile pages on one page, 0 new
+  hub The Trade Association for the Lorry Loader Industry (allmi.com): 65 companies and 16 profile pages on one page, 65 new
+  hub Build UK (builduk.org): 117 companies and 0 profile pages on one page, 0 new
+  hub OGUK (oeuk.org.uk): 0 companies and 30 profile pages on one page, 0 new
+  hub Build UK (builduk.org): 117 companies and 0 profile pages on one page, 0 new
+  hub OGUK (oeuk.org.uk): 0 companies and 30 profile pages on one page, 0 new
+  hub Build UK (builduk.org): 117 companies and 0 profile pages on one page, 0 new
+  hub Moray Chamber of Commerce (moraychamber.co.uk): 19 companies and 0 profile pages on one page, 17 new
+  hub PPMA Automation Robotics Trade Association (automate-uk.com): 3 companies and 6 profile pages on one page, 0 new
+  hub OGUK (oeuk.org.uk): 0 companies and 27 profile pages on one page, 0 new
+  hub Build UK (builduk.org): 117 companies and 0 profile pages on one page, 0 new
+  19:32:52 2635 requests | 1332 companies known, 412 read | new L3 197 (all L3 198, L2 59, L1 27, L0 111) | hubs with lists 30 of 112 tried | parallel 12, timeouts 0, 239 MB
+  hub Moray Chamber of Commerce (moraychamber.co.uk): 0 companies and 44 profile pages on one page, 0 new
+  hub Build UK (builduk.org): 117 companies and 0 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub OGUK (oeuk.org.uk): 0 companies and 30 profile pages on one page, 0 new
+  hub PPMA Automation Robotics Trade Association (automate-uk.com): 3 companies and 3 profile pages on one page, 0 new
+  hub Moray Chamber of Commerce (moraychamber.co.uk): 24 companies and 5 profile pages on one page, 5 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub OGUK (oeuk.org.uk): 0 companies and 30 profile pages on one page, 0 new
+  hub Moray Chamber of Commerce (moraychamber.co.uk): 17 companies and 5 profile pages on one page, 13 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub UK Trade Association For Building Engineering Services (thebesa.com): 0 companies and 11 profile pages on one page, 0 new
+  hub OGUK (oeuk.org.uk): 0 companies and 30 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Moray Chamber of Commerce (moraychamber.co.uk): 16 companies and 4 profile pages on one page, 12 new
+  hub OGUK (oeuk.org.uk): 0 companies and 30 profile pages on one page, 0 new
+  hub Moray Chamber of Commerce (moraychamber.co.uk): 15 companies and 0 profile pages on one page, 9 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub CAMPDEN BRI (campdenbri.co.uk): 1239 companies and 0 profile pages on one page, 1174 new
+  hub CAMPDEN BRI (campdenbri.co.uk): 0 companies and 18 profile pages on one page, 0 new
+  hub Welcome to the Food and Drink Federation (fdf.org.uk): 0 companies and 9 profile pages on one page, 0 new
+  hub Craft Bakers Association (craftbakersassociation.co.uk): 73 companies and 0 profile pages on one page, 64 new
+  hub FeRFA - The Resin Flooring Association (ferfa.org.uk): 120 companies and 0 profile pages on one page, 116 new
+  hub Welcome to the Food and Drink Federation (fdf.org.uk): 0 companies and 9 profile pages on one page, 0 new
+  hub International Association for Food Protection (foodprotection.org): 0 companies and 57 profile pages on one page, 0 new
+  hub Moray Chamber of Commerce (moraychamber.co.uk): 19 companies and 4 profile pages on one page, 14 new
+  hub The Wine and Spirit Trade Association (wsta.co.uk): 11 companies and 0 profile pages on one page, 10 new
+  hub Moray Chamber of Commerce (moraychamber.co.uk): 10 companies and 5 profile pages on one page, 6 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Moray Chamber of Commerce (moraychamber.co.uk): 17 companies and 3 profile pages on one page, 14 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Moray Chamber of Commerce (moraychamber.co.uk): 17 companies and 0 profile pages on one page, 13 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub OGUK (oeuk.org.uk): 0 companies and 30 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Moray Chamber of Commerce (moraychamber.co.uk): 5 companies and 0 profile pages on one page, 4 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub UK Trade Association For Building Engineering Services (thebesa.com): 0 companies and 11 profile pages on one page, 0 new
+  19:33:23 3268 requests | 2915 companies known, 492 read | new L3 246 (all L3 247, L2 71, L1 32, L0 125) | hubs with lists 38 of 142 tried | parallel 12, timeouts 0, 288 MB
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Moray Chamber of Commerce (moraychamber.co.uk): 10 companies and 3 profile pages on one page, 6 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Coventry and Warwickshire Chamber of Commerce (cw-chamber.co.uk): 24 companies and 0 profile pages on one page, 20 new
+  hub UK Trade Association For Building Engineering Services (thebesa.com): 0 companies and 11 profile pages on one page, 0 new
+  hub Moray Chamber of Commerce (moraychamber.co.uk): 31 companies and 4 profile pages on one page, 24 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Coventry and Warwickshire Chamber of Commerce (cw-chamber.co.uk): 24 companies and 0 profile pages on one page, 23 new
+  hub Moray Chamber of Commerce (moraychamber.co.uk): 10 companies and 0 profile pages on one page, 8 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Coventry and Warwickshire Chamber of Commerce (cw-chamber.co.uk): 25 companies and 0 profile pages on one page, 0 new
+  hub Moray Chamber of Commerce (moraychamber.co.uk): 7 companies and 0 profile pages on one page, 4 new
+  hub British Safety Industry Federation (bsif.co.uk): 10 companies and 0 profile pages on one page, 10 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub British Safety Industry Federation (bsif.co.uk): 10 companies and 0 profile pages on one page, 10 new
+  hub Moray Chamber of Commerce (moraychamber.co.uk): 10 companies and 4 profile pages on one page, 4 new
+  hub OGUK (oeuk.org.uk): 0 companies and 30 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub OGUK (oeuk.org.uk): 0 companies and 30 profile pages on one page, 0 new
+  hub OGUK (oeuk.org.uk): 0 companies and 30 profile pages on one page, 0 new
+  hub Moray Chamber of Commerce (moraychamber.co.uk): 13 companies and 0 profile pages on one page, 9 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub OGUK (oeuk.org.uk): 0 companies and 30 profile pages on one page, 0 new
+  hub Moray Chamber of Commerce (moraychamber.co.uk): 25 companies and 0 profile pages on one page, 21 new
+  hub OGUK (oeuk.org.uk): 0 companies and 27 profile pages on one page, 0 new
+  hub Moray Chamber of Commerce (moraychamber.co.uk): 26 companies and 4 profile pages on one page, 20 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Moray Chamber of Commerce (moraychamber.co.uk): 7 companies and 0 profile pages on one page, 5 new
+  hub OGUK (oeuk.org.uk): 0 companies and 30 profile pages on one page, 0 new
+  hub Moray Chamber of Commerce (moraychamber.co.uk): 12 companies and 0 profile pages on one page, 5 new
+  hub OGUK (oeuk.org.uk): 0 companies and 30 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub UK Trade Association For Building Engineering Services (thebesa.com): 0 companies and 11 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub OGUK (oeuk.org.uk): 0 companies and 30 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub UK Trade Association For Building Engineering Services (thebesa.com): 0 companies and 11 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub UK Trade Association For Building Engineering Services (thebesa.com): 0 companies and 11 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub UK Trade Association For Building Engineering Services (thebesa.com): 0 companies and 11 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub UK Trade Association For Building Engineering Services (thebesa.com): 0 companies and 20 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub UK Trade Association For Building Engineering Services (thebesa.com): 0 companies and 10 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub UK Trade Association For Building Engineering Services (thebesa.com): 0 companies and 10 profile pages on one page, 0 new
+  hub OGUK (oeuk.org.uk): 0 companies and 30 profile pages on one page, 0 new
+  hub UK Trade Association For Building Engineering Services (thebesa.com): 0 companies and 14 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub UK Trade Association For Building Engineering Services (thebesa.com): 0 companies and 13 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  19:33:54 3830 requests | 3212 companies known, 581 read | new L3 304 (all L3 305, L2 84, L1 36, L0 139) | hubs with lists 38 of 143 tried | parallel 12, timeouts 0, 351 MB
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub OGUK (oeuk.org.uk): 0 companies and 30 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub OGUK (oeuk.org.uk): 0 companies and 30 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Coventry and Warwickshire Chamber of Commerce (cw-chamber.co.uk): 22 companies and 0 profile pages on one page, 18 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Coventry and Warwickshire Chamber of Commerce (cw-chamber.co.uk): 25 companies and 0 profile pages on one page, 20 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Coventry and Warwickshire Chamber of Commerce (cw-chamber.co.uk): 25 companies and 0 profile pages on one page, 25 new
+  hub Moray Chamber of Commerce (moraychamber.co.uk): 0 companies and 26 profile pages on one page, 0 new
+  hub Coventry and Warwickshire Chamber of Commerce (cw-chamber.co.uk): 22 companies and 0 profile pages on one page, 21 new
+  hub Moray Chamber of Commerce (moraychamber.co.uk): 0 companies and 27 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Moray Chamber of Commerce (moraychamber.co.uk): 0 companies and 26 profile pages on one page, 0 new
+  hub Coventry and Warwickshire Chamber of Commerce (cw-chamber.co.uk): 25 companies and 0 profile pages on one page, 23 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub British Safety Industry Federation (bsif.co.uk): 10 companies and 0 profile pages on one page, 10 new
+  hub Coventry and Warwickshire Chamber of Commerce (cw-chamber.co.uk): 23 companies and 0 profile pages on one page, 21 new
+  hub Moray Chamber of Commerce (moraychamber.co.uk): 0 companies and 26 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Moray Chamber of Commerce (moraychamber.co.uk): 0 companies and 26 profile pages on one page, 0 new
+  hub British Safety Industry Federation (bsif.co.uk): 10 companies and 0 profile pages on one page, 10 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub British Constructional Steelwork Association (bcsa.org.uk): 0 companies and 60 profile pages on one page, 0 new
+  hub Moray Chamber of Commerce (moraychamber.co.uk): 0 companies and 26 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub British Safety Industry Federation (bsif.co.uk): 9 companies and 0 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub British Safety Industry Federation (bsif.co.uk): 10 companies and 0 profile pages on one page, 10 new
+  hub European HVACR Industry Association (eurovent.eu): 190 companies and 0 profile pages on one page, 180 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub British Safety Industry Federation (bsif.co.uk): 10 companies and 0 profile pages on one page, 9 new
+  hub European HVACR Industry Association (eurovent.eu): 190 companies and 0 profile pages on one page, 0 new
+  hub Home - Eurovent Middle East (eurovent.me): 13 companies and 0 profile pages on one page, 6 new
+  hub Home - Eurovent Middle East (eurovent.me): 41 companies and 0 profile pages on one page, 15 new
+  hub Home - Eurovent Market Intelligence (eurovent-marketintelligence.eu): 16 companies and 0 profile pages on one page, 8 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub UK Metal Decking Association (ukmda.org.uk): 0 companies and 11 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Edge Protection Federation (epf-uk.org): 0 companies and 13 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Edge Protection Federation (epf-uk.org): 0 companies and 13 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  19:34:24 4642 requests | 3727 companies known, 731 read | new L3 370 (all L3 371, L2 123, L1 53, L0 167) | hubs with lists 43 of 160 tried | parallel 12, timeouts 0, 440 MB
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Galvanizers Association (galvanizing.org.uk): 25 companies and 0 profile pages on one page, 22 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Coventry and Warwickshire Chamber of Commerce (cw-chamber.co.uk): 25 companies and 0 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Coventry and Warwickshire Chamber of Commerce (cw-chamber.co.uk): 24 companies and 0 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Coventry and Warwickshire Chamber of Commerce (cw-chamber.co.uk): 24 companies and 0 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Coventry and Warwickshire Chamber of Commerce (cw-chamber.co.uk): 23 companies and 0 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to the USPOULTRY Web Site (uspoultry.org): 5 companies and 0 profile pages on one page, 5 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub British Stainless Steel Association (bssa.org.uk): 12 companies and 0 profile pages on one page, 11 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub British Stainless Steel Association (bssa.org.uk): 0 companies and 17 profile pages on one page, 0 new
+  hub British Stainless Steel Association (bssa.org.uk): 0 companies and 148 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub British Constructional Steelwork Association (bcsa.org.uk): 0 companies and 68 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub British Constructional Steelwork Association (bcsa.org.uk): 0 companies and 40 profile pages on one page, 0 new
+  hub British Constructional Steelwork Association (bcsa.org.uk): 0 companies and 60 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub British Constructional Steelwork Association (bcsa.org.uk): 0 companies and 9 profile pages on one page, 0 new
+  hub PPMA Automation Robotics Trade Association (automate-uk.com): 0 companies and 556 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub British Constructional Steelwork Association (bcsa.org.uk): 0 companies and 38 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub British Stainless Steel Association (bssa.org.uk): 0 companies and 5 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub PPMA Automation Robotics Trade Association (automate-uk.com): 3 companies and 3 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  19:34:54 5624 requests | 3906 companies known, 921 read | new L3 459 (all L3 460, L2 166, L1 70, L0 208) | hubs with lists 46 of 172 tried | parallel 12, timeouts 0, 536 MB
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub PPMA Automation Robotics Trade Association (automate-uk.com): 3 companies and 7 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub CICM Chartered Institute of Credit Management (CICM) (cicm.com): 16 companies and 0 profile pages on one page, 15 new
+  hub CICM Chartered Institute of Credit Management (CICM) (cicm.com): 6 companies and 0 profile pages on one page, 5 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  hub Welcome to Thames Valley Chamber of Commerce (thamesvalleychamber.co.uk): 0 companies and 12 profile pages on one page, 0 new
+  19:35:24 6562 requests | 4099 companies known, 1095 read | new L3 539 (all L3 540, L2 204, L1 85, L0 246) | hubs with lists 48 of 188 tried | parallel 12, timeouts 0, 640 MB
+  hub The Trade Association for the Lorry Loader Industry (allmi.com): 65 companies and 16 profile pages on one page, 0 new
+  hub Liquid Roofing and Waterproofing Association (lrwa.org.uk): 0 companies and 164 profile pages on one page, 0 new
+  hub Coesia: Industrial and Packaging Solutions (coesia.com): 29 companies and 0 profile pages on one page, 26 new
+  hub Coesia: Industrial and Packaging Solutions (coesia.com): 29 companies and 0 profile pages on one page, 0 new
+  hub Coesia: Industrial and Packaging Solutions (coesia.com): 29 companies and 0 profile pages on one page, 0 new
+  hub PPMA Automation Robotics Trade Association (automate-uk.com): 3 companies and 3 profile pages on one page, 0 new
+  19:35:54 7541 requests | 4326 companies known, 1278 read | new L3 616 (all L3 617, L2 252, L1 98, L0 284) | hubs with lists 50 of 198 tried | parallel 12, timeouts 0, 739 MB
+  hub PPMA Automation Robotics Trade Association (automate-uk.com): 3 companies and 3 profile pages on one page, 0 new
+  hub Federation of European Heating, Ventilation and Air Conditio (rehva.eu): 31 companies and 0 profile pages on one page, 20 new
+  19:36:25 8355 requests | 4474 companies known, 1429 read | new L3 673 (all L3 675, L2 295, L1 110, L0 317) | hubs with lists 51 of 213 tried | parallel 12, timeouts 0, 815 MB
+  hub Federation of European Heating, Ventilation and Air Conditio (rehva.eu): 0 companies and 26 profile pages on one page, 0 new
+  hub PPMA Automation Robotics Trade Association (automate-uk.com): 3 companies and 8 profile pages on one page, 0 new
+  hub SOCIETY FOR LABORATORY AUTOMATION AND SCREENING (slas.org): 18 companies and 0 profile pages on one page, 16 new
+  hub PPMA Automation Robotics Trade Association (automate-uk.com): 3 companies and 3 profile pages on one page, 0 new
+  19:36:55 9432 requests | 4657 companies known, 1632 read | new L3 723 (all L3 725, L2 350, L1 138, L0 373) | hubs with lists 52 of 225 tried | parallel 12, timeouts 0, 888 MB
+  hub The trade body for Wales' Aerospace, Defence, MRO and Space  (aerospacewalesforum.com): 17 companies and 0 profile pages on one page, 17 new
+  hub Midlands Aerospace Alliance (midlandsaerospace.org.uk): 0 companies and 5 profile pages on one page, 0 new
+  hub Midlands Aerospace Alliance (midlandsaerospace.org.uk): 0 companies and 5 profile pages on one page, 0 new
+  hub Midlands Aerospace Alliance (midlandsaerospace.org.uk): 0 companies and 5 profile pages on one page, 0 new
+  hub Midlands Aerospace Alliance (midlandsaerospace.org.uk): 0 companies and 5 profile pages on one page, 0 new
+  hub Midlands Aerospace Alliance (midlandsaerospace.org.uk): 0 companies and 5 profile pages on one page, 0 new
+  hub Midlands Aerospace Alliance (midlandsaerospace.org.uk): 0 companies and 5 profile pages on one page, 0 new
+  hub Midlands Aerospace Alliance (midlandsaerospace.org.uk): 0 companies and 5 profile pages on one page, 0 new
+  hub Dorset Chamber - Dorset Chamber (dorsetchamber.co.uk): 25 companies and 0 profile pages on one page, 21 new
+  hub PPMA Automation Robotics Trade Association (automate-uk.com): 0 companies and 556 profile pages on one page, 0 new
+  hub PPMA Automation Robotics Trade Association (automate-uk.com): 0 companies and 556 profile pages on one page, 0 new
+  hub PPMA Automation Robotics Trade Association (automate-uk.com): 3 companies and 3 profile pages on one page, 0 new
+  hub ALFED (alfed.org.uk): 146 companies and 6 profile pages on one page, 125 new
+  hub PPMA Automation Robotics Trade Association (automate-uk.com): 3 companies and 3 profile pages on one page, 0 new
+  hub PPMA Automation Robotics Trade Association (automate-uk.com): 3 companies and 6 profile pages on one page, 0 new
+  hub PPMA Automation Robotics Trade Association (automate-uk.com): 3 companies and 6 profile pages on one page, 0 new
+  hub PPMA Automation Robotics Trade Association (automate-uk.com): 3 companies and 6 profile pages on one page, 0 new
+  hub PPMA Automation Robotics Trade Association (automate-uk.com): 3 companies and 6 profile pages on one page, 0 new
+  hub PPMA Automation Robotics Trade Association (automate-uk.com): 3 companies and 7 profile pages on one page, 0 new
+  hub PPMA Automation Robotics Trade Association (automate-uk.com): 0 companies and 556 profile pages on one page, 0 new
+  hub PPMA Automation Robotics Trade Association (automate-uk.com): 3 companies and 7 profile pages on one page, 0 new
+  hub PPMA Automation Robotics Trade Association (automate-uk.com): 3 companies and 7 profile pages on one page, 0 new
+  hub PPMA Automation Robotics Trade Association (automate-uk.com): 3 companies and 7 profile pages on one page, 0 new
+  hub PPMA Automation Robotics Trade Association (automate-uk.com): 0 companies and 556 profile pages on one page, 0 new
+  hub Alupro - The Aluminium Packaging Recycling Organisation (alupro.org.uk): 0 companies and 29 profile pages on one page, 0 new
+  hub PPMA Automation Robotics Trade Association (automate-uk.com): 0 companies and 556 profile pages on one page, 0 new
+  19:37:25 10113 requests | 4897 companies known, 1787 read | new L3 753 (all L3 755, L2 388, L1 149, L0 439) | hubs with lists 57 of 243 tried | parallel 12, timeouts 0, 937 MB
+  hub Trade Association|Scrap metal recycling| Yards represented b (recyclemetals.org): 9 companies and 1 profile pages on one page, 9 new
+  hub Alupro - The Aluminium Packaging Recycling Organisation (alupro.org.uk): 0 companies and 29 profile pages on one page, 0 new
+  hub Trade Association|Scrap metal recycling| Yards represented b (recyclemetals.org): 10 companies and 0 profile pages on one page, 9 new
+  19:37:47 11257 requests | 4953 companies known, 2150 read | new L3 807 (all L3 809, L2 441, L1 175, L0 643) | hubs with lists 58 of 250 tried | parallel 12, timeouts 0, 977 MB
+Stopped: it dried up: 7 ways of searching found fewer than 3 new companies in their last 150 requests and sleep (4211 pages left unopened), the others have nothing left to open; 1 closed because a site refused
+447 s | answered from saved pages 5294, asked for but never saved 1164

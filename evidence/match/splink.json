@@ -1,0 +1,9 @@
+{
+ "what": "Splink 5.0.0 (MIT) against our own matcher: the same cleaned rows (Pune box, 141,108 rows + 1,000 planted copies, 26 Dec 2026)",
+ "download_mb_new": 3.1, "own_environment": "lab/splink/ (pyproject.toml, uv.lock)", "scripts": ["lab/splink/make_sample.py", "lab/splink/try_splink.py"], "full_result": "lab/splink/result_splink.json",
+ "ours": {"plants_found": 929, "plants_also_linked_elsewhere": 0, "links_inside_overture": 8862, "seconds": 16.8, "peak_memory_mb": 1047},
+ "splink_at_the_nearest_recall (match weight 4)": {"plants_found": 915, "plants_also_linked_elsewhere": 67, "links_inside_overture": 26195, "two_branches_of_one_official_list_linked": 1028, "seconds": 19.2, "peak_memory_mb": 486},
+ "read_by_hand": {"links only Splink makes": {"read": 40, "right": 7, "unsure": 2, "wrong": 31}, "links only ours makes": {"read": 25, "right": 24, "wrong": 1}},
+ "verdict": "Keep our own. Splink is as fast, uses half the memory and needs no hand-made points, but it adds up evidence that is not independent (same hospital + same call-centre number + same address = 20 doctors in one place). The facts that forbid a link (bank or cash machine, other door, other branch, only the mall is shared) would have to be written around it anyway.",
+ "limits": "One city, one reader. Splink's model was a fair first attempt (7 comparisons, 5 blocking rules, term frequencies), not a tuned one."
+}

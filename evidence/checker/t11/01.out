@@ -1,0 +1,11 @@
+  https://www.igalia.com/jobs/open/: 28 KB, boards seen: none
+  https://www.igalia.com/jobs/: 31 KB, boards seen: none
+  https://www.igalia.com/jobs/browsers_chromium_position: 36 KB, boards seen: none
+  https://www.igalia.com/jobs/browsers_webkit_position: 36 KB, boards seen: none
+  https://www.igalia.com/jobs/graphics_developer: 37 KB, boards seen: none
+Careers page found, but no machine-readable job list on it: https://www.igalia.com/jobs/
+
+real	0m25.780s
+user	0m0.015s
+sys	0m0.015s
+exit 0

@@ -1,0 +1,5 @@
+-rw-r--r-- 1 primu 197609 168704559 2026-12-26 19:49:45.085469500 +0530 data/companies.parquet
+-rw-r--r-- 1 primu 197609 213565757 2026-12-26 19:29:15.615128700 +0530 data/match/entity.parquet
+-rw-r--r-- 1 primu 197609  39054989 2026-12-26 19:29:10.681087300 +0530 data/match/links.parquet
+-rw-r--r-- 1 primu 197609 257155277 2026-12-26 19:48:30.880387900 +0530 data/match/place_company.parquet
+-rw-r--r-- 1 primu 197609     32855 2026-12-26 19:29:15.719047200 +0530 data/match/portals.csv

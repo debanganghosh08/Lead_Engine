@@ -1,0 +1,59 @@
+Run grow-uk-eng-1
+  seed https://www.btma.org/ | niche: engineering and manufacturing | place: United Kingdom
+  312 requests, 0.9 minutes, 3.5 MB in the last session | stopped: your limit of 300 requests is reached
+  new companies {'waiting': 108, 'L0': 4, 'L1': 1, 'L2': 2, 'L3': 25} | on the seed's own list (not counted) {'waiting': 21, 'L0': 2, 'L2': 2, 'L3': 10} | same company under two addresses 0
+  hubs:
+      11 new L3,   11 read,   19 first found here | bcas.org.uk                  British Compressed Air Society                     | lists companies
+       8 new L3,   11 read,   26 first found here | shapa.co.uk                  Solids Handling & Processing Association           | lists companies
+       6 new L3,    8 read,    8 first found here | welding-world.com            Welding World Association                          | lists companies
+       0 new L3,   14 read,   35 first found here | btma.org                     British Turned Parts Manufacturing Association     | lists companies
+       0 new L3,    1 read,    2 first found here | automate-uk.com              PPMA Automation Robotics Trade Association         | lists companies
+       0 new L3,    1 read,    1 first found here | eama.info                    Engineering and Machinery Alliance                 | lists companies
+       0 new L3,    0 read,   65 first found here | bfpa.co.uk                   Home : British Fluid Power Association             | lists companies
+       0 new L3,    0 read,   17 first found here | aerospacewalesforum.com      The trade body for Wales' Aerospace, Defence, MRO  | lists companies
+       0 new L3,    0 read,    2 first found here | gtma.co.uk                   GTMA                                               | lists companies
+       0 new L3,    0 read,    0 first found here | aea.uk.com                   The Agricultural Engineers Association             | open
+       0 new L3,    0 read,    0 first found here | aerospace.co.uk              North West Aerospace Alliance                      | open
+       0 new L3,    0 read,    0 first found here | blockmarktech.com            blockmarktech.com                                  | closed
+       0 new L3,    0 read,    0 first found here | bpf.co.uk                    The UK's Leading Plastic Trade Association         | closed
+       0 new L3,    0 read,    0 first found here | british-business-bank.co.uk  british-business-bank.co.uk                        | closed
+       0 new L3,    0 read,    0 first found here | catapult.org.uk              catapult.org.uk                                    | closed
+       0 new L3,    0 read,    0 first found here | midlandsaerospace.org.uk     Midlands Aerospace Alliance                        | lists companies
+       0 new L3,    0 read,    0 first found here | mta.org.uk                   Manufacturing Technologies Association             | closed
+       0 new L3,    0 read,    0 first found here | nw7design.co.uk              nw7design.co.uk                                    | closed
+       0 new L3,    0 read,    0 first found here | picon.com                    Printing Industry Confederation                    | lists companies
+       0 new L3,    0 read,    0 first found here | smeclimatehub.org            smeclimatehub.org                                  | closed
+    (4 more sites were tried and are not hubs)
+  ways of searching:
+      134 new in     47 requests | try hub @ hubs                                | awake 
+       65 new in      1 requests | open list @ bfpa.co.uk                        | awake 
+       35 new in      2 requests | seed                                          | awake 
+       26 new in      5 requests | open list @ btma.org                          | awake 
+       19 new in      2 requests | open list @ bcas.org.uk                       | awake 
+       17 new in      1 requests | open list @ aerospacewalesforum.com           | awake 
+       11 new in     51 requests | visit @ bcas.org.uk                           | awake 
+        9 new in      9 requests | open profile @ btma.org                       | awake 
+        8 new in      6 requests | try hub @ companies                           | awake 
+        8 new in      1 requests | open list @ welding-world.com                 | awake 
+        8 new in     30 requests | visit @ shapa.co.uk                           | awake 
+        6 new in     16 requests | visit @ welding-world.com                     | awake 
+        3 new in      1 requests | open list @ eama.info                         | awake 
+        3 new in      5 requests | open profile @ shapa.co.uk                    | awake 
+        2 new in      2 requests | open profile @ gtma.co.uk                     | awake 
+        2 new in      2 requests | open profile @ automate-uk.com                | awake 
+        0 new in     68 requests | visit @ btma.org                              | awake 
+        0 new in     11 requests | look deeper @ companies                       | awake 
+        0 new in     11 requests | visit @ eama.info                             | awake 
+        0 new in      3 requests | open list @ aea.uk.com                        | awake 
+        0 new in      2 requests | open list @ bpf.co.uk                         | closed the site refused: challenge:cf-mitigated
+        0 new in      1 requests | open profile @ bpf.co.uk                      | closed the site refused: challenge:cf-mitigated
+        0 new in      3 requests | open list @ shapa.co.uk                       | awake 
+        0 new in      2 requests | open list @ gtma.co.uk                        | awake 
+        0 new in      2 requests | open list @ automate-uk.com                   | awake 
+        0 new in      0 requests | visit @ gtma.co.uk                            | awake 
+        0 new in      2 requests | open list @ midlandsaerospace.org.uk          | awake 
+        0 new in      1 requests | visit @ automate-uk.com                       | awake 
+        0 new in      0 requests | open profile @ midlandsaerospace.org.uk       | awake 
+        0 new in      0 requests | visit @ aerospacewalesforum.com               | awake 
+        0 new in      0 requests | visit @ bfpa.co.uk                            | awake 
+  graph: {'Company': 180, 'Contact': 83, 'Hub': 51, 'Page': 56, 'Place': 28, 'Query': 1, 'RegistryRecord': 11} {'HAS_CONTACT': 83, 'LINKS_TO': 8, 'LISTED_ON': 179, 'LOCATED_AT': 28, 'OWNED_BY': 11, 'SAME_AS': 3}

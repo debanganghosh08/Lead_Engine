@@ -1,0 +1,157 @@
+{
+ "nodes": [
+  {
+   "id": "fetch",
+   "parent": null,
+   "claim": "One small own fetcher is safer than a framework, because every rule sits at one door",
+   "evidence": "D1; race against Scrapy still open",
+   "score": 0.9,
+   "status": "kept",
+   "when": "2026-12-26 18:13"
+  },
+  {
+   "id": "ladder",
+   "parent": "fetch",
+   "claim": "Climbing 6-12-25-50 finds the fastest clean speed",
+   "evidence": "First run went to 50 on a weak line and lost 26% to timeouts",
+   "score": 0.9,
+   "status": "kept",
+   "when": "2026-12-26 18:13"
+  },
+  {
+   "id": "ladder-down",
+   "parent": "ladder",
+   "claim": "The ladder must also step down when reads time out",
+   "evidence": "D6: Pune run after the change had 0 read timeouts",
+   "score": 0.9,
+   "status": "kept",
+   "when": "2026-12-26 18:13"
+  },
+  {
+   "id": "second-chance",
+   "parent": "ladder",
+   "claim": "Sites that failed only because our own line failed deserve a second try",
+   "evidence": "17:50 run: 13 of 40 sites lost while the Wi-Fi dropped 40% of packets",
+   "score": 0.8,
+   "status": "testing",
+   "when": "2026-12-26 18:13"
+  },
+  {
+   "id": "overture",
+   "parent": null,
+   "claim": "Open place data gives a million Indian places with phone or website",
+   "evidence": "911,905 rows loaded by 18:11 from 76 more blocks; see evidence",
+   "score": 0.95,
+   "status": "kept",
+   "when": "2026-12-26 18:13"
+  },
+  {
+   "id": "overture-remote",
+   "parent": "overture",
+   "claim": "Let DuckDB read the remote files itself",
+   "evidence": "It would open many parallel requests to one host: against the one-a-second rule",
+   "score": 0.2,
+   "status": "failed",
+   "when": "2026-12-26 18:13"
+  },
+  {
+   "id": "adapters",
+   "parent": null,
+   "claim": "Chrome can learn a site's data call without touching the internet itself",
+   "evidence": "unstop.com: 207 scripts, 39 data calls, right list found alone",
+   "score": 0.85,
+   "status": "kept",
+   "when": "2026-12-26 18:13"
+  },
+  {
+   "id": "adapters-menu",
+   "parent": "adapters",
+   "claim": "Pick the answer with most text shown on the page",
+   "evidence": "indiaai.gov.in: it picked the menu; now menus lose and the page's own topic word counts",
+   "score": 0.3,
+   "status": "failed",
+   "when": "2026-12-26 18:13"
+  },
+  {
+   "id": "adapters-robots",
+   "parent": "adapters",
+   "claim": "Startup India and Amazon Jobs as adapter sites",
+   "evidence": "Their robots.txt closes the data address or the scripts; left alone",
+   "score": 0.1,
+   "status": "failed",
+   "when": "2026-12-26 18:13"
+  },
+  {
+   "id": "graph",
+   "parent": null,
+   "claim": "Associations link to other associations, so one seed page is enough",
+   "evidence": "lab/sources/hubs.md: EAMA links to eight member lists",
+   "score": 0.7,
+   "status": "testing",
+   "when": "2026-12-26 18:13"
+  },
+  {
+   "id": "jobs",
+   "parent": null,
+   "claim": "Open board lists plus one feed request per board give live jobs at volume",
+   "evidence": "lab/sources/jobs.md: 19,027 boards can be asked",
+   "score": 0.8,
+   "status": "testing",
+   "when": "2026-12-26 18:13"
+  },
+  {
+   "id": "jobs-workday",
+   "parent": "jobs",
+   "claim": "Workday tenants",
+   "evidence": "429 on the first robots.txt: closed for this run",
+   "score": 0.1,
+   "status": "failed",
+   "when": "2026-12-26 18:13"
+  },
+  {
+   "id": "match-own",
+   "parent": null,
+   "claim": "Our own matcher (block, compare, hard no-rules, group) finds more true copies with fewer wrong links than Splink",
+   "evidence": "evidence/match/splink.json: 929 against 915 of 1,000 copies; 0 against 67 wrong extra links; 24 of 25 of our own-only links right by hand, 7 of 40 of Splink's",
+   "score": 0.9,
+   "status": "kept",
+   "when": "2026-12-26 18:58"
+  },
+  {
+   "id": "match-splink",
+   "parent": "match-own",
+   "claim": "Splink out of the box replaces our matcher",
+   "evidence": "Adds up evidence that is not independent (same call-centre number + same address), so doctors of one hospital are merged. Kept as a measured comparison in lab/splink",
+   "score": 0.3,
+   "status": "failed",
+   "when": "2026-12-26 18:58"
+  },
+  {
+   "id": "page-marker",
+   "parent": null,
+   "claim": "Endless lists can be read by passing on the marker (cursor) the last answer gave, not only by counting pages",
+   "evidence": "commudle.com: 48 rows, second run without a browser (evidence/adapters/second_run.txt)",
+   "score": 0.8,
+   "status": "kept",
+   "when": "2026-12-26 18:58"
+  },
+  {
+   "id": "line-check",
+   "parent": null,
+   "claim": "Silence can be our own weak line. Watch the last 40 first contacts; if 30 % time out, test the line and send again later",
+   "evidence": "Wi-Fi at 40 % signal made healthy sites look dead in the first runs (fetch/line.py, tests/test_line.py)",
+   "score": 0.8,
+   "status": "kept",
+   "when": "2026-12-26 18:58"
+  },
+  {
+   "id": "note-send-time",
+   "parent": null,
+   "claim": "Note the time of a request only when its bytes really leave",
+   "evidence": "The note was made before the write; a busy ledger let the bytes go up to 0.2 s later, so a site could see a gap under 1 s. Found by a server-side test, not from our own log",
+   "score": 0.9,
+   "status": "kept",
+   "when": "2026-12-26 18:58"
+  }
+ ]
+}

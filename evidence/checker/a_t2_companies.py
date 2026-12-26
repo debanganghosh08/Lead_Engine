@@ -1,0 +1,12 @@
+import duckdb
+c=duckdb.connect(); c.execute("set memory_limit='2GB'; set threads=4; set temp_directory='cache/duckdb'; set max_temp_directory_size='6GB'")
+q=lambda s:c.execute(s).fetchall()
+print("place_company", q("select src,count(*),count(distinct entity),count(distinct company),count(*) filter(has_phone or has_website),count(*) filter(has_phone),count(*) filter(has_website),count(distinct own_domain) from 'data/match/place_company.parquet' group by 1"))
+print("all", q("select count(*),count(distinct entity),count(distinct company),count(*) filter(has_phone or has_website),count(distinct own_domain) from 'data/match/place_company.parquet'"))
+print("website_kind", q("select src,website_kind,count(*) from 'data/match/place_company.parquet' group by 1,2 order by 3 desc"))
+print("companies", q("select count(*),count(distinct key),sum(places),sum(source_rows),count(*) filter(len(phones)>0 or website is not null),count(distinct website) from 'data/companies.parquet'"))
+print("companies website_kind", q("select website_kind,count(*),count(distinct website) from 'data/companies.parquet' group by 1"))
+print("level", q("select level,count(*) from 'data/companies.parquet' group by 1"))
+print("top places", q("select name,places,website from 'data/companies.parquet' order by places desc limit 40"))
+print("companies keys not in place_company", q("select count(*) from 'data/companies.parquet' a anti join (select distinct company from 'data/match/place_company.parquet') b on a.key=b.company"))
+print("sources", q("select sources,count(*) from 'data/companies.parquet' group by 1 order by 2 desc"))

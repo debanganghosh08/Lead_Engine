@@ -1,0 +1,561 @@
+[
+ {
+  "ats": "greenhouse",
+  "slug": "stripe",
+  "job_id": "8076652",
+  "title": "Fraud Operations Associate (Mandarin Speaking)",
+  "location": "Bengaluru",
+  "city": null,
+  "country": null,
+  "url": "https://stripe.com/jobs/search?gh_jid=8076652",
+  "india_rule": "place: bengaluru",
+  "outcome": "ok",
+  "http": 200,
+  "final": "https://stripe.com/careers/search?gh_jid=8076652",
+  "size": 129563,
+  "page_title": "Stripe Careers | Open Roles",
+  "title_on_page": false,
+  "india_on_page": [
+   "\"IN\"",
+   "Bengaluru",
+   "India"
+  ],
+  "ld_country": []
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "emergentlabsinc",
+  "job_id": "4187107009",
+  "title": "Senior Software Engineer - Infrastructure Security",
+  "location": "Bengaluru",
+  "city": null,
+  "country": null,
+  "url": "https://job-boards.greenhouse.io/emergentlabsinc/jobs/4187107009",
+  "india_rule": "place: bengaluru",
+  "outcome": "ok",
+  "http": 200,
+  "final": "https://job-boards.greenhouse.io/emergentlabsinc/jobs/4187107009",
+  "size": 45704,
+  "page_title": "Job Application for Senior Software  Engineer - Infrastructure Security at Emergent Labs",
+  "title_on_page": true,
+  "india_on_page": [
+   "Bengaluru"
+  ],
+  "ld_country": []
+ },
+ {
+  "ats": "lever",
+  "slug": "neuron7",
+  "job_id": "3e60a8eb-2c2a-4a5d-9a48-ebb1ab3713ff",
+  "title": "Software Engineer (Java)",
+  "location": "Bengaluru",
+  "city": null,
+  "country": "IN",
+  "url": "https://jobs.lever.co/neuron7/3e60a8eb-2c2a-4a5d-9a48-ebb1ab3713ff",
+  "india_rule": "country field",
+  "outcome": "ok",
+  "http": 200,
+  "final": "https://jobs.lever.co/neuron7/3e60a8eb-2c2a-4a5d-9a48-ebb1ab3713ff",
+  "size": 726975,
+  "page_title": "Neuron 7 - Software Engineer (Java)",
+  "title_on_page": true,
+  "india_on_page": [
+   "Bangalore",
+   "Bengaluru",
+   "India"
+  ],
+  "ld_country": []
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "ensono",
+  "job_id": "4759829005",
+  "title": "Senior AS400 Administrator",
+  "location": "Hyderabad, India",
+  "city": null,
+  "country": null,
+  "url": "https://ensono.com/company/careers/jobs-board/?gh_jid=4759829005",
+  "india_rule": "text: india",
+  "outcome": "refused:challenge",
+  "http": 403,
+  "final": "https://ensono.com/company/careers/jobs-board/?gh_jid=4759829005",
+  "size": 5215,
+  "page_title": "Just a moment...",
+  "title_on_page": false,
+  "india_on_page": [],
+  "ld_country": []
+ },
+ {
+  "ats": "ashby",
+  "slug": "lilt-production",
+  "job_id": "8e975c04-b574-4aac-a6ef-098d4779d4dd",
+  "title": "Subject Matter Expert \u2013 Healthcare & Social Assistance (Hindi) \u2013 Remote",
+  "location": "India (Remote)",
+  "city": "New Delhi",
+  "country": "India",
+  "url": "https://jobs.ashbyhq.com/lilt-production/8e975c04-b574-4aac-a6ef-098d4779d4dd",
+  "india_rule": "country field",
+  "outcome": "ok",
+  "http": 200,
+  "final": "https://jobs.ashbyhq.com/lilt-production/8e975c04-b574-4aac-a6ef-098d4779d4dd",
+  "size": 30670,
+  "page_title": "Subject Matter Expert \u2013 Healthcare & Social Assistance (Hindi) \u2013 Remote @ LILT (Production",
+  "title_on_page": true,
+  "india_on_page": [
+   "Delhi",
+   "India"
+  ],
+  "ld_country": [
+   "\"India\""
+  ]
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "neuraflash",
+  "job_id": "6218552004",
+  "title": "Salesforce Technical Architect, AI and Agentforce",
+  "location": "Remote - India (Bengaluru, Chennai, Gurugram, Hyderabad, Noida, or Pune Only)",
+  "city": null,
+  "country": null,
+  "url": "https://job-boards.greenhouse.io/neuraflash/jobs/6218552004",
+  "india_rule": "text: india",
+  "outcome": "ok",
+  "http": 200,
+  "final": "https://job-boards.greenhouse.io/neuraflash/jobs/6218552004",
+  "size": 85996,
+  "page_title": "Job Application for Salesforce Technical Architect, AI and Agentforce at NeuraFlash, Part ",
+  "title_on_page": true,
+  "india_on_page": [
+   "Bengaluru",
+   "Chennai",
+   "Gurugram",
+   "Hyderabad",
+   "India"
+  ],
+  "ld_country": []
+ },
+ {
+  "ats": "ashby",
+  "slug": "kong",
+  "job_id": "1f21e880-cf33-4b3f-ad9c-6dc2e043047a",
+  "title": "Enterprise Account Executive",
+  "location": "Maharashtra, India",
+  "city": "Pune",
+  "country": "India",
+  "url": "https://jobs.ashbyhq.com/kong/1f21e880-cf33-4b3f-ad9c-6dc2e043047a",
+  "india_rule": "country field",
+  "outcome": "ok",
+  "http": 200,
+  "final": "https://jobs.ashbyhq.com/kong/1f21e880-cf33-4b3f-ad9c-6dc2e043047a",
+  "size": 32752,
+  "page_title": "Enterprise Account Executive @ Kong",
+  "title_on_page": true,
+  "india_on_page": [
+   "India",
+   "Pune"
+  ],
+  "ld_country": [
+   "\"India\""
+  ]
+ },
+ {
+  "ats": "lever",
+  "slug": "portagepointpartners",
+  "job_id": "afec8521-60e3-4074-a1ae-57d197ffe9c3",
+  "title": "Director, Investment Banking",
+  "location": "Gurgaon; Mumbai",
+  "city": null,
+  "country": "IN",
+  "url": "https://jobs.lever.co/portagepointpartners/afec8521-60e3-4074-a1ae-57d197ffe9c3",
+  "india_rule": "country field",
+  "outcome": "ok",
+  "http": 200,
+  "final": "https://jobs.lever.co/portagepointpartners/afec8521-60e3-4074-a1ae-57d197ffe9c3",
+  "size": 728980,
+  "page_title": "Portage Point Partners - Director, Investment Banking",
+  "title_on_page": true,
+  "india_on_page": [
+   "Gurgaon",
+   "India",
+   "Mumbai"
+  ],
+  "ld_country": []
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "ashfieldadvisory",
+  "job_id": "7667734",
+  "title": "Global Consultant, Lifesciences",
+  "location": "Gurugram, India",
+  "city": null,
+  "country": null,
+  "url": "https://job-boards.greenhouse.io/ashfieldadvisory/jobs/7667734",
+  "india_rule": "text: india",
+  "outcome": "ok",
+  "http": 200,
+  "final": "https://job-boards.greenhouse.io/ashfieldadvisory/jobs/7667734",
+  "size": 135611,
+  "page_title": "Job Application for Global Consultant, Lifesciences at Inizio Ignite",
+  "title_on_page": true,
+  "india_on_page": [
+   "Delhi",
+   "Gurugram",
+   "India"
+  ],
+  "ld_country": []
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "vmlenterprisesolutions",
+  "job_id": "8899575002",
+  "title": "Lead Magento App Builder Consultant",
+  "location": "Noida, India",
+  "city": null,
+  "country": null,
+  "url": "https://job-boards.greenhouse.io/vmlenterprisesolutions/jobs/8899575002",
+  "india_rule": "text: india",
+  "outcome": "ok",
+  "http": 200,
+  "final": "https://job-boards.greenhouse.io/vmlenterprisesolutions/jobs/8899575002",
+  "size": 59013,
+  "page_title": "Job Application for  Lead Magento App Builder Consultant at VML/WPP Enterprise Solutions",
+  "title_on_page": true,
+  "india_on_page": [
+   "India",
+   "Noida"
+  ],
+  "ld_country": []
+ },
+ {
+  "ats": "ashby",
+  "slug": "nivoda",
+  "job_id": "be3f1b59-b69d-480a-adcb-21b23879f614",
+  "title": "Junior CAD Designer (Export Market)",
+  "location": "Mumbai",
+  "city": "Mumbai",
+  "country": "India",
+  "url": "https://jobs.ashbyhq.com/Nivoda/be3f1b59-b69d-480a-adcb-21b23879f614",
+  "india_rule": "country field",
+  "outcome": "ok",
+  "http": 200,
+  "final": "https://jobs.ashbyhq.com/Nivoda/be3f1b59-b69d-480a-adcb-21b23879f614",
+  "size": 23121,
+  "page_title": "Junior CAD Designer (Export Market) @ Nivoda",
+  "title_on_page": true,
+  "india_on_page": [
+   "India",
+   "Mumbai"
+  ],
+  "ld_country": [
+   "\"India\""
+  ]
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "xometry",
+  "job_id": "5222231007",
+  "title": "Principal Software Engineer",
+  "location": "Bangalore, India",
+  "city": null,
+  "country": null,
+  "url": "https://job-boards.greenhouse.io/xometry/jobs/5222231007",
+  "india_rule": "text: india",
+  "outcome": "ok",
+  "http": 200,
+  "final": "https://job-boards.greenhouse.io/xometry/jobs/5222231007",
+  "size": 82006,
+  "page_title": "Job Application for Principal Software Engineer at Xometry",
+  "title_on_page": true,
+  "india_on_page": [
+   "Bangalore",
+   "India"
+  ],
+  "ld_country": []
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "flix",
+  "job_id": "8918683002",
+  "title": "Key Account Manager -Gurugram (Contractual)",
+  "location": "Gurugram",
+  "city": null,
+  "country": null,
+  "url": "https://flix.careers/job/8918683002?gh_jid=8918683002",
+  "india_rule": "place: gurugram",
+  "outcome": "ok",
+  "http": 200,
+  "final": "http://flix.careers/job/?jobid=8918683002?gh_jid=8918683002&gh_jid=8918683002",
+  "size": 64676,
+  "page_title": "Job Detail - Flix Career",
+  "title_on_page": true,
+  "india_on_page": [
+   "Gurugram",
+   "India"
+  ],
+  "ld_country": []
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "okta",
+  "job_id": "8130056",
+  "title": "Staff DevSecOps Engineer, Enterprise Technology",
+  "location": "Bengaluru",
+  "city": null,
+  "country": null,
+  "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8130056",
+  "india_rule": "place: bengaluru",
+  "outcome": "ok",
+  "http": 200,
+  "final": "https://www.okta.com/company/careers/job-listing/?gh_jid=8130056",
+  "size": 266342,
+  "page_title": "Job Listing",
+  "title_on_page": false,
+  "india_on_page": [
+   "India"
+  ],
+  "ld_country": []
+ },
+ {
+  "ats": "lever",
+  "slug": "gohighlevel",
+  "job_id": "7dd65f11-f2f6-43fd-bff4-da44f959a47c",
+  "title": "Lead/Staff Engineer - Applied AI",
+  "location": "India",
+  "city": null,
+  "country": "IN",
+  "url": "https://jobs.lever.co/gohighlevel/7dd65f11-f2f6-43fd-bff4-da44f959a47c",
+  "india_rule": "country field",
+  "outcome": "ok",
+  "http": 200,
+  "final": "https://jobs.lever.co/gohighlevel/7dd65f11-f2f6-43fd-bff4-da44f959a47c",
+  "size": 728091,
+  "page_title": "HighLevel - Lead/Staff Engineer - Applied AI",
+  "title_on_page": true,
+  "india_on_page": [
+   "India"
+  ],
+  "ld_country": []
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "vmlenterprisesolutions",
+  "job_id": "8926555002",
+  "title": "Adobe Analytics & Customer Journey Analytics",
+  "location": "Noida, India",
+  "city": null,
+  "country": null,
+  "url": "https://job-boards.greenhouse.io/vmlenterprisesolutions/jobs/8926555002",
+  "india_rule": "text: india",
+  "outcome": "ok",
+  "http": 200,
+  "final": "https://job-boards.greenhouse.io/vmlenterprisesolutions/jobs/8926555002",
+  "size": 67340,
+  "page_title": "Job Application for Adobe Analytics & Customer Journey Analytics at VML/WPP Enterprise Sol",
+  "title_on_page": true,
+  "india_on_page": [
+   "India",
+   "Noida"
+  ],
+  "ld_country": []
+ },
+ {
+  "ats": "ashby",
+  "slug": "d-matrix",
+  "job_id": "526d15cb-2b1c-470d-ab8c-f1bb277298bd",
+  "title": "Director Platform Diagnostic and Tooling",
+  "location": "Santa Clara",
+  "city": "Bangalore , India",
+  "country": "India",
+  "url": "https://jobs.ashbyhq.com/d-Matrix/526d15cb-2b1c-470d-ab8c-f1bb277298bd",
+  "india_rule": "country field",
+  "outcome": "ok",
+  "http": 200,
+  "final": "https://jobs.ashbyhq.com/d-Matrix/526d15cb-2b1c-470d-ab8c-f1bb277298bd",
+  "size": 45470,
+  "page_title": "Director Platform Diagnostic and Tooling @ d-Matrix",
+  "title_on_page": true,
+  "india_on_page": [
+   "Bangalore",
+   "India"
+  ],
+  "ld_country": [
+   "\"India\""
+  ]
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "agency",
+  "job_id": "4660047101",
+  "title": "Urdu Language Specialist - Freelance AI Trainer Project",
+  "location": "India",
+  "city": null,
+  "country": null,
+  "url": "https://job-boards.eu.greenhouse.io/agency/jobs/4660047101",
+  "india_rule": "text: india",
+  "outcome": "ok",
+  "http": 200,
+  "final": "https://job-boards.eu.greenhouse.io/agency/jobs/4660047101",
+  "size": 73304,
+  "page_title": "Job Application for Urdu Language Specialist - Freelance AI Trainer Project at Meridial",
+  "title_on_page": true,
+  "india_on_page": [
+   "\"IN\"",
+   "India"
+  ],
+  "ld_country": []
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "wpp",
+  "job_id": "8902047002",
+  "title": "Professional Services Solution Consultant",
+  "location": "Gurugram, Haryana, India",
+  "city": null,
+  "country": null,
+  "url": "https://job-boards.greenhouse.io/wpp/jobs/8902047002",
+  "india_rule": "text: india",
+  "outcome": "ok",
+  "http": 200,
+  "final": "https://job-boards.greenhouse.io/wpp/jobs/8902047002",
+  "size": 96710,
+  "page_title": "page_title",
+  "title_on_page": true,
+  "india_on_page": [
+   "Gurugram",
+   "India"
+  ],
+  "ld_country": []
+ },
+ {
+  "ats": "lever",
+  "slug": "levelai",
+  "job_id": "0e0cd345-09e0-4da3-87a5-75315d99c75d",
+  "title": "Senior Site Reliability Engineer (Noida, BLR, India)",
+  "location": "Noida; Bengaluru",
+  "city": null,
+  "country": "IN",
+  "url": "https://jobs.lever.co/levelai/0e0cd345-09e0-4da3-87a5-75315d99c75d",
+  "india_rule": "country field",
+  "outcome": "http_error",
+  "http": 404,
+  "final": "https://jobs.lever.co/levelai/0e0cd345-09e0-4da3-87a5-75315d99c75d",
+  "size": 297429,
+  "page_title": "Not found \u2013\u00a0404 error",
+  "title_on_page": false,
+  "india_on_page": [],
+  "ld_country": []
+ },
+ {
+  "ats": "ashby",
+  "slug": "atlys",
+  "job_id": "c38d563f-842f-4008-b602-b5f14760e840",
+  "title": "Guest Advisory Lead",
+  "location": "Delhi HQ",
+  "city": "New Delhi",
+  "country": "India",
+  "url": "https://jobs.ashbyhq.com/atlys/c38d563f-842f-4008-b602-b5f14760e840",
+  "india_rule": "country field",
+  "outcome": "ok",
+  "http": 200,
+  "final": "https://jobs.ashbyhq.com/atlys/c38d563f-842f-4008-b602-b5f14760e840",
+  "size": 28920,
+  "page_title": "Guest Advisory Lead @ Atlys",
+  "title_on_page": true,
+  "india_on_page": [
+   "Delhi",
+   "India"
+  ],
+  "ld_country": [
+   "\"India\""
+  ]
+ },
+ {
+  "ats": "ashby",
+  "slug": "kantiv",
+  "job_id": "292402aa-cf12-459e-b5c0-615dfbdd2aa4",
+  "title": "DevOps Engineer - Security and Compliance",
+  "location": "Remote - India",
+  "city": null,
+  "country": "India",
+  "url": "https://jobs.ashbyhq.com/kantiv/292402aa-cf12-459e-b5c0-615dfbdd2aa4",
+  "india_rule": "country field",
+  "outcome": "ok",
+  "http": 200,
+  "final": "https://jobs.ashbyhq.com/kantiv/292402aa-cf12-459e-b5c0-615dfbdd2aa4",
+  "size": 69174,
+  "page_title": "DevOps Engineer - Security and Compliance @ Kantiv (formerly Joist AI)",
+  "title_on_page": true,
+  "india_on_page": [
+   "India"
+  ],
+  "ld_country": [
+   "\"India\""
+  ]
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "janes",
+  "job_id": "4557504101",
+  "title": "Don't see what you are looking for?",
+  "location": "Americas; APAC; Arlington, Virginia, United States; Australia; Bengaluru, Karnataka, India; Canberra, Australian Capital Territory, Australia; Croydon, England, United Kingdom; Dubai, United Arab Emirates; EMEA; France; France - Remote; Germany; Germany - Remote; India; Italy; Italy - Remote; Japan; Manchester, England, United Kingdom; Netherlands; Netherlands - Remote; North America; North America - Remote; Singapore; Singapore - Remote; Tampa, Florida, United States; UAE; United Kingdom; \u6e2f\u533a, T",
+  "city": null,
+  "country": null,
+  "url": "https://job-boards.eu.greenhouse.io/janes/jobs/4557504101?gh_jid=4557504101",
+  "india_rule": "text: india",
+  "outcome": "ok",
+  "http": 200,
+  "final": "https://job-boards.eu.greenhouse.io/janes/jobs/4557504101?gh_jid=4557504101",
+  "size": 52444,
+  "page_title": "Job Application for Don't see what you are looking for? at Janes",
+  "title_on_page": true,
+  "india_on_page": [
+   "Bengaluru",
+   "India"
+  ],
+  "ld_country": []
+ },
+ {
+  "ats": "greenhouse",
+  "slug": "ensono",
+  "job_id": "4729485005",
+  "title": "Expert Middleware Engineer",
+  "location": "Bengaluru, India; Chennai, India; Hyderabad, India; Pune, India",
+  "city": null,
+  "country": null,
+  "url": "https://ensono.com/company/careers/jobs-board/?gh_jid=4729485005",
+  "india_rule": "text: india",
+  "outcome": "refused:parked",
+  "http": null,
+  "final": "https://ensono.com/company/careers/jobs-board/?gh_jid=4729485005",
+  "size": 0,
+  "page_title": null,
+  "title_on_page": false,
+  "india_on_page": [],
+  "ld_country": []
+ },
+ {
+  "ats": "teamtailor",
+  "slug": "etraveligroup",
+  "job_id": "8647458",
+  "title": "Associate Manager - Refunds",
+  "location": "Mumbai, India, IN",
+  "city": "Mumbai",
+  "country": "IN",
+  "url": "https://etraveligroup.teamtailor.com/jobs/8647458-associate-manager-refunds",
+  "india_rule": "country field",
+  "outcome": "ok",
+  "http": 200,
+  "final": "https://etraveligroup.teamtailor.com/jobs/8647458-associate-manager-refunds",
+  "size": 55410,
+  "page_title": "Associate Manager - Refunds - Etraveli Group",
+  "title_on_page": true,
+  "india_on_page": [
+   "\"IN\"",
+   "India",
+   "Mumbai"
+  ],
+  "ld_country": [
+   "\"IN\""
+  ]
+ }
+]

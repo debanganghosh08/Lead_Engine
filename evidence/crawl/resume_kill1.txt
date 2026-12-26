@@ -1,0 +1,6 @@
+killed: 19:34:24; first request after the restart: 19:34:27; 19,970 requests since
+pages before the kill: 12,549; now: 20,526
+pages lost: 0; pages whose content changed: 0; addresses lost: 0; finished addresses that are open again: 0
+addresses answered with 200 before the kill and asked again after it: 0 (pass: 50 or fewer)
+parked before: 152; no longer parked: 0; requests to a parked site after the restart: 0
+PASS

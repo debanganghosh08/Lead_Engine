@@ -1,0 +1,13 @@
+Opening https://zealong.com/product-category/origins-collection/
+list found in the page layout: 15 rows from https://zealong.com/product-category/origins-collection/
+15 rows, read by: list found in the page layout
+  csv      C:\Projects\AIOS\Content_creation_starting\lead_engine\exports\checkb-t11-02.csv
+  json     C:\Projects\AIOS\Content_creation_starting\lead_engine\exports\checkb-t11-02.json
+  txt      C:\Projects\AIOS\Content_creation_starting\lead_engine\exports\checkb-t11-02.txt
+  parquet  C:\Projects\AIOS\Content_creation_starting\lead_engine\exports\checkb-t11-02.parquet
+  xlsx     C:\Projects\AIOS\Content_creation_starting\lead_engine\exports\checkb-t11-02.xlsx
+
+real	0m7.375s
+user	0m0.000s
+sys	0m0.015s
+exit 0

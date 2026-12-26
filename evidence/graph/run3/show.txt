@@ -1,0 +1,219 @@
+Run grow-uk-eng-3
+  seed https://www.btma.org/ | niche: engineering and manufacturing | place: United Kingdom
+  12020 requests, 33.9 minutes, 249.7 MB in the last session | stopped: your limit of 12000 requests is reached
+  new companies {'waiting': 3316, 'L0': 374, 'L1': 160, 'L2': 422, 'L3': 852} | on the seed's own list (not counted) {'waiting': 63, 'L0': 2, 'L2': 2, 'L3': 14} | same company under two addresses 21
+  hubs:
+     257 new L3,  492 read,  492 first found here | automate-uk.com              PPMA Automation Robotics Trade Association         | lists companies
+     102 new L3,  136 read,  136 first found here | bcsa.org.uk                  British Constructional Steelwork Association       | lists companies
+      91 new L3,  148 read,  148 first found here | bssa.org.uk                  British Stainless Steel Association                | lists companies
+      69 new L3,  163 read,  171 first found here | gambica.org.uk               Gambica                                            | lists companies
+      66 new L3,  103 read,  103 first found here | shapa.co.uk                  Solids Handling & Processing Association           | lists companies
+      45 new L3,  100 read,  120 first found here | alfed.org.uk                 ALFED                                              | lists companies
+      40 new L3,   63 read,   63 first found here | plastikcity.co.uk            PlastikCity                                        | lists companies
+      27 new L3,   82 read,   82 first found here | thebesa.com                  UK Trade Association For Building Engineering Serv | lists companies
+      25 new L3,   65 read,   65 first found here | bfpa.co.uk                   British Fluid Power Association                    | lists companies
+      17 new L3,   33 read,   49 first found here | lrwa.org.uk                  Liquid Roofing and Waterproofing Association       | lists companies
+      17 new L3,   23 read,   23 first found here | spra.org.uk                  The Scottish Plastics & Rubber Association         | lists companies
+      16 new L3,   19 read,   19 first found here | bcas.org.uk                  British Compressed Air Society                     | lists companies
+      15 new L3,   25 read,   25 first found here | galvanizing.org.uk           Galvanizers Association                            | lists companies
+       7 new L3,   34 read,   34 first found here | afbe.org.uk                  Association For Black and Minority Ethnic Engineer | lists companies
+       6 new L3,   10 read,   10 first found here | epf-uk.org                   Edge Protection Federation                         | lists companies
+       6 new L3,   10 read,   10 first found here | mhea.co.uk                   The Materials Handling Engineers’ Association (MHE | lists companies
+       6 new L3,    8 read,    8 first found here | welding-world.com            Welding World Association                          | lists companies
+       4 new L3,   20 read,   20 first found here | uknest.org                   UK Nest                                            | lists companies
+       4 new L3,   16 read,   18 first found here | recyclemetals.org            Trade Association|Scrap metal recycling| Yards rep | lists companies
+       3 new L3,    6 read,  250 first found here | cw-chamber.co.uk             Coventry and Warwickshire Chamber of Commerce      | lists companies
+       2 new L3,   19 read, 1176 first found here | campdenbri.co.uk             CAMPDEN BRI                                        | lists companies
+       2 new L3,   18 read,   26 first found here | coesia.com                   Coesia: Industrial and Packaging Solutions         | lists companies
+       2 new L3,   16 read,   16 first found here | slas.org                     SOCIETY FOR LABORATORY AUTOMATION AND SCREENING    | lists companies
+       1 new L3,   26 read,  179 first found here | eurovent.eu                  European HVACR Industry Association                | lists companies
+       1 new L3,   14 read,   79 first found here | pemanet.org                  Process Equipment Manufacturers' Association       | lists companies
+       0 new L3,   18 read,   81 first found here | btma.org                     British Turned Parts Manufacturing Association     | lists companies
+       0 new L3,   20 read,   45 first found here | rehva.eu                     Federation of European Heating, Ventilation and Ai | lists companies
+       0 new L3,   12 read,   19 first found here | cicm.com                     CICM Chartered Institute of Credit Management (CIC | lists companies
+       0 new L3,   19 read,   19 first found here | eurovent.me                  Home - Eurovent Middle East                        | lists companies
+       0 new L3,    8 read,   16 first found here | twosidesna.org               Two Sides North America                            | lists companies
+       0 new L3,   11 read,   11 first found here | pmmi.org                     PMMI, The Association for Packaging and Processing | lists companies
+       0 new L3,    9 read,    9 first found here | eurovent-marketintelligence.eu Home - Eurovent Market Intelligence                | lists companies
+       0 new L3,    3 read,    3 first found here | ice-cream.org                The Ice Cream Alliance                             | lists companies
+       0 new L3,    2 read,    2 first found here | imarest.org                  IMarEST                                            | lists companies
+       0 new L3,    1 read,    1 first found here | alupro.org.uk                Alupro - The Aluminium Packaging Recycling Organis | lists companies
+       0 new L3,    1 read,    1 first found here | eama.info                    Engineering and Machinery Alliance                 | lists companies
+       0 new L3,    1 read,    1 first found here | midlandsaerospace.org.uk     Midlands Aerospace Alliance                        | lists companies
+       0 new L3,    1 read,    1 first found here | nrcma.org                    National Railroad Construction and Maintenance Ass | lists companies
+       0 new L3,    0 read,  217 first found here | moraychamber.co.uk           Moray Chamber of Commerce                          | lists companies
+       0 new L3,    0 read,  116 first found here | ferfa.org.uk                 FeRFA - The Resin Flooring Association             | lists companies
+       0 new L3,    0 read,   78 first found here | builduk.org                  Build UK                                           | lists companies
+       0 new L3,    0 read,   69 first found here | esauk.org                    Home                                               | lists companies
+       0 new L3,    0 read,   68 first found here | bsif.co.uk                   British Safety Industry Federation                 | lists companies
+       0 new L3,    0 read,   65 first found here | allmi.com                    The Trade Association for the Lorry Loader Industr | lists companies
+       0 new L3,    0 read,   63 first found here | craftbakersassociation.co.uk Craft Bakers Association                           | lists companies
+       0 new L3,    0 read,   52 first found here | cic.org.uk                   Construction Industry Council                      | lists companies
+       0 new L3,    0 read,   51 first found here | thamesvalleychamber.co.uk    Welcome to Thames Valley Chamber of Commerce       | lists companies
+       0 new L3,    0 read,   47 first found here | etad.com                     ETAD - Working together for safer colorants        | lists companies
+       0 new L3,    0 read,   34 first found here | xing.com                     XING - Finde den Job, der zu Dir passt. Oder lass  | lists companies
+       0 new L3,    0 read,   26 first found here | exportpartnersuk.org.uk      Export Partners UK                                 | lists companies
+       0 new L3,    0 read,   21 first found here | dorsetchamber.co.uk          Dorset Chamber - Dorset Chamber                    | lists companies
+       0 new L3,    0 read,   14 first found here | sdc.org.uk                   Society of Dyers and Colourists - SDC              | lists companies
+       0 new L3,    0 read,   11 first found here | wsta.co.uk                   The Wine and Spirit Trade Association              | lists companies
+       0 new L3,    0 read,    5 first found here | uspoultry.org                Welcome to the USPOULTRY Web Site                  | lists companies
+       0 new L3,    0 read,    4 first found here | bfff.co.uk                   British Frozen Food Federation (BFFF)              | lists companies
+       0 new L3,    0 read,    1 first found here | bpiflabels.org.uk            BPIF Labels - British Printing Industries Federati | lists companies
+       0 new L3,    0 read,    1 first found here | foodprotection.org           International Association for Food Protection      | lists companies
+       0 new L3,    0 read,    0 first found here | abhi.org.uk                  Welcome to the Association of British HealthTech I | open
+       0 new L3,    0 read,    0 first found here | achilles.com                 Achilles                                           | open
+       0 new L3,    0 read,    0 first found here | aea.uk.com                   The Agricultural Engineers Association             | closed
+       0 new L3,    0 read,    0 first found here | aerometalsalliance.com       Aero Metals Alliance (AMA)                         | open
+       0 new L3,    0 read,    0 first found here | aerospace.co.uk              North West Aerospace Alliance                      | open
+       0 new L3,    0 read,    0 first found here | aerospacewalesforum.com      The trade body for Wales' Aerospace, Defence, MRO  | open
+       0 new L3,    0 read,    0 first found here | afsinc.org                   afsinc.org                                         | closed
+       0 new L3,    0 read,    0 first found here | agindustries.org.uk          Agricultural Industries Confederation              | open
+       0 new L3,    0 read,    0 first found here | ahtins.com                   ahtins.com                                         | closed
+       0 new L3,    0 read,    0 first found here | alliancetooling.co.uk        Alliance Tooling                                   | open
+       0 new L3,    0 read,    0 first found here | aluminum.org                 aluminum.org                                       | closed
+       0 new L3,    0 read,    0 first found here | applegate.co.uk              applegate.co.uk                                    | closed
+       0 new L3,    0 read,    0 first found here | avetta.com                   Contractor Risk Management & Supply Chain Safety   | lists companies
+       0 new L3,    0 read,    0 first found here | bakersfederation.org.uk      The Federation of Bakers                           | closed
+       0 new L3,    0 read,    0 first found here | bcmpa.org.uk                 The Association for Contract Manufacturing, Packin | open
+       0 new L3,    0 read,    0 first found here | bcorporation.net             bcorporation.net                                   | closed
+       0 new L3,    0 read,    0 first found here | becbusinesscluster.co.uk     Networking events in Cumbria                       | open
+       0 new L3,    0 read,    0 first found here | bir.org                      BIR - Home of BIR                                  | open
+       0 new L3,    0 read,    0 first found here | blockmarktech.com            blockmarktech.com                                  | closed
+       0 new L3,    0 read,    0 first found here | bmta.co.uk                   British Measurement & Testing Association          | open
+       0 new L3,    0 read,    0 first found here | bpf.co.uk                    British Plastics Federation                        | closed
+       0 new L3,    0 read,    0 first found here | british-business-bank.co.uk  british-business-bank.co.uk                        | closed
+       0 new L3,    0 read,    0 first found here | britishsoftdrinks.com        The British Soft Drinks Association Limited        | closed
+       0 new L3,    0 read,    0 first found here | calameo.com                  calameo.com                                        | closed
+       0 new L3,    0 read,    0 first found here | cari-acir.org                Canadian Association of Recycling Industries       | open
+       0 new L3,    0 read,    0 first found here | catapult.org.uk              catapult.org.uk                                    | closed
+       0 new L3,    0 read,    0 first found here | cbi.org.uk                   cbi.org.uk                                         | closed
+       0 new L3,    0 read,    0 first found here | cbuilde.com                  Chartered Association of Building Engineers        | closed
+       0 new L3,    0 read,    0 first found here | cesa.org.uk                  CESA Ltd t/a Foodservice Equipment Association     | closed
+       0 new L3,    0 read,    0 first found here | coatings.org.uk              British Coatings Federation Ltd                    | closed
+       0 new L3,    0 read,    0 first found here | constructionline.co.uk       Constructionline - Pre-qualified Construction Cont | open
+       0 new L3,    0 read,    0 first found here | constructionproducts.org.uk  Construction Products Association                  | lists companies
+       0 new L3,    0 read,    0 first found here | conveyconference.com         conveyconference.com                               | closed
+       0 new L3,    0 read,    0 first found here | cookiedatabase.org           cookiedatabase.org                                 | closed
+       0 new L3,    0 read,    0 first found here | cscs.uk.com                  cscs.uk.com                                        | closed
+       0 new L3,    0 read,    0 first found here | docsend.com                  docsend.com                                        | closed
+       0 new L3,    0 read,    0 first found here | ethicspoint.eu               ethicspoint.eu                                     | closed
+       0 new L3,    0 read,    0 first found here | fdf.org.uk                   Welcome to the Food and Drink Federation           | lists companies
+       0 new L3,    0 read,    0 first found here | g2.com                       g2.com                                             | closed
+       0 new L3,    0 read,    0 first found here | geaps.com                    GEAPS - Home Page                                  | open
+       0 new L3,    0 read,    0 first found here | getcontrast.io               getcontrast.io                                     | closed
+       0 new L3,    0 read,    0 first found here | global-print.org             global-print.org                                   | closed
+       0 new L3,    0 read,    0 first found here | glueup.com                   glueup.com                                         | closed
+       0 new L3,    0 read,    0 first found here | goldenscoop.co.uk            Golden Scoop Awards — The UK's premier ice cream c | open
+       0 new L3,    0 read,    0 first found here | gtma.co.uk                   gtma.co.uk                                         | closed
+       0 new L3,    0 read,    0 first found here | hs-sites.com                 hs-sites.com                                       | closed
+       0 new L3,    0 read,    0 first found here | hubspot-cta-redirect-eu1-prod.s3.amazonaws.com hubspot-cta-redirect-eu1-prod.s3.amazonaws.com     | closed
+       0 new L3,    0 read,    0 first found here | hubspotusercontent-na1.net   hubspotusercontent-na1.net                         | closed
+       0 new L3,    0 read,    0 first found here | internationalcopper.org      International Copper Association                   | open
+       0 new L3,    0 read,    0 first found here | internationaltin.org         International Tin Association                      | open
+       0 new L3,    0 read,    0 first found here | ipaf.org                     ipaf.org                                           | closed
+       0 new L3,    0 read,    0 first found here | isri.org                     isri.org                                           | closed
+       0 new L3,    0 read,    0 first found here | ksgrainandfeed.org           Kansas Grain and Feed Association                  | open
+       0 new L3,    0 read,    0 first found here | kununu.com                   kununu.com                                         | closed
+       0 new L3,    0 read,    0 first found here | logosoftwear.com             logosoftwear.com                                   | closed
+       0 new L3,    0 read,    0 first found here | machexhibition.com           machexhibition.com                                 | closed
+       0 new L3,    0 read,    0 first found here | madeinbritain.org            madeinbritain.org                                  | closed
+       0 new L3,    0 read,    0 first found here | madesmarter.uk               UK Digital Manufacturing advice & innovation       | open
+       0 new L3,    0 read,    0 first found here | mailchi.mp                   mailchi.mp                                         | closed
+       0 new L3,    0 read,    0 first found here | malg.org.uk                  Money Advice Liaison Group                         | open
+       0 new L3,    0 read,    0 first found here | mapyourshow.com              PACK EXPO Southeast 2027                           | open
+       0 new L3,    0 read,    0 first found here | mcrma.co.uk                  mcrma.co.uk                                        | closed
+       0 new L3,    0 read,    0 first found here | medilinkmidlands.com         medilinkem.com                                     | open
+       0 new L3,    0 read,    0 first found here | mrai.org.in                  MRAI, Material Recycling Association of India, Met | open
+       0 new L3,    0 read,    0 first found here | mta.org.uk                   Manufacturing Technologies Association             | closed
+       0 new L3,    0 read,    0 first found here | nationalsteelassociation.org.uk National Steel Association Independent Non-for-Pro | open
+       0 new L3,    0 read,    0 first found here | ncausa.org                   National Coffee Association                        | open
+       0 new L3,    0 read,    0 first found here | necc.co.uk                   Welcome to the North East Chamber                  | lists companies
+       0 new L3,    0 read,    0 first found here | nfrc.co.uk                   UK's largest roofing association                   | open
+       0 new L3,    0 read,    0 first found here | nw7design.co.uk              nw7design.co.uk                                    | closed
+       0 new L3,    0 read,    0 first found here | oceandecade.org              oceandecade.org                                    | closed
+       0 new L3,    0 read,    0 first found here | oeuk.org.uk                  OGUK                                               | lists companies
+       0 new L3,    0 read,    0 first found here | onlinemarketbase.org         onlinemarketbase.org                               | closed
+       0 new L3,    0 read,    0 first found here | openfield.co.uk              openfield                                          | open
+       0 new L3,    0 read,    0 first found here | opxleadershipnetwork.org     opxleadershipnetwork.org                           | closed
+       0 new L3,    0 read,    0 first found here | org.co.uk                    Food Service Packaging Association                 | closed
+       0 new L3,    0 read,    0 first found here | picon.com                    Printing Industry Confederation                    | lists companies
+       0 new L3,    0 read,    0 first found here | pixl8.com                    Association management software and member website | lists companies
+       0 new L3,    0 read,    0 first found here | pmmda.org.uk                 PMMDA                                              | open
+       0 new L3,    0 read,    0 first found here | professionalsalesassociation.co.uk Professional Sales Association                     | open
+       0 new L3,    0 read,    0 first found here | prosource.org                prosource.org                                      | closed
+       0 new L3,    0 read,    0 first found here | rcsreg.com                   rcsreg.com                                         | closed
+       0 new L3,    0 read,    0 first found here | reachactivatedcarbon.eu      Activated Carbon Consortium                        | open
+       0 new L3,    0 read,    0 first found here | readymembership.com          Award-winning unified association & member managem | open
+       0 new L3,    0 read,    0 first found here | reddit.com                   reddit.com                                         | closed
+       0 new L3,    0 read,    0 first found here | reg.buzz                     reg.buzz                                           | closed
+       0 new L3,    0 read,    0 first found here | reshoring.uk                 reshoring.uk                                       | closed
+       0 new L3,    0 read,    0 first found here | safecontractor.com           safecontractor.com                                 | closed
+       0 new L3,    0 read,    0 first found here | sciencecouncil.org           Home - Science Council                             | open
+       0 new L3,    0 read,    0 first found here | sedex.com                    sedex.com                                          | closed
+       0 new L3,    0 read,    0 first found here | sgs.com                      sgs.com                                            | closed
+       0 new L3,    0 read,    0 first found here | slas-discovery.org           slas-discovery.org                                 | closed
+       0 new L3,    0 read,    0 first found here | slas-technology.org          slas-technology.org                                | closed
+       0 new L3,    0 read,    0 first found here | smcworld.com                 smcworld.com                                       | closed
+       0 new L3,    0 read,    0 first found here | smeclimatehub.org            smeclimatehub.org                                  | closed
+       0 new L3,    0 read,    0 first found here | smenet.org                   smenet.org                                         | closed
+       0 new L3,    0 read,    0 first found here | smmt.co.uk                   UK Motor Trade Association                         | open
+       0 new L3,    0 read,    0 first found here | spa-food.org                 - Seafood Products Association                     | open
+       0 new L3,    0 read,    0 first found here | spra.co.uk                   spra.co.uk                                         | closed
+       0 new L3,    0 read,    0 first found here | termsfeed.com                termsfeed.com                                      | closed
+       0 new L3,    0 read,    0 first found here | tumblr.com                   tumblr.com                                         | closed
+       0 new L3,    0 read,    0 first found here | twosides.info                Two Sides - The sustainable story of print, paper  | open
+       0 new L3,    0 read,    0 first found here | ukmalt.com                   The Maltsters’ Association of Great Britain        | open
+       0 new L3,    0 read,    0 first found here | ukmda.org.uk                 UK Metal Decking Association                       | lists companies
+       0 new L3,    0 read,    0 first found here | ukmha.org.uk                 ukmha.org.uk                                       | closed
+       0 new L3,    0 read,    0 first found here | ukwf.org.uk                  UK Weighing Federation                             | open
+       0 new L3,    0 read,    0 first found here | vbggroup.com                 vbggroup.com                                       | closed
+       0 new L3,    0 read,    0 first found here | w3w.co                       w3w.co                                             | closed
+       0 new L3,    0 read,    0 first found here | website-files.com            website-files.com                                  | closed
+       0 new L3,    0 read,    0 first found here | wes.org.uk                   The Women's Engineering Society                    | open
+       0 new L3,    0 read,    0 first found here | whistleb.com                 whistleb.com                                       | closed
+       0 new L3,    0 read,    0 first found here | xecurify.com                 xecurify.com                                       | closed
+       0 new L3,    0 read,    0 first found here | yell.com                     yell.com                                           | closed
+       0 new L3,    0 read,    0 first found here | zyrosite.com                 zyrosite.com                                       | closed
+    (86 more sites were tried and are not hubs)
+  ways of searching:
+     2327 new in    362 requests | try hub @ hubs                                | awake 
+     1174 new in      4 requests | open list @ campdenbri.co.uk                  | awake 
+     1058 new in    645 requests | open list @ hubs of other trades              | asleep 0 new companies in its last 150 requests
+      940 new in    278 requests | try hub @ companies                           | awake 
+      760 new in    584 requests | look deeper @ companies                       | awake 
+      493 new in    572 requests | open profile @ automate-uk.com                | awake 
+      265 new in   1800 requests | visit @ automate-uk.com                       | awake 
+      172 new in     22 requests | open list @ gambica.org.uk                    | awake 
+      138 new in    153 requests | open profile @ bssa.org.uk                    | awake 
+      136 new in    167 requests | open profile @ bcsa.org.uk                    | awake 
+      122 new in      6 requests | open list @ alfed.org.uk                      | awake 
+      102 new in    415 requests | visit @ bcsa.org.uk                           | awake 
+       91 new in    559 requests | visit @ bssa.org.uk                           | awake 
+       85 new in    442 requests | open profile @ hubs of other trades           | awake 
+       81 new in      2 requests | seed                                          | awake 
+       80 new in    105 requests | open profile @ shapa.co.uk                    | awake 
+       79 new in      9 requests | open list @ pemanet.org                       | awake 
+       71 new in    725 requests | visit @ gambica.org.uk                        | awake 
+       67 new in      6 requests | open list @ thebesa.com                       | awake 
+       66 new in    400 requests | visit @ shapa.co.uk                           | awake 
+       65 new in      4 requests | open list @ bfpa.co.uk                        | awake 
+       55 new in     81 requests | open profile @ btma.org                       | awake 
+       49 new in     53 requests | open profile @ lrwa.org.uk                    | awake 
+       44 new in    361 requests | visit @ alfed.org.uk                          | awake 
+       41 new in     89 requests | open profile @ plastikcity.co.uk              | awake 
+       34 new in    206 requests | visit @ plastikcity.co.uk                     | awake 
+       31 new in    296 requests | visit @ thebesa.com                           | awake 
+       26 new in      5 requests | open list @ btma.org                          | awake 
+       26 new in    288 requests | visit @ bfpa.co.uk                            | awake 
+       25 new in     26 requests | open profile @ rehva.eu                       | awake 
+       23 new in    364 requests | visit @ partner pages of companies            | awake 
+       23 new in      3 requests | open list @ spra.org.uk                       | awake 
+       22 new in      2 requests | open list @ galvanizing.org.uk                | awake 
+       19 new in      2 requests | open list @ bcas.org.uk                       | awake 
+       18 new in      2 requests | open list @ recyclemetals.org                 | awake 
+       17 new in     87 requests | visit @ spra.org.uk                           | awake 
+       17 new in    205 requests | visit @ lrwa.org.uk                           | awake 
+       16 new in     70 requests | visit @ bcas.org.uk                           | awake 
+       15 new in    120 requests | visit @ galvanizing.org.uk                    | awake 
+       14 new in      1 requests | open list @ eurovent.me                       | awake 
+  graph: {'Company': 5367, 'Contact': 3434, 'Hub': 276, 'JobBoard': 16, 'Page': 2889, 'Place': 853, 'Query': 1, 'RegistryRecord': 270} {'HAS_CONTACT': 3460, 'HIRES_ON': 16, 'LINKS_TO': 408, 'LISTED_ON': 4740, 'LOCATED_AT': 882, 'OWNED_BY': 272, 'PARTNER_OF': 841, 'SAME_AS': 145}

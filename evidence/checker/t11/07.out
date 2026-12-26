@@ -1,0 +1,13 @@
+Opening https://nordcham.com.ph/membership-directory/corporate
+list found in the page layout: 96 rows from https://nordcham.com.ph/membership-directory/corporate
+96 rows, read by: list found in the page layout
+  csv      C:\Projects\AIOS\Content_creation_starting\lead_engine\exports\checkb-t11-07.csv
+  json     C:\Projects\AIOS\Content_creation_starting\lead_engine\exports\checkb-t11-07.json
+  txt      C:\Projects\AIOS\Content_creation_starting\lead_engine\exports\checkb-t11-07.txt
+  parquet  C:\Projects\AIOS\Content_creation_starting\lead_engine\exports\checkb-t11-07.parquet
+  xlsx     C:\Projects\AIOS\Content_creation_starting\lead_engine\exports\checkb-t11-07.xlsx
+
+real	0m5.822s
+user	0m0.000s
+sys	0m0.015s
+exit 0

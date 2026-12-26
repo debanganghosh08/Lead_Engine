@@ -1,0 +1,33 @@
+.venv/
+cache/
+data/
+runs/
+_vendor_tmp/*/
+logs/
+keys.env
+__pycache__/
+*.pyc
+*.egg-info/
+exports/
+
+# The repository is public. These stay on the laptop only:
+# saved copies of other people's pages (some carry the site's own keys)
+lab/pages/
+# real phone numbers and emails of companies
+lab/splink/home/
+evidence/app/*.png
+evidence/extract/contacts_*.tsv
+evidence/extract/unseen_pages.tsv
+evidence/graph/run3/companies.csv
+evidence/graph/run3/handcheck_sample.txt
+evidence/match/pairs100.csv
+evidence/match/plant_*.csv
+evidence/checker/a_t10_pairs.txt
+evidence/checker/t11_scores.md
+evidence/checker/ten_urls.md
+evidence/checker/truth_read.py
+evidence/crawl/*.before.json
+# working notes and plans
+WHAT_NEXT.md
+QUESTIONS.md
+docs/AGENT_RULES.md

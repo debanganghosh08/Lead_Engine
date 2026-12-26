@@ -1,0 +1,24 @@
+Resolved 78 packages in 1m 35s
+   Building lead-engine @ file:///C:/Projects/AIOS/Content_creation_starting/lead_engine
+Downloading pillow (6.9MiB)
+      Built lead-engine @ file:///C:/Projects/AIOS/Content_creation_starting/lead_engine
+ Downloaded pillow
+Downloading pdfminer-six (6.3MiB)
+ Downloaded pdfminer-six
+Downloading pypdfium2 (4.0MiB)
+ Downloaded pypdfium2
+Downloading cryptography (3.8MiB)
+ Downloaded cryptography
+Prepared 5 packages in 1m 53s
+Uninstalled 1 package in 3ms
+Installed 10 packages in 308ms
+ + cffi==2.1.1
+ + cryptography==51.0.1
+ ~ lead-engine==0.1.0 (from file:///C:/Projects/AIOS/Content_creation_starting/lead_engine)
+ + pdfminer-six==20260107
+ + pdfplumber==0.11.11
+ + pillow==13.0.0
+ + pycparser==3.12
+ + pypdfium2==5.15.2
+ + python-docx==1.2.0
+ + xlrd==2.0.2

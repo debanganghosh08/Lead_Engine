@@ -1,0 +1,302 @@
+Run grow-uk-eng-2
+  seed https://www.btma.org/ | niche: engineering and manufacturing | place: United Kingdom
+  7139 requests, 12.6 minutes, 141.7 MB in the last session | stopped: stopped by hand at 7,100 requests: it had drifted into cattle societies and housing associations
+  new companies {'waiting': 3766, 'L0': 278, 'L1': 80, 'L2': 194, 'L3': 286} | on the seed's own list (not counted) {'waiting': 31, 'L0': 2, 'L2': 2, 'L3': 10} | same company under two addresses 18
+  hubs:
+      70 new L3,  111 read,  252 first found here | automate-uk.com              PPMA Automation Robotics Trade Association         | lists companies
+      67 new L3,  102 read,  102 first found here | shapa.co.uk                  Solids Handling & Processing Association           | lists companies
+      25 new L3,   40 read,   40 first found here | btma.org.uk                  The British Textile Machinery Association (BTMA)   | lists companies
+      19 new L3,   49 read,  176 first found here | beama.org.uk                 BEAMA                                              | lists companies
+      16 new L3,   19 read,   19 first found here | bcas.org.uk                  British Compressed Air Society                     | lists companies
+      11 new L3,   20 read,   65 first found here | bfpa.co.uk                   British Fluid Power Association                    | lists companies
+      10 new L3,   24 read,  115 first found here | ferfa.org.uk                 FeRFA - The Resin Flooring Association             | lists companies
+       6 new L3,    8 read,    8 first found here | welding-world.com            Welding World Association                          | lists companies
+       4 new L3,   15 read,   61 first found here | craftbakersassociation.co.uk Craft Bakers Association                           | lists companies
+       4 new L3,   12 read,   22 first found here | textileinstitute.org         The Textile Institute                              | lists companies
+       3 new L3,    8 read,  172 first found here | gambica.org.uk               Gambica                                            | lists companies
+       3 new L3,    6 read,   80 first found here | pemanet.org                  Process Equipment Manufacturers' Association       | lists companies
+       2 new L3,   12 read,   97 first found here | sfha.co.uk                   The voice of Scotland’s housing associations.      | lists companies
+       2 new L3,   14 read,   59 first found here | bfbi.org.uk                  BFBi ~ Brewing, Food & Beverage Industry Suppliers | lists companies
+       1 new L3,    7 read,  361 first found here | housing.org.uk               National Housing Federation                        | lists companies
+       1 new L3,    6 read,   24 first found here | beambaking.co.uk             Beam Baking                                        | lists companies
+       1 new L3,    5 read,   20 first found here | aico.co.uk                   Aico                                               | lists companies
+       1 new L3,    9 read,   16 first found here | twosidesna.org               Two Sides North America                            | lists companies
+       1 new L3,    6 read,   15 first found here | exportpartnersuk.org.uk      Export Partners UK                                 | lists companies
+       1 new L3,    9 read,    9 first found here | nationalpigassociation.co.uk National Pig Association                           | lists companies
+       1 new L3,    5 read,    8 first found here | bfa.org.uk                   British Furniture Association                      | lists companies
+       0 new L3,    5 read, 1170 first found here | campdenbri.co.uk             CAMPDEN BRI                                        | lists companies
+       0 new L3,    3 read,  499 first found here | angus.org                    American Angus Association                         | lists companies
+       0 new L3,    4 read,  368 first found here | thencc.org.uk                The NCC                                            | lists companies
+       0 new L3,    9 read,   55 first found here | worldguernseys.org           World Guernsey Cattle Federation                   | lists companies
+       0 new L3,    3 read,   47 first found here | longhorncattlesociety.com    Longhorn Cattle Society                            | lists companies
+       0 new L3,   14 read,   45 first found here | btma.org                     British Turned Parts Manufacturing Association     | lists companies
+       0 new L3,    3 read,   38 first found here | womensaid.org.uk             Women's Aid                                        | lists companies
+       0 new L3,    4 read,   36 first found here | limousin.co.uk               British Limousin Cattle Society                    | lists companies
+       0 new L3,   14 read,   29 first found here | whff.info                    World Holstein Friesian Federation                 | lists companies
+       0 new L3,    5 read,   28 first found here | eca.co.uk                    ECA (Electrical Contractors' Association)          | lists companies
+       0 new L3,    5 read,   28 first found here | eda.org.uk                   Welcome to the Electrical Distributors' Associatio | lists companies
+       0 new L3,    6 read,   28 first found here | holstein-uk.org              Holstein UK                                        | lists companies
+       0 new L3,    2 read,   28 first found here | redrubydevon.co.uk           Devon Cattle Breeders Society                      | lists companies
+       0 new L3,    1 read,   23 first found here | britishlivestockgenetics.co.uk britishlivestockgenetics.com                       | lists companies
+       0 new L3,    4 read,   23 first found here | nifha.org                    NIFHA                                              | lists companies
+       0 new L3,    5 read,   15 first found here | nationalcareforum.org.uk     National Care Forum - Care and support sector      | lists companies
+       0 new L3,    3 read,   13 first found here | jerseycattlesociety.uk       UK Jerseys                                         | lists companies
+       0 new L3,    5 read,   13 first found here | kansascharolais.com          Kansas Charolais Association                       | lists companies
+       0 new L3,    7 read,   11 first found here | pmmi.org                     PMMI, The Association for Packaging and Processing | lists companies
+       0 new L3,    3 read,   11 first found here | wsta.co.uk                   The Wine and Spirit Trade Association              | lists companies
+       0 new L3,    4 read,   10 first found here | nebraskacharolais.org        Nebraska Charolais Association                     | lists companies
+       0 new L3,    7 read,    9 first found here | charolaisusa.com             American International Charolais Association       | lists companies
+       0 new L3,    5 read,    9 first found here | iacharolais.com              Iowa Charolais Breeders Association                | lists companies
+       0 new L3,    4 read,    8 first found here | g320.org                     Home                                               | lists companies
+       0 new L3,    4 read,    7 first found here | muircroft.co.uk              MuirCroft Housing Association                      | lists companies
+       0 new L3,    7 read,    7 first found here | tcoe.co.uk                   Textile Centre for Excellence TCoE                 | lists companies
+       0 new L3,    6 read,    6 first found here | broadlandgroup.org           Broadland Housing Association                      | lists companies
+       0 new L3,    4 read,    6 first found here | livewest.co.uk               LiveWest                                           | lists companies
+       0 new L3,    5 read,    5 first found here | guernseycattle.com           English Guernsey Cattle Society                    | lists companies
+       0 new L3,    5 read,    5 first found here | stonewater.org               Stonewater Housing Association                     | lists companies
+       0 new L3,    5 read,    5 first found here | wagyu.org                    American Wagyu Association                         | lists companies
+       0 new L3,    5 read,    5 first found here | worldwagyucouncil.com        Homepage - World Wagyu Council                     | lists companies
+       0 new L3,    4 read,    4 first found here | connecthousing.org.uk        Connect Housing Association Ltd                    | lists companies
+       0 new L3,    3 read,    3 first found here | fairoakhousing.co.uk         Fairoak Housing Association                        | lists companies
+       0 new L3,    3 read,    3 first found here | ice-cream.org                The Ice Cream Alliance                             | lists companies
+       0 new L3,    3 read,    3 first found here | mhea.co.uk                   The Materials Handling Engineers’ Association (MHE | lists companies
+       0 new L3,    3 read,    3 first found here | suttonhousingsociety.org.uk  Sutton Housing Society Ltd                         | lists companies
+       0 new L3,    3 read,    3 first found here | texel.uk                     British Texel Sheep Society                        | lists companies
+       0 new L3,    3 read,    3 first found here | wcht.org.uk                  Watford Community Housing homepage                 | lists companies
+       0 new L3,    3 read,    3 first found here | wyedean.org                  Wyedean Housing Association Wyedean Housing Associ | lists companies
+       0 new L3,    2 read,    2 first found here | barnsbury.org                Barnsbury Housing Association                      | lists companies
+       0 new L3,    2 read,    2 first found here | pfha.co.uk                   People First Housing Association Ltd               | lists companies
+       0 new L3,    1 read,    1 first found here | britishsimmental.co.uk       British Simmental Cattle Society                   | lists companies
+       0 new L3,    1 read,    1 first found here | castlesandcoasts.co.uk       Castles & Coasts Housing Association               | lists companies
+       0 new L3,    1 read,    1 first found here | communitygateway.co.uk       Community Gateway Association                      | lists companies
+       0 new L3,    1 read,    1 first found here | eama.info                    Engineering and Machinery Alliance                 | lists companies
+       0 new L3,    1 read,    1 first found here | edenha.org.uk                Eden Housing Association                           | lists companies
+       0 new L3,    1 read,    1 first found here | isha.co.uk                   ISHA (Islington and Shoreditch Housing Association | lists companies
+       0 new L3,    1 read,    1 first found here | peabody.org.uk               Peabody housing association                        | lists companies
+       0 new L3,    1 read,    1 first found here | worldguernseys.com           The World Guernsey Cattle Federation               | lists companies
+       0 new L3,    0 read,    0 first found here | aa4s.co.uk                   Affordable Accommodation For Students Association  | closed
+       0 new L3,    0 read,    0 first found here | aberdeen-angus.co.uk         Aberdeen Angus Cattle Society                      | open
+       0 new L3,    0 read,    0 first found here | abhi.org.uk                  Welcome to the Association of British HealthTech I | open
+       0 new L3,    0 read,    0 first found here | adullam.org.uk               Adullam Homes Housing Association Ltd              | open
+       0 new L3,    0 read,    0 first found here | aea.uk.com                   The Agricultural Engineers Association             | closed
+       0 new L3,    0 read,    0 first found here | afandpa.org                  American Forest and Paper Association              | closed
+       0 new L3,    0 read,    0 first found here | agindustries.org.uk          Agricultural Industries Confederation              | open
+       0 new L3,    0 read,    0 first found here | ahtins.com                   ahtins.com                                         | closed
+       0 new L3,    0 read,    0 first found here | aims2001.co.uk               Association of Independent Meat Suppliers          | open
+       0 new L3,    0 read,    0 first found here | akaushi.com                  Home American Akaushi Association                  | open
+       0 new L3,    0 read,    0 first found here | alliance.co.nz               alliance.co.nz                                     | closed
+       0 new L3,    0 read,    0 first found here | alliancehomes.org.uk         NSAH (Alliance Homes) Limited                      | closed
+       0 new L3,    0 read,    0 first found here | almshouses.org               The Almshouse Association                          | open
+       0 new L3,    0 read,    0 first found here | americanbrahman.org          ABBA: American Brahman Breeders Association        | open
+       0 new L3,    0 read,    0 first found here | americantarentaise.org       American Tarentaise Association                    | closed
+       0 new L3,    0 read,    0 first found here | angus.to                     angus.to                                           | closed
+       0 new L3,    0 read,    0 first found here | bakersfederation.org.uk      The Federation of Bakers                           | closed
+       0 new L3,    0 read,    0 first found here | banglaha.org.uk              Bangla Housing Association                         | open
+       0 new L3,    0 read,    0 first found here | bcha.org.uk                  Bournemouth Churches Housing Association (BCHA)    | closed
+       0 new L3,    0 read,    0 first found here | bcmpa.org.uk                 The Association for Contract Manufacturing, Packin | open
+       0 new L3,    0 read,    0 first found here | bdia.org.uk                  The British Dental Industry Association            | open
+       0 new L3,    0 read,    0 first found here | beefimprovement.org          Beef Improvement Federation                        | open
+       0 new L3,    0 read,    0 first found here | beefresearch.ca              beefresearch.ca                                    | closed
+       0 new L3,    0 read,    0 first found here | beefshorthorn.org            Beef Shorthorn Cattle Society                      | lists companies
+       0 new L3,    0 read,    0 first found here | beta-uk.org                  BETA-UK British Equestrian Trade Association       | open
+       0 new L3,    0 read,    0 first found here | bfff.co.uk                   British Frozen Food Federation (BFFF)              | lists companies
+       0 new L3,    0 read,    0 first found here | bheta.co.uk                  British Home Enhancement Trade Association         | lists companies
+       0 new L3,    0 read,    0 first found here | birnbeckhousing.co.uk        Birnbeck Housing Association                       | open
+       0 new L3,    0 read,    0 first found here | blockmarktech.com            blockmarktech.com                                  | closed
+       0 new L3,    0 read,    0 first found here | bmta.co.uk                   British Measurement & Testing Association          | open
+       0 new L3,    0 read,    0 first found here | borderleicesters.co.uk       Society of Border Leicester Breeders               | open
+       0 new L3,    0 read,    0 first found here | bpf.co.uk                    British Plastics Federation                        | closed
+       0 new L3,    0 read,    0 first found here | bpiflabels.org.uk            BPIF Labels - British Printing Industries Federati | lists companies
+       0 new L3,    0 read,    0 first found here | braunvieh.org                Braunvieh Association of America                   | open
+       0 new L3,    0 read,    0 first found here | brightonlionshousing.co.uk   Brighton Lions Housing Society Ltd                 | closed
+       0 new L3,    0 read,    0 first found here | british-business-bank.co.uk  british-business-bank.co.uk                        | closed
+       0 new L3,    0 read,    0 first found here | britishfootwearassociation.co.uk British Footwear Association                       | open
+       0 new L3,    0 read,    0 first found here | britishgoatsociety.com       British Goat Society                               | closed
+       0 new L3,    0 read,    0 first found here | britishsoftdrinks.com        The British Soft Drinks Association Limited        | closed
+       0 new L3,    0 read,    0 first found here | britishwagyu.co.uk           British Wagyu Association                          | open
+       0 new L3,    0 read,    0 first found here | broadacres.org.uk            Broadacres Housing Association Ltd                 | closed
+       0 new L3,    0 read,    0 first found here | calameo.com                  calameo.com                                        | closed
+       0 new L3,    0 read,    0 first found here | careha.org.uk                Care Housing Association                           | open
+       0 new L3,    0 read,    0 first found here | catapult.org.uk              catapult.org.uk                                    | closed
+       0 new L3,    0 read,    0 first found here | cdnangus.ca                  Canadian Angus Association                         | open
+       0 new L3,    0 read,    0 first found here | cesa.org.uk                  CESA Ltd t/a Foodservice Equipment Association     | closed
+       0 new L3,    0 read,    0 first found here | charolais.net.nz             New Zealand Charolais Association                  | open
+       0 new L3,    0 read,    0 first found here | charolaisassociation.com     Charolais Association of Texas                     | closed
+       0 new L3,    0 read,    0 first found here | charollaissheep.com          British Charollais Sheep Society                   | open
+       0 new L3,    0 read,    0 first found here | chicltd.co.uk                Communities and Housing Investment Consortium (CHI | open
+       0 new L3,    0 read,    0 first found here | choiceshousing.co.uk         CHOICES Housing Association Ltd                    | closed
+       0 new L3,    0 read,    0 first found here | chrysalishousing.co.uk       Chrysalis Supported Association                    | open
+       0 new L3,    0 read,    0 first found here | chsgroup.org.uk              The Cambridge Housing Society Limited              | closed
+       0 new L3,    0 read,    0 first found here | clothworkers.co.uk           The Clothworkers’ Company                          | open
+       0 new L3,    0 read,    0 first found here | commercial-interiorsuk.com   Commercial Interiors UK                            | open
+       0 new L3,    0 read,    0 first found here | cookiedatabase.org           cookiedatabase.org                                 | closed
+       0 new L3,    0 read,    0 first found here | cotman-housing.org.uk        Cotman Housing Association Ltd                     | closed
+       0 new L3,    0 read,    0 first found here | crha.org.uk                  Welcome to website of Cornwall Rural Housing Assoc | open
+       0 new L3,    0 read,    0 first found here | crosbyhousing.org.uk         Crosby Housing Association                         | open
+       0 new L3,    0 read,    0 first found here | csha.org.uk                  Chislehurst & Sidcup Housing Association           | open
+       0 new L3,    0 read,    0 first found here | damha.org.uk                 Home page: Durham Aged Mineworkers' Homes Associat | lists companies
+       0 new L3,    0 read,    0 first found here | docsend.com                  docsend.com                                        | closed
+       0 new L3,    0 read,    0 first found here | eldonhousing.org             Eldon Housing Association Ltd Eldon Housing        | open
+       0 new L3,    0 read,    0 first found here | euholsteins.com              The European Holstein and Red Holstein Confederati | open
+       0 new L3,    0 read,    0 first found here | fdf.org.uk                   Welcome to the Food and Drink Federation           | lists companies
+       0 new L3,    0 read,    0 first found here | fea.org.uk                   Foodservice Equipment Association                  | lists companies
+       0 new L3,    0 read,    0 first found here | foodprotection.org           International Association for Food Protection      | open
+       0 new L3,    0 read,    0 first found here | frameworkha.org              Framework Housing Association                      | closed
+       0 new L3,    0 read,    0 first found here | fundraisingregulator.org.uk  fundraisingregulator.org.uk                        | closed
+       0 new L3,    0 read,    0 first found here | fusion21.co.uk               Fusion21 Procurement Services                      | open
+       0 new L3,    0 read,    0 first found here | gallowaycattlesociety.co.uk  Galloway Cattle Society                            | open
+       0 new L3,    0 read,    0 first found here | gatewayhousing.org.uk        Gateway Housing Association                        | open
+       0 new L3,    0 read,    0 first found here | geaps.com                    GEAPS - Home Page                                  | open
+       0 new L3,    0 read,    0 first found here | gelbvieh.org                 American Gelbvieh Association                      | open
+       0 new L3,    0 read,    0 first found here | glebehousingassociation.co.uk Glebe Housing Association                          | open
+       0 new L3,    0 read,    0 first found here | global-print.org             global-print.org                                   | closed
+       0 new L3,    0 read,    0 first found here | goldenguernseydairy.com      Golden Guernsey I United States I Americn Guernsey | open
+       0 new L3,    0 read,    0 first found here | goldenscoop.co.uk            Golden Scoop Awards — The UK's premier ice cream c | open
+       0 new L3,    0 read,    0 first found here | goldinghomes.org.uk          Housing Association In the South East              | open
+       0 new L3,    0 read,    0 first found here | guernsey.co.nz               guernsey.co.nz                                     | closed
+       0 new L3,    0 read,    0 first found here | guernseycanada.ca            The Canadian Guernsey Association                  | open
+       0 new L3,    0 read,    0 first found here | guinnesspartnership.com      Guinness Housing Association Ltd                   | closed
+       0 new L3,    0 read,    0 first found here | habinteg.org.uk              Habinteg Housing Association                       | open
+       0 new L3,    0 read,    0 first found here | hampshiredown.org.uk         Hampshire Down Sheep Breeders Association          | open
+       0 new L3,    0 read,    0 first found here | hastoe.com                   Hastoe Housing Association Limited                 | closed
+       0 new L3,    0 read,    0 first found here | hcha.co.uk                   Hull Churches Housing Association Ltd              | closed
+       0 new L3,    0 read,    0 first found here | hcha.org.uk                  Greenhill Housing Association                      | closed
+       0 new L3,    0 read,    0 first found here | helicalco.com                helicalco.com                                      | closed
+       0 new L3,    0 read,    0 first found here | herdbook.co.zm               Zambia Herdbook Society                            | closed
+       0 new L3,    0 read,    0 first found here | hereford.org                 American Hereford Association                      | closed
+       0 new L3,    0 read,    0 first found here | herefordcattle.org           Hereford Cattle Society                            | open
+       0 new L3,    0 read,    0 first found here | hexagon.org.uk               Hexagon Housing Association                        | lists companies
+       0 new L3,    0 read,    0 first found here | hhs.org.uk                   Hundred Houses Society Ltd                         | lists companies
+       0 new L3,    0 read,    0 first found here | highlandcattlesociety.com    Highland Cattle Society                            | open
+       0 new L3,    0 read,    0 first found here | holsteinusa.com              Association Holstein de Colombia                   | closed
+       0 new L3,    0 read,    0 first found here | hortonhousing.co.uk          Horton Housing Association                         | closed
+       0 new L3,    0 read,    0 first found here | icbf.com                     Irish Cattle Breeding Federation (ICBF)            | closed
+       0 new L3,    0 read,    0 first found here | ids.org.uk                   The Industrial Dwellings Society (1885) Ltd        | closed
+       0 new L3,    0 read,    0 first found here | ihfa.ie                      Irish Holstein Friesian Association                | open
+       0 new L3,    0 read,    0 first found here | innisfree.org.uk             Innisfree Housing Association                      | lists companies
+       0 new L3,    0 read,    0 first found here | internationaltin.org         International Tin Association                      | open
+       0 new L3,    0 read,    0 first found here | ittaindia.org                Indian Technical Textile Association               | open
+       0 new L3,    0 read,    0 first found here | karin-ha.org.uk              Karin Housing Association LTD                      | open
+       0 new L3,    0 read,    0 first found here | kcha.org.uk                  Kingston Churches Housing Association              | open
+       0 new L3,    0 read,    0 first found here | kenistonha.co.uk             Keniston Housing Association Ltd                   | closed
+       0 new L3,    0 read,    0 first found here | ksgrainandfeed.org           Kansas Grain and Feed Association                  | open
+       0 new L3,    0 read,    0 first found here | lambethselfhelp.co.uk        Housing Association                                | open
+       0 new L3,    0 read,    0 first found here | lbcentre.com.au              Online Livestock Studbooks; Breed Society Administ | open
+       0 new L3,    0 read,    0 first found here | lfha.co.uk                   Leeds Federated Housing Association Ltd            | closed
+       0 new L3,    0 read,    0 first found here | lincolnredcattlesociety.co.uk Lincoln Red Cattle Society                         | open
+       0 new L3,    0 read,    0 first found here | lsha.org.uk                  Lambeth and Southwark Housing Association          | open
+       0 new L3,    0 read,    0 first found here | lyng.org.uk                  Lyng Community Association                         | lists companies
+       0 new L3,    0 read,    0 first found here | machexhibition.com           machexhibition.com                                 | closed
+       0 new L3,    0 read,    0 first found here | madesmarter.uk               UK Digital Manufacturing advice & innovation       | open
+       0 new L3,    0 read,    0 first found here | mapyourshow.com              PACK EXPO Southeast 2027                           | open
+       0 new L3,    0 read,    0 first found here | missouricharolais.com        Missouri Charolais Breeders Association            | open
+       0 new L3,    0 read,    0 first found here | mitre.org.uk                 Mitre Housing Association Ltd                      | closed
+       0 new L3,    0 read,    0 first found here | mta.org.uk                   Manufacturing Technologies Association             | closed
+       0 new L3,    0 read,    0 first found here | murray-grey.co.uk            Murray Grey Beef Cattle Society                    | open
+       0 new L3,    0 read,    0 first found here | namibianwagyu.com            Namibian Wagyu Society (NWS)                       | open
+       0 new L3,    0 read,    0 first found here | ncausa.org                   National Coffee Association                        | open
+       0 new L3,    0 read,    0 first found here | newfoundations.co.uk         New Foundations Housing Association                | open
+       0 new L3,    0 read,    0 first found here | newha.co.uk                  Housing Association                                | open
+       0 new L3,    0 read,    0 first found here | nfyfc.org.uk                 National Federation of Young Farmers' Clubs        | open
+       0 new L3,    0 read,    0 first found here | nlmha.com                    North London Muslim Housing Association            | closed
+       0 new L3,    0 read,    0 first found here | northcotthousing.org.uk      God's Port Housing Society Ltd                     | closed
+       0 new L3,    0 read,    0 first found here | nw7design.co.uk              nw7design.co.uk                                    | closed
+       0 new L3,    0 read,    0 first found here | nzwba.co.nz                  New Zealand Wagyu Breeders Association             | open
+       0 new L3,    0 read,    0 first found here | odu-dua.org                  Odu-Dua Housing Association Ltd                    | open
+       0 new L3,    0 read,    0 first found here | okcharolais.com              Oklahoma Charolais Association                     | open
+       0 new L3,    0 read,    0 first found here | oldetonianha.org.uk          Old Etonian Housing Association Ltd                | open
+       0 new L3,    0 read,    0 first found here | ongo.co.uk                   ongo.co.uk                                         | closed
+       0 new L3,    0 read,    0 first found here | onlinemarketbase.org         onlinemarketbase.org                               | closed
+       0 new L3,    0 read,    0 first found here | onward.co.uk                 Onward Homes - Affordable Housing & Community Serv | lists companies
+       0 new L3,    0 read,    0 first found here | optimizepress.com            OptimizePress                                      | open
+       0 new L3,    0 read,    0 first found here | opxleadershipnetwork.org     opxleadershipnetwork.org                           | closed
+       0 new L3,    0 read,    0 first found here | org.co.uk                    Food Service Packaging Association                 | closed
+       0 new L3,    0 read,    0 first found here | orwell-housing.co.uk         Orwell Housing Association Ltd                     | lists companies
+       0 new L3,    0 read,    0 first found here | pasturetopublish.com         pasturetopublish.com                               | closed
+       0 new L3,    0 read,    0 first found here | pengechurchesha.org.uk       Penge Churches Housing Association                 | open
+       0 new L3,    0 read,    0 first found here | peterbedford.org.uk          Peter Bedford Housing Association Ltd              | closed
+       0 new L3,    0 read,    0 first found here | picon.com                    Printing Industry Confederation                    | lists companies
+       0 new L3,    0 read,    0 first found here | pinecourt-housing.org.uk     Pine Court Housing Association                     | open
+       0 new L3,    0 read,    0 first found here | pixl8.cloud                  BEAMA                                              | lists companies
+       0 new L3,    0 read,    0 first found here | poplarharca.co.uk            Poplar HARCA                                       | open
+       0 new L3,    0 read,    0 first found here | probus-housing.co.uk         Probus Women's Housing Society Limited             | closed
+       0 new L3,    0 read,    0 first found here | progressgroup.org.uk         Progress Housing Association Ltd                   | closed
+       0 new L3,    0 read,    0 first found here | prosource.org                prosource.org                                      | closed
+       0 new L3,    0 read,    0 first found here | radcliffehs.org              The Radcliffe Housing Society Ltd                  | closed
+       0 new L3,    0 read,    0 first found here | rafa.org.uk                  The Royal Air Forces Association Housing Ltd       | closed
+       0 new L3,    0 read,    0 first found here | railwayha.co.uk              Railway Housing Association: providing homes for o | open
+       0 new L3,    0 read,    0 first found here | reg.buzz                     reg.buzz                                           | closed
+       0 new L3,    0 read,    0 first found here | rooftopgroup.org             Housing Association                                | lists companies
+       0 new L3,    0 read,    0 first found here | saguernsey.co.za             South African Guernsey Association                 | closed
+       0 new L3,    0 read,    0 first found here | saha.org.uk                  Salvation Army Housing Association                 | closed
+       0 new L3,    0 read,    0 first found here | saintlukeshousing.org.uk     St Lukes Housing Society Ltd                       | closed
+       0 new L3,    0 read,    0 first found here | sdcharolais.com              South Dakota Charolais Association                 | closed
+       0 new L3,    0 read,    0 first found here | sdhbs.org.uk                 South Devon Herd Book Society                      | open
+       0 new L3,    0 read,    0 first found here | select.org.uk                Home                                               | open
+       0 new L3,    0 read,    0 first found here | sellmylivestock.com          sellmylivestock.com                                | closed
+       0 new L3,    0 read,    0 first found here | shian.org.uk                 SHIAN Housing Association                          | open
+       0 new L3,    0 read,    0 first found here | shropshire-sheep.co.uk       Shropshire Sheep Society                           | closed
+       0 new L3,    0 read,    0 first found here | simmental.com                Canadian Simmental Association                     | open
+       0 new L3,    0 read,    0 first found here | simmentalcountry.com         simmentalcountry.com                               | closed
+       0 new L3,    0 read,    0 first found here | smeclimatehub.org            smeclimatehub.org                                  | closed
+       0 new L3,    0 read,    0 first found here | spa-food.org                 - Seafood Products Association                     | open
+       0 new L3,    0 read,    0 first found here | spitalfieldsha.co.uk         Spitalfields Housing Association Ltd               | closed
+       0 new L3,    0 read,    0 first found here | stevebikoha.org              Steve Biko Housing Association                     | open
+       0 new L3,    0 read,    0 first found here | swarthmorecarehome.org.uk    Swarthmore Housing Society Ltd                     | closed
+       0 new L3,    0 read,    0 first found here | teachershousing.org.uk       Teachers' Housing Association                      | open
+       0 new L3,    0 read,    0 first found here | trident-ha.org.uk            Trident Housing Association Ltd                    | closed
+       0 new L3,    0 read,    0 first found here | tuntum.co.uk                 Tuntum Housing Association Ltd                     | closed
+       0 new L3,    0 read,    0 first found here | twosides.info                Two Sides - The sustainable story of print, paper  | open
+       0 new L3,    0 read,    0 first found here | ukmalt.com                   The Maltsters’ Association of Great Britain        | open
+       0 new L3,    0 read,    0 first found here | ukwf.org.uk                  UK Weighing Federation                             | open
+       0 new L3,    0 read,    0 first found here | urc.org.uk                   URC Retired Ministers Housing Society              | closed
+       0 new L3,    0 read,    0 first found here | usguernsey.com               American Guernsey Association                      | open
+       0 new L3,    0 read,    0 first found here | vectishousing.co.uk          Vectis Housing Association Ltd                     | open
+       0 new L3,    0 read,    0 first found here | warwickshirerha.org.uk       Warwickshire Rural Housing Association Ltd         | closed
+       0 new L3,    0 read,    0 first found here | westfieldha.org.uk           Westfield Housing Association                      | open
+       0 new L3,    0 read,    0 first found here | wha.org.uk                   Warrington Housing Association                     | open
+       0 new L3,    0 read,    0 first found here | withamhousingassociation.co.uk Witham Housing Association Ltd                     | closed
+       0 new L3,    0 read,    0 first found here | zwartbles.org                Home - Zwartbles                                   | open
+    (128 more sites were tried and are not hubs)
+  ways of searching:
+     4213 new in    942 requests | try hub @ hubs                                | awake 
+     1168 new in      4 requests | open list @ campdenbri.co.uk                  | awake 
+      499 new in      6 requests | open list @ angus.org                         | awake 
+      368 new in     32 requests | open list @ thencc.org.uk                     | awake 
+      357 new in      5 requests | open list @ housing.org.uk                    | awake 
+      331 new in    230 requests | look deeper @ companies                       | awake 
+      253 new in    276 requests | open profile @ automate-uk.com                | awake 
+      172 new in     22 requests | open list @ gambica.org.uk                    | awake 
+      127 new in     43 requests | try hub @ companies                           | awake 
+      115 new in      1 requests | open list @ ferfa.org.uk                      | awake 
+       97 new in     11 requests | open list @ sfha.co.uk                        | awake 
+       80 new in      9 requests | open list @ pemanet.org                       | awake 
+       79 new in    106 requests | open profile @ shapa.co.uk                    | awake 
+       70 new in    420 requests | visit @ automate-uk.com                       | awake 
+       67 new in    389 requests | visit @ shapa.co.uk                           | awake 
+       65 new in      4 requests | open list @ bfpa.co.uk                        | awake 
+       62 new in      1 requests | open list @ craftbakersassociation.co.uk      | awake 
+       48 new in     54 requests | open profile @ bfbi.org.uk                    | awake 
+       47 new in     53 requests | open profile @ longhorncattlesociety.com      | awake 
+       45 new in      2 requests | seed                                          | awake 
+       40 new in     49 requests | open profile @ btma.org.uk                    | awake 
+       38 new in     17 requests | open list @ womensaid.org.uk                  | awake 
+       36 new in      6 requests | open list @ limousin.co.uk                    | awake 
+       33 new in     17 requests | open list @ beama.org.uk                      | awake 
+       29 new in      7 requests | open list @ whff.info                         | awake 
+       28 new in     13 requests | open list @ redrubydevon.co.uk                | awake 
+       28 new in      7 requests | open list @ holstein-uk.org                   | awake 
+       28 new in     30 requests | open profile @ eda.org.uk                     | awake 
+       26 new in      5 requests | open list @ btma.org                          | awake 
+       26 new in     33 requests | open profile @ exportpartnersuk.org.uk        | awake 
+       25 new in      1 requests | open list @ britishlivestockgenetics.co.uk    | awake 
+       25 new in    171 requests | visit @ btma.org.uk                           | awake 
+       23 new in      3 requests | open list @ textileinstitute.org              | awake 
+       20 new in     23 requests | open profile @ eca.co.uk                      | awake 
+       19 new in     19 requests | open profile @ btma.org                       | awake 
+       19 new in      2 requests | open list @ bcas.org.uk                       | awake 
+       19 new in    148 requests | visit @ beama.org.uk                          | awake 
+       16 new in     70 requests | visit @ bcas.org.uk                           | awake 
+       16 new in      1 requests | open list @ twosidesna.org                    | awake 
+       16 new in      3 requests | open list @ nifha.org                         | awake 
+  graph: {'Company': 4765, 'Contact': 1349, 'Hub': 733, 'JobBoard': 7, 'Page': 1771, 'Place': 357, 'Query': 1, 'RegistryRecord': 110} {'HAS_CONTACT': 1363, 'HIRES_ON': 7, 'LINKS_TO': 327, 'LISTED_ON': 4660, 'LOCATED_AT': 362, 'OWNED_BY': 111, 'PARTNER_OF': 366, 'SAME_AS': 71}

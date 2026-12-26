@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lead engine</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%231F6AA5' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='16' r='8' fill='none' stroke='%231F6AA5' stroke-width='2.5'/%3E%3Ccircle cx='16' cy='16' r='3.5' fill='%23E59A00'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header>
+  <form id="ask" autocomplete="off">
+    <label for="text">What should I find?</label>
+    <div class="askline">
+      <input id="text" type="text" placeholder="dentists in Kochi" maxlength="300" autofocus>
+      <button id="go" type="submit">Start</button>
+    </div>
+    <div id="reading" hidden>
+      <span id="readingWords">I will look for</span>
+      <span class="slot" data-for="find grow"><input id="niche" aria-label="Kind of company" placeholder="kind of company" size="16"></span>
+      <span data-for="find grow">in</span>
+      <span class="slot" data-for="find grow"><input id="city" aria-label="City or place" placeholder="any place in India" size="14"></span>
+      <span class="slot wide" data-for="grow jobs page"><input id="url" aria-label="Web address" placeholder="https://" size="34"></span>
+      <span data-for="find grow">up to</span>
+      <span class="slot" data-for="find grow"><input id="limit" aria-label="Most companies" inputmode="numeric" size="5"></span>
+      <span data-for="find grow">companies</span>
+      <select id="mode" aria-label="Kind of job">
+        <option value="find">Companies by kind and place</option>
+        <option value="grow">Grow a company graph from one page</option>
+        <option value="jobs">Live jobs of one company</option>
+        <option value="page">Rows from any web page</option>
+      </select>
+    </div>
+    <p id="problem" role="alert" hidden></p>
+  </form>
+  <label class="runs">Earlier runs
+    <select id="runs"><option value="">None yet</option></select>
+  </label>
+</header>
+
+<main>
+  <section id="stage" aria-label="Company graph">
+    <canvas id="tree" tabindex="0" aria-label="Tree of companies found so far. The table below holds the same companies."></canvas>
+    <div id="tip" hidden></div>
+    <p id="empty">Type a kind of company and a city. The tree grows here as each website answers.</p>
+    <div class="zoom"><button type="button" id="zin" aria-label="Zoom in">+</button><button type="button" id="zout" aria-label="Zoom out">−</button><button type="button" id="zfit">Fit</button></div>
+  </section>
+  <aside id="side">
+    <div class="status"><span id="status">Ready</span><button id="stop" type="button" hidden>Stop</button></div>
+    <ol id="ladder">
+      <li data-l="0"><b>0</b><span>found in open data</span></li>
+      <li data-l="1"><b>0</b><span>website is live and theirs</span></li>
+      <li data-l="2"><b>0</b><span>phone or business email read there</span></li>
+      <li data-l="3"><b>0</b><span>fits your request</span></li>
+    </ol>
+    <figure id="chartbox" hidden><svg id="chart" viewBox="0 0 320 120" role="img" aria-labelledby="chartcap"></svg><figcaption id="chartcap"></figcaption></figure>
+    <dl id="facts"></dl>
+    <details><summary>What the engine is doing</summary><pre id="log"></pre></details>
+  </aside>
+</main>
+
+<section id="results" hidden>
+  <div class="bar">
+    <h2 id="count" aria-live="polite">No companies yet</h2>
+    <div class="filters">
+      <input id="q" type="search" placeholder="Search in these results" aria-label="Search in these results">
+      <input id="fcity" type="search" placeholder="City or area" aria-label="City or area" data-lead>
+      <select id="flevel" aria-label="Lowest level" data-lead>
+        <option value="">All levels</option><option value="L1">Website is live, or better</option>
+        <option value="L2">Has phone or email, or better</option><option value="L3">Fits your request</option>
+      </select>
+      <label data-lead><input type="checkbox" id="fphone"> Phone</label>
+      <label data-lead><input type="checkbox" id="femail"> Email</label>
+      <label data-lead title="In India most mobile numbers belong to one person"><input type="checkbox" id="fmob"> Leave out mobiles</label>
+    </div>
+    <div class="save"><span>Save as</span>
+      <button type="button" data-x="xlsx">Excel</button><button type="button" data-x="csv">CSV</button><button type="button" data-x="json">JSON</button><button type="button" data-x="txt">Text</button><button type="button" data-x="parquet">Parquet</button>
+    </div>
+  </div>
+  <div class="tablewrap"><table><thead id="thead"></thead><tbody id="tbody"></tbody></table></div>
+  <button id="more" type="button" hidden>Show more</button>
+</section>
+<dialog id="card"><button type="button" id="cardx" aria-label="Close">Close</button><div id="cardbody"></div></dialog>
+<script src="/static/app.js" defer></script>
+</body>
+</html>

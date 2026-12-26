@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" font-family="system-ui, Segoe UI, sans-serif" role="img" aria-label="New fitting companies found per 100 requests (25 in total)">
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="56" y="28" font-size="17" font-weight="600" fill="#191919">New fitting companies found per 100 requests (25 in total)</text>
+<text x="56" y="48" font-size="12.5" fill="#666666">engineering and manufacturing, United Kingdom. Seed: https://www.btma.org/. Companies on the seed&#x27;s own list are not counted.</text>
+<line x1="56" x2="940" y1="348.0" y2="348.0" stroke="#c2c2c2" stroke-width="1"/><text x="48" y="352.0" font-size="11.5" text-anchor="end" fill="#666666">0</text>
+<line x1="56" x2="940" y1="279.5" y2="279.5" stroke="#e7e7e7" stroke-width="1"/><text x="48" y="283.5" font-size="11.5" text-anchor="end" fill="#666666">5</text>
+<line x1="56" x2="940" y1="211.0" y2="211.0" stroke="#e7e7e7" stroke-width="1"/><text x="48" y="215.0" font-size="11.5" text-anchor="end" fill="#666666">10</text>
+<line x1="56" x2="940" y1="142.5" y2="142.5" stroke="#e7e7e7" stroke-width="1"/><text x="48" y="146.5" font-size="11.5" text-anchor="end" fill="#666666">15</text>
+<line x1="56" x2="940" y1="74.0" y2="74.0" stroke="#e7e7e7" stroke-width="1"/><text x="48" y="78.0" font-size="11.5" text-anchor="end" fill="#666666">20</text>
+<text x="166.5" y="366" font-size="11.5" text-anchor="middle" fill="#666666">100</text>
+<path d="M375.5,348.0 v-119.3 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v119.3 z" fill="#257de0"><title>up to request 200: 9 new companies</title></path>
+<text x="387.5" y="366" font-size="11.5" text-anchor="middle" fill="#666666">200</text>
+<path d="M596.5,348.0 v-215.2 q0,-4.0 4.0,-4.0 h16.0 q4.0,0 4.0,4.0 v215.2 z" fill="#257de0"><title>up to request 300: 16 new companies</title></path>
+<text x="608.5" y="122.8" font-size="12" font-weight="600" text-anchor="middle" fill="#191919">16</text>
+<text x="608.5" y="366" font-size="11.5" text-anchor="middle" fill="#666666">300</text>
+<text x="829.5" y="366" font-size="11.5" text-anchor="middle" fill="#666666">312</text>
+<text x="498.0" y="386" font-size="12" text-anchor="middle" fill="#666666">requests sent so far (robots.txt and redirects included)</text>
+<text x="56" y="410" font-size="12" fill="#191919">Stopped: your limit of 300 requests is reached</text></svg>

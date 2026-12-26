@@ -1,0 +1,6 @@
+killed: 19:47:13; first request after the restart: 19:47:15; 10,882 requests since
+pages before the kill: 20,536; now: 25,609
+pages lost: 0; pages whose content changed: 0; addresses lost: 0; finished addresses that are open again: 0
+addresses answered with 200 before the kill and asked again after it: 4 (pass: 50 or fewer)
+parked before: 247; no longer parked: 0; requests to a parked site after the restart: 0
+PASS https://www.1wins-sport-india.io/ https://www.paulandshark.com/en https://sgaindia.co.in/ https://solorex.in/

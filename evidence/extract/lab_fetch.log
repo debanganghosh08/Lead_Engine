@@ -1,0 +1,22 @@
+refused:robots_closed        None         0                                    https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3
+ok                           200    233845 text/html                          https://www.thehindu.com/business/
+refused:robots_closed        None         0                                    https://www.data.gov.in/
+ok                           200    523352 text/html                          https://bluetokaicoffee.com/collections/roasted-and-ground-coffee-beans
+ok                           200    154219 text/html                          https://www.rbi.org.in/commonman/English/scripts/banksinindia.aspx
+ok                           200    100231 text/html                          https://blog.rust-lang.org/
+ok                           200    115959 text/html                          https://www.adafruit.com/product/4382
+refused:http_403             403       141 text/plain                         https://en.wikipedia.org/wiki/List_of_tallest_buildings_in_India
+ok                           200     15507 application/vnd.openxmlformats-officedocument.spreadsheetml.sheet https://www2.census.gov/programs-surveys/popest/tables/2020-2024/state/totals/NST-EST2024-POP.xlsx
+ok                           200       974 text/html                          https://zerodha.com/careers/
+ok                           200     54240 text/html                          https://www.python.org/jobs/
+http_error                   404       196 text/html                          https://eprocure.gov.in/cppp/latestactivetendersnew/cpppdata
+ok                           200     66887 application/pdf                    https://www.w3.org/WAI/WCAG21/working-examples/pdf-table/table.pdf
+ok                           200     39275 text/html                          https://www.python.org/events/python-events/
+ok                           200     31875 text/html                          https://news.ycombinator.com/
+ok                           200     99674 text/html                          https://docs.python.org/3/library/csv.html
+ok                           200    231489 text/html                          https://catalog.data.gov/dataset
+ok                           200    347818 text/html                          https://catalog.mit.edu/subjects/12/
+http_error                   404     45739 text/html                          https://technopark.org/company-a-z-listing
+ok                           200     30391 text/html                          https://fosdem.org/2026/stands/
+ok                           200    295914 text/html                          https://www.ycombinator.com/companies/industry/fintech
+{'requests': 52, 'bytes': 2409239, 'timeouts': 0}

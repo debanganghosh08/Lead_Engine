@@ -1,0 +1,13 @@
+Opening https://www.gov.mo/en/?p=397525
+table on the page: 19 rows from https://www.gov.mo/en/public-holidays/year-2027/
+19 rows, read by: table on the page
+  csv      C:\Projects\AIOS\Content_creation_starting\lead_engine\exports\checkb-t11-03.csv
+  json     C:\Projects\AIOS\Content_creation_starting\lead_engine\exports\checkb-t11-03.json
+  txt      C:\Projects\AIOS\Content_creation_starting\lead_engine\exports\checkb-t11-03.txt
+  parquet  C:\Projects\AIOS\Content_creation_starting\lead_engine\exports\checkb-t11-03.parquet
+  xlsx     C:\Projects\AIOS\Content_creation_starting\lead_engine\exports\checkb-t11-03.xlsx
+
+real	0m11.570s
+user	0m0.015s
+sys	0m0.000s
+exit 0

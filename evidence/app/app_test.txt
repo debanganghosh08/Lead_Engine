@@ -1,0 +1,32 @@
+typed: interior designers in Pune up to 40 | read as: I will look for interior designers in Pune up to 40 companies 
+    3s {'st': 'Working', 'n': ['40', '0', '0', '0'], 'nodes': 67, 'lit': 0, 'rows': 0}
+   24s {'st': 'Working', 'n': ['40', '0', '0', '0'], 'nodes': 67, 'lit': 1, 'rows': 1}
+   48s {'st': 'Working', 'n': ['40', '0', '0', '0'], 'nodes': 67, 'lit': 2, 'rows': 2}
+   60s {'st': 'Working', 'n': ['40', '1', '1', '1'], 'nodes': 67, 'lit': 3, 'rows': 3}
+   75s {'st': 'Working', 'n': ['40', '1', '1', '1'], 'nodes': 67, 'lit': 5, 'rows': 5}
+   96s {'st': 'Working', 'n': ['40', '1', '1', '1'], 'nodes': 67, 'lit': 6, 'rows': 6}
+  102s {'st': 'Working', 'n': ['40', '1', '1', '1'], 'nodes': 67, 'lit': 7, 'rows': 7}
+  105s {'st': 'Working', 'n': ['40', '1', '1', '1'], 'nodes': 67, 'lit': 8, 'rows': 8}
+  115s {'st': 'Working', 'n': ['40', '1', '1', '1'], 'nodes': 67, 'lit': 12, 'rows': 12}
+  118s {'st': 'Working', 'n': ['40', '1', '1', '1'], 'nodes': 67, 'lit': 13, 'rows': 13}
+  133s {'st': 'Working', 'n': ['40', '2', '2', '2'], 'nodes': 67, 'lit': 16, 'rows': 16}
+  139s {'st': 'Working', 'n': ['40', '2', '2', '2'], 'nodes': 67, 'lit': 17, 'rows': 17}
+  157s {'st': 'Working', 'n': ['40', '2', '2', '2'], 'nodes': 67, 'lit': 18, 'rows': 18}
+  175s {'st': 'Working', 'n': ['40', '2', '2', '2'], 'nodes': 67, 'lit': 19, 'rows': 19}
+  214s {'st': 'Working', 'n': ['40', '2', '2', '2'], 'nodes': 67, 'lit': 25, 'rows': 25}
+  220s {'st': 'Working', 'n': ['40', '5', '5', '5'], 'nodes': 67, 'lit': 28, 'rows': 28}
+  223s {'st': 'Working', 'n': ['40', '6', '5', '5'], 'nodes': 67, 'lit': 29, 'rows': 29}
+  226s {'st': 'Working', 'n': ['40', '8', '7', '7'], 'nodes': 67, 'lit': 31, 'rows': 31}
+  229s {'st': 'Working', 'n': ['40', '8', '7', '7'], 'nodes': 67, 'lit': 33, 'rows': 33}
+  238s {'st': 'Working', 'n': ['40', '10', '9', '9'], 'nodes': 67, 'lit': 36, 'rows': 36}
+  241s {'st': 'Working', 'n': ['40', '11', '10', '10'], 'nodes': 67, 'lit': 37, 'rows': 37}
+  250s {'st': 'Working', 'n': ['40', '12', '11', '11'], 'nodes': 67, 'lit': 38, 'rows': 38}
+  262s {'st': 'Working', 'n': ['40', '13', '12', '12'], 'nodes': 67, 'lit': 39, 'rows': 39}
+  265s {'st': 'Finished: every website was asked', 'n': ['40', '14', '13', '13'], 'nodes': 67, 'lit': 40, 'rows': 40}
+filter: 40 companies -> 10 companies with an email
+export xlsx 9791 bytes
+export csv 8470 bytes
+export json 13733 bytes
+export txt 11848 bytes
+export parquet 14912 bytes
+script errors: none | run: find-interior-designers-pune-1226-174747

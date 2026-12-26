@@ -1,0 +1,35 @@
+{
+ "name": "practice-quotes",
+ "page": "https://quotes.toscrape.com/scroll",
+ "owner": "toscrape.com",
+ "request": {
+  "url": "https://quotes.toscrape.com/api/quotes?page=1",
+  "method": "GET"
+ },
+ "rows": "quotes",
+ "unwrap": null,
+ "fields": {
+  "goodreads_link": "author.goodreads_link",
+  "author_name": "author.name",
+  "slug": "author.slug",
+  "tags": "tags[]",
+  "text": "text"
+ },
+ "paging": {
+  "where": "query",
+  "name": "page",
+  "start": 1,
+  "step": 1,
+  "learned": "usual name"
+ },
+ "made": "2026-12-26",
+ "rows_seen_on_page": 1.0,
+ "fixture_rows": 5,
+ "fixture_first": {
+  "goodreads_link": "/author/show/9810.Albert_Einstein",
+  "author_name": "Albert Einstein",
+  "slug": "Albert-Einstein",
+  "tags": "change, deep-thoughts, thinking, world",
+  "text": "“The world as we have created it is a process of our thinking. It cannot be changed without changing our thinking.”"
+ }
+}

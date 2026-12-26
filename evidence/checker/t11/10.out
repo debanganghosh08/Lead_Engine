@@ -1,0 +1,13 @@
+Opening https://penralltgallerybookshop.squarespace.com/about-us
+text of the page: 1 rows from https://penralltgallerybookshop.squarespace.com/about-us
+1 rows, read by: text of the page
+  csv      C:\Projects\AIOS\Content_creation_starting\lead_engine\exports\checkb-t11-10.csv
+  json     C:\Projects\AIOS\Content_creation_starting\lead_engine\exports\checkb-t11-10.json
+  txt      C:\Projects\AIOS\Content_creation_starting\lead_engine\exports\checkb-t11-10.txt
+  parquet  C:\Projects\AIOS\Content_creation_starting\lead_engine\exports\checkb-t11-10.parquet
+  xlsx     C:\Projects\AIOS\Content_creation_starting\lead_engine\exports\checkb-t11-10.xlsx
+
+real	0m7.915s
+user	0m0.000s
+sys	0m0.015s
+exit 0

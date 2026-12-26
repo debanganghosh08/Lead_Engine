@@ -1,0 +1,20 @@
+import duckdb
+c=duckdb.connect('cache/tmp/checka/t2.duckdb'); c.execute("set memory_limit='2GB'; set threads=4; set temp_directory='cache/duckdb'; set max_temp_directory_size='6GB'")
+q=lambda s:c.execute(s).fetchall()
+c.execute("""create or replace table r as select o.id, regexp_replace(lower(name),'[^a-z0-9\\x{0900}-\\x{0DFF}]','','g') nn, any_value(p.n) ph, any_value(w.dom) dom, any_value(postcode) pin, any_value(lower(locality)) loc, any_value(lat) lat, any_value(lon) lon
+ from o left join (select id,min(n) n from phok group by 1) p using(id) left join (select id,min(dom) dom from wd where dom in (select dom from owndom) group by 1) w using(id)
+ left join (select id,min(dom) d2 from wd where dom is not null group by 1) w2 using(id)
+ where p.n is not null or w2.d2 is not null group by o.id,name""")
+print("rows with phone or website (mine)", q("select count(*) from r"))
+# my definition of a company: one per own domain; without own domain, one per cleaned name + phone; without phone, name + locality
+print("distinct companies, my definition", q("select count(distinct coalesce('d:'||dom, 'p:'||nn||ph, 'l:'||nn||coalesce(loc,pin,''))) from r"))
+print("exact doubles: same clean name + same phone + within ~1 km (0.01 deg): rows beyond the first", q("select sum(k-1) from (select count(*) k from r where ph is not null and nn<>'' group by nn,ph,round(lat,2),round(lon,2))"))
+print("same clean name + same phone + same pin, rows beyond the first", q("select sum(k-1),count(*) filter(k>1) from (select count(*) k from r where ph is not null and nn<>'' and pin is not null group by nn,ph,pin)"))
+print("same clean name + same phone anywhere", q("select sum(k-1),count(*) filter(k>1) from (select count(*) k from r where ph is not null and nn<>'' group by nn,ph)"))
+print("same phone, non chain (phone in 2-5 rows)", q("select sum(k-1),sum(k) from (select count(*) k from r where ph is not null group by ph) where k between 2 and 5"))
+print("confidence of rows with contact", q("select count(*) filter(confidence<0.3),count(*) filter(confidence<0.5),count(*) filter(confidence<0.77),count(*) from o join r using(id)"))
+print("closed among", q("select status,count(*) from o join r using(id) group by 1"))
+print("theirs: only companies having phone/website", q("select count(distinct company) from 'data/match/place_company.parquet' where has_phone or has_website"))
+print("IN rows dropped before matching: contact?", q("select count(*), count(*) filter(id in (select id from r)), avg(confidence) from o where id not in (select id from 'data/match/entity.parquet' where src='ov')"))
+print(q("select name,category,address,locality,confidence,status from o where id not in (select id from 'data/match/entity.parquet' where src='ov') order by md5(id) limit 12"))
+print("ov ids in entity which are not IN in Overture", q("select count(*) from 'data/match/entity.parquet' e where src='ov' and id not in (select id from o)"))

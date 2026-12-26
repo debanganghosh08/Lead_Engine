@@ -1,0 +1,48 @@
+Run grow-kerala-software-2
+  seed https://infopark.in/companies | niche: software | place: Kerala
+  2375 requests, 7.5 minutes, 53.9 MB in the last session | stopped: it dried up: 2 ways of searching found fewer than 3 new companies in their last 150 requests and sleep (276 pages left unopened), the others have nothing left to open
+  new companies {'waiting': 257, 'L0': 33, 'L1': 33, 'L2': 56} | on the seed's own list (not counted) {'L0': 46, 'L1': 49, 'L2': 142, 'L3': 169} | same company under two addresses 1
+  hubs:
+       0 new L3,  407 read,  407 first found here | infopark.in                  Leading IT Park                                    | lists companies
+       0 new L3,   37 read,  101 first found here | machalliance.org             MACH Alliance                                      | lists companies
+       0 new L3,   26 read,   26 first found here | creditorsbar.org             Home                                               | lists companies
+       0 new L3,    4 read,    4 first found here | ala-mn.org                   Home                                               | lists companies
+       0 new L3,    0 read,    0 first found here | adda.org                     American Design Drafting Association               | open
+       0 new L3,    0 read,    0 first found here | atlassian.net                atlassian.net                                      | closed
+       0 new L3,    0 read,    0 first found here | bigcommerce.com              bigcommerce.com                                    | closed
+       0 new L3,    0 read,    0 first found here | capterra.com                 capterra.com                                       | closed
+       0 new L3,    0 read,    0 first found here | claude.ai                    claude.ai                                          | closed
+       0 new L3,    0 read,    0 first found here | clutch.co                    clutch.co                                          | closed
+       0 new L3,    0 read,    0 first found here | cookiedatabase.org           cookiedatabase.org                                 | closed
+       0 new L3,    0 read,    0 first found here | designrush.com               designrush.com                                     | closed
+       0 new L3,    0 read,    0 first found here | dribbble.com                 dribbble.com                                       | closed
+       0 new L3,    0 read,    0 first found here | g2.com                       g2.com                                             | closed
+       0 new L3,    0 read,    0 first found here | gartner.com                  gartner.com                                        | closed
+       0 new L3,    0 read,    0 first found here | goodfirms.co                 goodfirms.co                                       | closed
+       0 new L3,    0 read,    0 first found here | iaccindia.com                Indo American Chamber of Commerce                  | open
+       0 new L3,    0 read,    0 first found here | mapplawchambers.com          mapplawchambers.com                                | closed
+       0 new L3,    0 read,    0 first found here | membora.ai                   AI-Powered Association Management Software         | open
+       0 new L3,    0 read,    0 first found here | ncbabuyersguide.com          ncbabuyersguide.com                                | closed
+       0 new L3,    0 read,    0 first found here | noviams.com                  noviams.com                                        | closed
+       0 new L3,    0 read,    0 first found here | reddit.com                   reddit.com                                         | closed
+       0 new L3,    0 read,    0 first found here | service-now.com              service-now.com                                    | closed
+       0 new L3,    0 read,    0 first found here | site.com                     site.com                                           | closed
+       0 new L3,    0 read,    0 first found here | trustradius.com              trustradius.com                                    | closed
+       0 new L3,    0 read,    0 first found here | zendesk.com                  zendesk.com                                        | closed
+    (7 more sites were tried and are not hubs)
+  ways of searching:
+      407 new in      3 requests | seed                                          | awake 
+      382 new in     28 requests | open list @ infopark.in                       | awake 
+      248 new in    159 requests | look deeper @ companies                       | awake 
+      169 new in   1470 requests | visit @ infopark.in                           | awake 
+      101 new in    127 requests | open profile @ hubs of other trades           | awake 
+       26 new in     54 requests | try hub @ companies                           | awake 
+       26 new in      3 requests | open list @ creditorsbar.org                  | awake 
+       10 new in     25 requests | open profile @ infopark.in                    | awake 
+        4 new in     15 requests | open list @ hubs of other trades              | awake 
+        0 new in    159 requests | visit @ partner pages of companies            | asleep 0 new companies in its last 150 requests
+        0 new in      5 requests | try hub @ hubs                                | awake 
+        0 new in    106 requests | visit @ creditorsbar.org                      | awake 
+        0 new in    159 requests | visit @ hubs of other trades                  | asleep 0 new companies in its last 150 requests
+        0 new in      1 requests | open list @ membora.ai                        | awake 
+  graph: {'Company': 801, 'Contact': 1097, 'Hub': 33, 'JobBoard': 3, 'Page': 207, 'Place': 115, 'Query': 1} {'HAS_CONTACT': 1097, 'HIRES_ON': 3, 'LINKS_TO': 69, 'LISTED_ON': 554, 'LOCATED_AT': 252, 'PARTNER_OF': 262, 'SAME_AS': 16}

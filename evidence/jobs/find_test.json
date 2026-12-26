@@ -1,0 +1,705 @@
+{
+ "https://www.meesho.io": {
+  "system": "lever",
+  "board": "meesho",
+  "state": "open",
+  "jobs": 63,
+  "india": 63,
+  "method": "Lever public postings feed",
+  "notes": "",
+  "careers_url": null,
+  "looked_at": [
+   {
+    "url": "https://www.meesho.io/",
+    "answer": "refused:robots_closed",
+    "status": null
+   }
+  ],
+  "secs": 8,
+  "sample": [
+   {
+    "title": "Product Manager II - Mall",
+    "location": "Bangalore, Karnataka",
+    "in_india": "yes",
+    "tech": "yes",
+    "remote": "no",
+    "department": "Product & Design / Product",
+    "posted": "2026-12-24T07:25:26Z",
+    "job_url": "https://jobs.lever.co/meesho/e7f700a1-9d17-4cd5-ba42-1a6c3a8dbe3a",
+    "source_url": "https://api.lever.co/v0/postings/meesho?mode=json&limit=100",
+    "read_at": "2026-12-26 18:04:13",
+    "method": "Lever public postings feed"
+   },
+   {
+    "title": "Senior Manager Control Tower",
+    "location": "Bangalore, Karnataka",
+    "in_india": "yes",
+    "tech": "no",
+    "remote": "no",
+    "department": "Meesho Grocery / Meesho Grocery - SCM",
+    "posted": "2026-12-17T13:04:21Z",
+    "job_url": "https://jobs.lever.co/meesho/304e4b71-20d4-4dc1-ada3-42704198be95",
+    "source_url": "https://api.lever.co/v0/postings/meesho?mode=json&limit=100",
+    "read_at": "2026-12-26 18:04:13",
+    "method": "Lever public postings feed"
+   }
+  ],
+  "at": "2026-12-26 18:04",
+  "log": [
+   "  Lever board 'meesho' (a listed board with the same name, and its feed names meesho.io): reading it"
+  ]
+ },
+ "https://www.freshworks.com": {
+  "system": null,
+  "board": null,
+  "state": "unclear",
+  "jobs": 0,
+  "india": 0,
+  "method": "no job list read",
+  "notes": "The site gave no page we may read: https://www.freshworks.com/: refused:challenge 403 Lever board 'freshworks' has the same name, but its feed never names freshworks.com, so it is not counted as theirs: https://jobs.lever.co/freshworks",
+  "careers_url": null,
+  "looked_at": [
+   {
+    "url": "https://www.freshworks.com/",
+    "answer": "refused:challenge",
+    "status": 403
+   }
+  ],
+  "secs": 8,
+  "sample": [],
+  "at": "2026-12-26 18:05",
+  "log": [
+   "  Lever board 'freshworks' (a listed board with the same name, and its feed names freshworks.com): reading it"
+  ]
+ },
+ "https://zerodha.com": {
+  "system": null,
+  "board": null,
+  "state": "unclear",
+  "jobs": 0,
+  "india": 0,
+  "method": "no job list read",
+  "notes": "Careers page found, but no machine-readable job list on it: https://careers.zerodha.com/",
+  "careers_url": "https://careers.zerodha.com/",
+  "looked_at": [
+   {
+    "url": "https://zerodha.com/",
+    "answer": "ok",
+    "status": 200
+   },
+   {
+    "url": "https://careers.zerodha.com/",
+    "answer": "ok",
+    "status": 200
+   }
+  ],
+  "secs": 5,
+  "sample": [],
+  "at": "2026-12-26 18:02",
+  "log": [
+   "  https://zerodha.com/: 30 KB, boards seen: none",
+   "  https://careers.zerodha.com/: 0 KB, boards seen: none"
+  ]
+ },
+ "https://www.tcs.com": {
+  "system": null,
+  "board": null,
+  "state": "unclear",
+  "jobs": 0,
+  "india": 0,
+  "method": "no job list read",
+  "notes": "The site gave no page we may read: https://www.tcs.com/: refused:robots_closed Greenhouse board 'tcs' has the same name, but its feed never names tcs.com, so it is not counted as theirs: https://job-boards.greenhouse.io/tcs",
+  "careers_url": null,
+  "looked_at": [
+   {
+    "url": "https://www.tcs.com/",
+    "answer": "refused:robots_closed",
+    "status": null
+   }
+  ],
+  "secs": 5,
+  "sample": [],
+  "at": "2026-12-26 18:05",
+  "log": [
+   "  Greenhouse board 'tcs' (a listed board with the same name, and its feed names tcs.com): reading it"
+  ]
+ },
+ "https://www.postman.com": {
+  "system": "workday",
+  "board": "postman.wd108.myworkdayjobs.com/careers",
+  "state": "unclear",
+  "jobs": 0,
+  "india": 0,
+  "method": "no job list read",
+  "notes": "linked from the company's site: the jobs are on Workday, which we do not read (closed to us, refusing, or no public list). See them here: https://postman.wd108.myworkdayjobs.com/careers",
+  "careers_url": "https://www.postman.com/company/careers/",
+  "looked_at": [
+   {
+    "url": "https://www.postman.com/",
+    "answer": "ok",
+    "status": 200
+   },
+   {
+    "url": "https://www.postman.com/company/careers/",
+    "answer": "ok",
+    "status": 200
+   },
+   {
+    "url": "https://www.postman.com/company/careers/open-positions/",
+    "answer": "ok",
+    "status": 200
+   },
+   {
+    "url": "https://postman.wd108.myworkdayjobs.com/careers",
+    "answer": "ok",
+    "status": 200
+   },
+   {
+    "url": "https://www.postman.com/company/careers/open-positions/",
+    "answer": "ok",
+    "status": 200
+   },
+   {
+    "url": "https://www.postman.com/jp/company/careers/open-positions/",
+    "answer": "ok",
+    "status": 200
+   }
+  ],
+  "secs": 12,
+  "sample": [],
+  "at": "2026-12-26 18:02",
+  "log": [
+   "  https://www.postman.com/: 416 KB, boards seen: none",
+   "  https://www.postman.com/company/careers/: 276 KB, boards seen: workday postman.wd108.myworkdayjobs.com/careers, workday postman.wd108.myworkdayjobs.com",
+   "  https://www.postman.com/company/careers/open-positions/: 237 KB, boards seen: workday postman.wd108.myworkdayjobs.com/careers, workday postman.wd108.myworkdayjobs.com",
+   "  https://postman.wd108.myworkdayjobs.com/careers: 7 KB, boards seen: workday postman.wd108.myworkdayjobs.com/careers, workday postman.wd108.myworkdayjobs.com"
+  ]
+ },
+ "https://cred.club": {
+  "system": "lever",
+  "board": "cred",
+  "state": "open",
+  "jobs": 15,
+  "india": 15,
+  "method": "Lever public postings feed",
+  "notes": "",
+  "careers_url": "https://careers.cred.club/openings",
+  "looked_at": [
+   {
+    "url": "https://cred.club/",
+    "answer": "ok",
+    "status": 200
+   },
+   {
+    "url": "https://careers.cred.club/openings",
+    "answer": "ok",
+    "status": 200
+   }
+  ],
+  "secs": 16,
+  "sample": [
+   {
+    "title": "influencer marketing",
+    "location": "bengaluru",
+    "in_india": "yes",
+    "tech": "no",
+    "remote": "no",
+    "department": "marketing / influencer marketing",
+    "posted": "2026-12-18T06:10:18Z",
+    "job_url": "https://jobs.lever.co/cred/7fb37860-3138-4ea7-9a16-06ab8aabd498",
+    "source_url": "https://api.lever.co/v0/postings/cred?mode=json&limit=100",
+    "read_at": "2026-12-26 18:02:48",
+    "method": "Lever public postings feed"
+   },
+   {
+    "title": "area collections manager, vijaywada (recoveries)",
+    "location": "Vijaywada, Andhra Pradesh",
+    "in_india": "yes",
+    "tech": "no",
+    "remote": "no",
+    "department": "Prefr / collections",
+    "posted": "2026-12-17T09:15:42Z",
+    "job_url": "https://jobs.lever.co/cred/f00e9977-9605-434e-952e-2d08377191d9",
+    "source_url": "https://api.lever.co/v0/postings/cred?mode=json&limit=100",
+    "read_at": "2026-12-26 18:02:48",
+    "method": "Lever public postings feed"
+   }
+  ],
+  "at": "2026-12-26 18:02",
+  "log": [
+   "  https://cred.club/: 164 KB, boards seen: none",
+   "  https://careers.cred.club/openings: 68 KB, boards seen: lever cred",
+   "  Lever board 'cred' (linked from https://careers.cred.club/openings): reading it"
+  ]
+ },
+ "https://www.swiggy.com": {
+  "system": null,
+  "board": null,
+  "state": "unclear",
+  "jobs": 0,
+  "india": 0,
+  "method": "no job list read",
+  "notes": "Careers page found, but no machine-readable job list on it: https://careers.swiggy.in/",
+  "careers_url": "https://careers.swiggy.in/",
+  "looked_at": [
+   {
+    "url": "https://www.swiggy.com/",
+    "answer": "refused:http_403",
+    "status": 403
+   },
+   {
+    "url": "https://www.swiggy.com/careers",
+    "answer": "ok",
+    "status": 200
+   },
+   {
+    "url": "https://www.swiggy.com/jobs",
+    "answer": "http_error",
+    "status": 404
+   }
+  ],
+  "secs": 6,
+  "sample": [],
+  "at": "2026-12-26 18:02",
+  "log": [
+   "  https://careers.swiggy.in/: 0 KB, boards seen: none"
+  ]
+ },
+ "https://www.browserstack.com": {
+  "system": "workday",
+  "board": "browserstack.wd3.myworkdayjobs.com/External",
+  "state": "unclear",
+  "jobs": 0,
+  "india": 0,
+  "method": "no job list read",
+  "notes": "linked from the company's site: the jobs are on Workday, which we do not read (closed to us, refusing, or no public list). See them here: https://browserstack.wd3.myworkdayjobs.com/External",
+  "careers_url": "https://www.browserstack.com/careers",
+  "looked_at": [
+   {
+    "url": "https://www.browserstack.com/",
+    "answer": "ok",
+    "status": 200
+   },
+   {
+    "url": "https://www.browserstack.com/careers",
+    "answer": "ok",
+    "status": 200
+   },
+   {
+    "url": "https://www.browserstack.com/meetups",
+    "answer": "ok",
+    "status": 200
+   }
+  ],
+  "secs": 6,
+  "sample": [],
+  "at": "2026-12-26 18:02",
+  "log": [
+   "  https://www.browserstack.com/: 421 KB, boards seen: none",
+   "  https://www.browserstack.com/careers: 222 KB, boards seen: workday browserstack.wd3.myworkdayjobs.com/External, workday browserstack.wd3.myworkdayjobs.com",
+   "  https://www.browserstack.com/meetups: 200 KB, boards seen: workday browserstack.wd3.myworkdayjobs.com/External, workday browserstack.wd3.myworkdayjobs.com"
+  ]
+ },
+ "https://groww.in": {
+  "system": "greenhouse",
+  "board": "eu:groww",
+  "state": "open",
+  "jobs": 8,
+  "india": 8,
+  "method": "Greenhouse public job board feed",
+  "notes": "",
+  "careers_url": "https://groww.in/careers",
+  "looked_at": [
+   {
+    "url": "https://groww.in/",
+    "answer": "ok",
+    "status": 200
+   },
+   {
+    "url": "https://groww.in/careers",
+    "answer": "ok",
+    "status": 200
+   }
+  ],
+  "secs": 7,
+  "sample": [
+   {
+    "title": "Senior Associate - Internal Audit",
+    "location": "Bengaluru, India",
+    "in_india": "yes",
+    "tech": "no",
+    "remote": "",
+    "department": "",
+    "posted": "2026-12-17T07:09:08-05:00",
+    "job_url": "https://job-boards.eu.greenhouse.io/groww/jobs/5080412101",
+    "source_url": "https://boards-api.greenhouse.io/v1/boards/groww/jobs",
+    "read_at": "2026-12-26 18:04:11",
+    "method": "Greenhouse public job board feed"
+   },
+   {
+    "title": "Associate - Enterprise Risk Management",
+    "location": "Bengaluru, India",
+    "in_india": "yes",
+    "tech": "no",
+    "remote": "",
+    "department": "",
+    "posted": "2026-12-16T05:40:18-05:00",
+    "job_url": "https://job-boards.eu.greenhouse.io/groww/jobs/5079986101",
+    "source_url": "https://boards-api.greenhouse.io/v1/boards/groww/jobs",
+    "read_at": "2026-12-26 18:04:11",
+    "method": "Greenhouse public job board feed"
+   }
+  ],
+  "at": "2026-12-26 18:04",
+  "log": [
+   "  https://groww.in/: 193 KB, boards seen: none",
+   "  https://groww.in/careers: 228 KB, boards seen: greenhouse eu:groww",
+   "  Greenhouse board 'eu:groww' (linked from https://groww.in/careers): reading it"
+  ]
+ },
+ "https://www.notion.com": {
+  "system": "ashby",
+  "board": "notion",
+  "state": "open",
+  "jobs": 174,
+  "india": 1,
+  "method": "Ashby public job board feed",
+  "notes": "",
+  "careers_url": "https://www.notion.com/careers",
+  "looked_at": [
+   {
+    "url": "https://www.notion.com/",
+    "answer": "ok",
+    "status": 200
+   },
+   {
+    "url": "https://www.notion.com/careers",
+    "answer": "ok",
+    "status": 200
+   }
+  ],
+  "secs": 18,
+  "sample": [
+   {
+    "title": "Product Support Specialist",
+    "location": "Hyderabad, India",
+    "in_india": "yes",
+    "tech": "no",
+    "remote": "yes",
+    "department": "Customer Experience",
+    "posted": "2026-11-03T05:42:34.757+00:00",
+    "job_url": "https://jobs.ashbyhq.com/notion/3339493a-ee21-49f3-ab09-e1f8ba8f1b92",
+    "source_url": "https://api.ashbyhq.com/posting-api/job-board/notion",
+    "read_at": "2026-12-26 18:03:12",
+    "method": "Ashby public job board feed"
+   },
+   {
+    "title": "Americas Workplace Lead",
+    "location": "San Francisco, California; New York, New York",
+    "in_india": "no",
+    "tech": "no",
+    "remote": "yes",
+    "department": "People",
+    "posted": "2026-12-23T20:19:45.478+00:00",
+    "job_url": "https://jobs.ashbyhq.com/notion/a0d54166-33c2-48aa-ba2e-06a18bb212ad",
+    "source_url": "https://api.ashbyhq.com/posting-api/job-board/notion",
+    "read_at": "2026-12-26 18:03:12",
+    "method": "Ashby public job board feed"
+   }
+  ],
+  "at": "2026-12-26 18:03",
+  "log": [
+   "  https://www.notion.com/: 307 KB, boards seen: none",
+   "  https://www.notion.com/careers: 270 KB, boards seen: ashby notion",
+   "  Ashby board 'notion' (linked from https://www.notion.com/careers): reading it"
+  ]
+ },
+ "https://www.10decoders.com": {
+  "system": "keka",
+  "board": "10decoders.keka.com",
+  "state": "open",
+  "jobs": 45,
+  "india": 34,
+  "method": "Keka public careers feed",
+  "notes": "",
+  "careers_url": "https://10decoders.com/careers",
+  "looked_at": [
+   {
+    "url": "https://www.10decoders.com/",
+    "answer": "ok",
+    "status": 200
+   },
+   {
+    "url": "https://10decoders.com/careers",
+    "answer": "ok",
+    "status": 200
+   }
+  ],
+  "secs": 32,
+  "sample": [
+   {
+    "title": "Infrastructure Engineer 1",
+    "location": "Bengaluru, Karnataka, India; Chennai, TN, India",
+    "in_india": "yes",
+    "tech": "yes",
+    "remote": "",
+    "department": "Engineering Team",
+    "posted": "2026-12-24T07:09:17.62Z",
+    "job_url": "https://10decoders.keka.com/careers/jobdetails/151030",
+    "source_url": "https://10decoders.keka.com/careers/api/embedjobs/default/active/8a08095f-29fa-4856-ac19-f693dcf00ad1",
+    "read_at": "2026-12-26 18:03:15",
+    "method": "Keka public careers feed"
+   },
+   {
+    "title": "DevOps Engineer 02",
+    "location": "Bengaluru, Karnataka, India; Chennai, TN, India",
+    "in_india": "yes",
+    "tech": "yes",
+    "remote": "",
+    "department": "Engineering Team",
+    "posted": "2026-12-24T07:08:09.053Z",
+    "job_url": "https://10decoders.keka.com/careers/jobdetails/151028",
+    "source_url": "https://10decoders.keka.com/careers/api/embedjobs/default/active/8a08095f-29fa-4856-ac19-f693dcf00ad1",
+    "read_at": "2026-12-26 18:03:15",
+    "method": "Keka public careers feed"
+   }
+  ],
+  "at": "2026-12-26 18:03",
+  "log": [
+   "  https://10decoders.com/: 75 KB, boards seen: none",
+   "  https://10decoders.com/careers: 55 KB, boards seen: keka 10decoders.keka.com",
+   "  Keka board '10decoders.keka.com' (linked from https://10decoders.com/careers): reading it"
+  ]
+ },
+ "https://37signals.com": {
+  "system": null,
+  "board": null,
+  "state": "unclear",
+  "jobs": 0,
+  "india": 0,
+  "method": "no job list read",
+  "notes": "Careers page found, but no machine-readable job list on it: https://37signals.com/jobs",
+  "careers_url": "https://37signals.com/jobs",
+  "looked_at": [
+   {
+    "url": "https://37signals.com/",
+    "answer": "ok",
+    "status": 200
+   },
+   {
+    "url": "https://37signals.com/jobs",
+    "answer": "ok",
+    "status": 200
+   },
+   {
+    "url": "https://37signals.com/feed/jobs.xml",
+    "answer": "ok",
+    "status": 200
+   }
+  ],
+  "secs": 5,
+  "sample": [],
+  "at": "2026-12-26 18:03",
+  "log": [
+   "  https://37signals.com/: 16 KB, boards seen: none",
+   "  https://37signals.com/jobs: 13 KB, boards seen: none",
+   "  https://37signals.com/feed/jobs.xml: 0 KB, boards seen: none"
+  ]
+ },
+ "https://mistral.ai": {
+  "system": "ashby",
+  "board": "mistral.ai",
+  "state": "open",
+  "jobs": 289,
+  "india": 1,
+  "method": "Ashby public job board feed",
+  "notes": "",
+  "careers_url": "https://mistral.ai/careers/",
+  "looked_at": [
+   {
+    "url": "https://mistral.ai/",
+    "answer": "ok",
+    "status": 200
+   },
+   {
+    "url": "https://mistral.ai/careers/",
+    "answer": "ok",
+    "status": 200
+   }
+  ],
+  "secs": 10,
+  "sample": [
+   {
+    "title": "Partner Solution Architect - India",
+    "location": "New Delhi",
+    "in_india": "yes",
+    "tech": "yes",
+    "remote": "yes",
+    "department": "Solutions",
+    "posted": "2026-11-29T23:47:36.387+00:00",
+    "job_url": "https://jobs.ashbyhq.com/mistral.ai/9a116f63-5aaa-4ee7-ae0a-4d70dfcdcfcb",
+    "source_url": "https://api.ashbyhq.com/posting-api/job-board/mistral.ai",
+    "read_at": "2026-12-26 18:03:17",
+    "method": "Ashby public job board feed"
+   },
+   {
+    "title": "Applied Scientist - Cybersecurity",
+    "location": "Paris; London",
+    "in_india": "no",
+    "tech": "yes",
+    "remote": "yes",
+    "department": "Solutions",
+    "posted": "2026-12-23T21:39:05.446+00:00",
+    "job_url": "https://jobs.ashbyhq.com/mistral.ai/276bfc3a-8954-4158-843a-5cd38d35ec32",
+    "source_url": "https://api.ashbyhq.com/posting-api/job-board/mistral.ai",
+    "read_at": "2026-12-26 18:03:17",
+    "method": "Ashby public job board feed"
+   }
+  ],
+  "at": "2026-12-26 18:03",
+  "log": [
+   "  https://mistral.ai/: 321 KB, boards seen: none",
+   "  https://mistral.ai/careers/: 274 KB, boards seen: ashby mistral.ai",
+   "  Ashby board 'mistral.ai' (linked from https://mistral.ai/careers/): reading it"
+  ]
+ },
+ "https://www.treebo.com": {
+  "system": "darwinbox",
+  "board": "treebo.darwinbox.in",
+  "state": "unclear",
+  "jobs": 0,
+  "india": 0,
+  "method": "no job list read",
+  "notes": "linked from the company's site: the jobs are on Darwinbox, which we do not read (closed to us, refusing, or no public list). See them here: https://treebo.darwinbox.in",
+  "careers_url": "https://careers.treebo.com/",
+  "looked_at": [
+   {
+    "url": "https://www.treebo.com/",
+    "answer": "ok",
+    "status": 200
+   },
+   {
+    "url": "https://careers.treebo.com/",
+    "answer": "ok",
+    "status": 200
+   },
+   {
+    "url": "https://www.treebo.com/join-us/",
+    "answer": "ok",
+    "status": 200
+   },
+   {
+    "url": "https://treebo.darwinbox.in/ms/candidate/careers",
+    "answer": "refused:robots_closed",
+    "status": null
+   }
+  ],
+  "secs": 8,
+  "sample": [],
+  "at": "2026-12-26 18:03",
+  "log": [
+   "  https://www.treebo.com/: 306 KB, boards seen: none",
+   "  https://careers.treebo.com/: 56 KB, boards seen: darwinbox treebo.darwinbox.in",
+   "  https://www.treebo.com/join-us/: 133 KB, boards seen: darwinbox treebo.darwinbox.in"
+  ]
+ },
+ "https://tibber.com": {
+  "system": "teamtailor",
+  "board": "jobs.tibber.com",
+  "state": "open",
+  "jobs": 8,
+  "india": 0,
+  "method": "Teamtailor public jobs.json feed",
+  "notes": "",
+  "careers_url": "https://jobs.tibber.com/",
+  "looked_at": [
+   {
+    "url": "https://tibber.com/",
+    "answer": "ok",
+    "status": 200
+   },
+   {
+    "url": "https://jobs.tibber.com/",
+    "answer": "ok",
+    "status": 200
+   },
+   {
+    "url": "https://jobs.tibber.com/jobs",
+    "answer": "ok",
+    "status": 200
+   },
+   {
+    "url": "https://jobs.tibber.com/jobs/8940742-backend-engineer-retail-trading",
+    "answer": "ok",
+    "status": 200
+   },
+   {
+    "url": "https://jobs.tibber.com/jobs/8919749-senior-commercial-finance-business-partner",
+    "answer": "ok",
+    "status": 200
+   },
+   {
+    "url": "https://jobs.tibber.com/jobs/8884997-senior-energy-trader",
+    "answer": "ok",
+    "status": 200
+   },
+   {
+    "url": "https://jobs.tibber.com/jobs/8870404-senior-growth-strategy-ai-gtm-lead",
+    "answer": "ok",
+    "status": 200
+   },
+   {
+    "url": "https://jobs.tibber.com/jobs/8754252-lead-security-engineer",
+    "answer": "ok",
+    "status": 200
+   },
+   {
+    "url": "https://jobs.tibber.com/jobs/8707571-backend-engineer",
+    "answer": "ok",
+    "status": 200
+   }
+  ],
+  "secs": 22,
+  "sample": [
+   {
+    "title": "Backend Engineer, Retail Trading",
+    "location": "Stockholm, SE",
+    "in_india": "no",
+    "tech": "yes",
+    "remote": "",
+    "department": "",
+    "posted": "2026-12-23T13:54:48+01:00",
+    "job_url": "https://jobs.tibber.com/jobs/8940742-backend-engineer-retail-trading",
+    "source_url": "https://jobs.tibber.com/jobs.json",
+    "read_at": "2026-12-26 18:03:38",
+    "method": "Teamtailor public jobs.json feed"
+   },
+   {
+    "title": "Senior Commercial Finance Business Partner",
+    "location": "Stockholm, SE",
+    "in_india": "no",
+    "tech": "no",
+    "remote": "",
+    "department": "",
+    "posted": "2026-12-21T13:04:16+01:00",
+    "job_url": "https://jobs.tibber.com/jobs/8919749-senior-commercial-finance-business-partner",
+    "source_url": "https://jobs.tibber.com/jobs.json",
+    "read_at": "2026-12-26 18:03:38",
+    "method": "Teamtailor public jobs.json feed"
+   }
+  ],
+  "at": "2026-12-26 18:03",
+  "log": [
+   "  https://tibber.com/en: 332 KB, boards seen: none",
+   "  https://jobs.tibber.com/: 76 KB, boards seen: none",
+   "  https://jobs.tibber.com/jobs: 96 KB, boards seen: none",
+   "  https://jobs.tibber.com/jobs/8940742-backend-engineer-retail-trading: 73 KB, boards seen: none",
+   "  https://jobs.tibber.com/jobs/8919749-senior-commercial-finance-business-partner: 70 KB, boards seen: none",
+   "  https://jobs.tibber.com/jobs/8884997-senior-energy-trader: 69 KB, boards seen: none",
+   "  https://jobs.tibber.com/jobs/8870404-senior-growth-strategy-ai-gtm-lead: 70 KB, boards seen: none",
+   "  https://jobs.tibber.com/jobs/8754252-lead-security-engineer: 78 KB, boards seen: none",
+   "  https://jobs.tibber.com/jobs/8707571-backend-engineer: 75 KB, boards seen: none",
+   "  Teamtailor board 'jobs.tibber.com' (runs on the company's own careers host): reading it"
+  ]
+ }
+}

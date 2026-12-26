@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" font-family="system-ui, Segoe UI, sans-serif" role="img" aria-label="New fitting companies found per 100 requests (852 in total)">
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="56" y="28" font-size="17" font-weight="600" fill="#191919">New fitting companies found per 100 requests (852 in total)</text>
+<text x="56" y="48" font-size="12.5" fill="#666666">engineering and manufacturing, United Kingdom. Seed: https://www.btma.org/. Companies on the seed&#x27;s own list are not counted.</text>
+<line x1="56" x2="940" y1="348.0" y2="348.0" stroke="#c2c2c2" stroke-width="1"/><text x="48" y="352.0" font-size="11.5" text-anchor="end" fill="#666666">0</text>
+<line x1="56" x2="940" y1="279.5" y2="279.5" stroke="#e7e7e7" stroke-width="1"/><text x="48" y="283.5" font-size="11.5" text-anchor="end" fill="#666666">5</text>
+<line x1="56" x2="940" y1="211.0" y2="211.0" stroke="#e7e7e7" stroke-width="1"/><text x="48" y="215.0" font-size="11.5" text-anchor="end" fill="#666666">10</text>
+<line x1="56" x2="940" y1="142.5" y2="142.5" stroke="#e7e7e7" stroke-width="1"/><text x="48" y="146.5" font-size="11.5" text-anchor="end" fill="#666666">15</text>
+<line x1="56" x2="940" y1="74.0" y2="74.0" stroke="#e7e7e7" stroke-width="1"/><text x="48" y="78.0" font-size="11.5" text-anchor="end" fill="#666666">20</text>
+<path d="M64.3,348.0 v-11.0 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v11.0 z" fill="#257de0"><title>up to request 200: 1 new companies</title></path>
+<path d="M71.6,348.0 v-175.4 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v175.4 z" fill="#257de0"><title>up to request 300: 13 new companies</title></path>
+<path d="M78.9,348.0 v-189.1 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v189.1 z" fill="#257de0"><title>up to request 400: 14 new companies</title></path>
+<path d="M86.2,348.0 v-106.9 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v106.9 z" fill="#257de0"><title>up to request 500: 8 new companies</title></path>
+<path d="M93.5,348.0 v-120.6 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v120.6 z" fill="#257de0"><title>up to request 600: 9 new companies</title></path>
+<path d="M100.8,348.0 v-52.1 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v52.1 z" fill="#257de0"><title>up to request 700: 4 new companies</title></path>
+<path d="M108.1,348.0 v-120.6 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v120.6 z" fill="#257de0"><title>up to request 800: 9 new companies</title></path>
+<path d="M115.4,348.0 v-52.1 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v52.1 z" fill="#257de0"><title>up to request 900: 4 new companies</title></path>
+<path d="M122.8,348.0 v-65.8 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v65.8 z" fill="#257de0"><title>up to request 1000: 5 new companies</title></path>
+<path d="M130.1,348.0 v-93.2 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v93.2 z" fill="#257de0"><title>up to request 1100: 7 new companies</title></path>
+<path d="M137.4,348.0 v-106.9 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v106.9 z" fill="#257de0"><title>up to request 1200: 8 new companies</title></path>
+<text x="140.0" y="366" font-size="11.5" text-anchor="middle" fill="#666666">1,200</text>
+<path d="M144.7,348.0 v-106.9 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v106.9 z" fill="#257de0"><title>up to request 1300: 8 new companies</title></path>
+<path d="M152.0,348.0 v-93.2 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v93.2 z" fill="#257de0"><title>up to request 1400: 7 new companies</title></path>
+<path d="M159.3,348.0 v-120.6 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v120.6 z" fill="#257de0"><title>up to request 1500: 9 new companies</title></path>
+<path d="M166.6,348.0 v-79.5 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v79.5 z" fill="#257de0"><title>up to request 1600: 6 new companies</title></path>
+<path d="M173.9,348.0 v-52.1 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v52.1 z" fill="#257de0"><title>up to request 1700: 4 new companies</title></path>
+<path d="M181.2,348.0 v-120.6 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v120.6 z" fill="#257de0"><title>up to request 1800: 9 new companies</title></path>
+<path d="M188.5,348.0 v-52.1 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v52.1 z" fill="#257de0"><title>up to request 1900: 4 new companies</title></path>
+<path d="M195.8,348.0 v-120.6 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v120.6 z" fill="#257de0"><title>up to request 2000: 9 new companies</title></path>
+<path d="M203.1,348.0 v-106.9 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v106.9 z" fill="#257de0"><title>up to request 2100: 8 new companies</title></path>
+<path d="M210.4,348.0 v-106.9 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v106.9 z" fill="#257de0"><title>up to request 2200: 8 new companies</title></path>
+<path d="M217.7,348.0 v-52.1 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v52.1 z" fill="#257de0"><title>up to request 2300: 4 new companies</title></path>
+<path d="M225.0,348.0 v-134.3 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v134.3 z" fill="#257de0"><title>up to request 2400: 10 new companies</title></path>
+<text x="227.7" y="366" font-size="11.5" text-anchor="middle" fill="#666666">2,400</text>
+<path d="M232.3,348.0 v-161.7 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v161.7 z" fill="#257de0"><title>up to request 2500: 12 new companies</title></path>
+<path d="M239.6,348.0 v-65.8 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v65.8 z" fill="#257de0"><title>up to request 2600: 5 new companies</title></path>
+<path d="M247.0,348.0 v-52.1 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v52.1 z" fill="#257de0"><title>up to request 2700: 4 new companies</title></path>
+<path d="M254.3,348.0 v-79.5 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v79.5 z" fill="#257de0"><title>up to request 2800: 6 new companies</title></path>
+<path d="M261.6,348.0 v-38.4 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v38.4 z" fill="#257de0"><title>up to request 2900: 3 new companies</title></path>
+<path d="M268.9,348.0 v-134.3 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v134.3 z" fill="#257de0"><title>up to request 3000: 10 new companies</title></path>
+<path d="M276.2,348.0 v-120.6 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v120.6 z" fill="#257de0"><title>up to request 3100: 9 new companies</title></path>
+<path d="M283.5,348.0 v-134.3 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v134.3 z" fill="#257de0"><title>up to request 3200: 10 new companies</title></path>
+<path d="M290.8,348.0 v-106.9 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v106.9 z" fill="#257de0"><title>up to request 3300: 8 new companies</title></path>
+<path d="M298.1,348.0 v-79.5 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v79.5 z" fill="#257de0"><title>up to request 3400: 6 new companies</title></path>
+<path d="M305.4,348.0 v-38.4 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v38.4 z" fill="#257de0"><title>up to request 3500: 3 new companies</title></path>
+<path d="M312.7,348.0 v-93.2 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v93.2 z" fill="#257de0"><title>up to request 3600: 7 new companies</title></path>
+<text x="315.4" y="366" font-size="11.5" text-anchor="middle" fill="#666666">3,600</text>
+<path d="M320.0,348.0 v-106.9 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v106.9 z" fill="#257de0"><title>up to request 3700: 8 new companies</title></path>
+<path d="M327.3,348.0 v-79.5 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v79.5 z" fill="#257de0"><title>up to request 3800: 6 new companies</title></path>
+<path d="M334.6,348.0 v-120.6 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v120.6 z" fill="#257de0"><title>up to request 3900: 9 new companies</title></path>
+<path d="M341.9,348.0 v-11.0 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v11.0 z" fill="#257de0"><title>up to request 4000: 1 new companies</title></path>
+<path d="M349.2,348.0 v-93.2 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v93.2 z" fill="#257de0"><title>up to request 4100: 7 new companies</title></path>
+<path d="M356.5,348.0 v-93.2 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v93.2 z" fill="#257de0"><title>up to request 4200: 7 new companies</title></path>
+<path d="M363.8,348.0 v-65.8 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v65.8 z" fill="#257de0"><title>up to request 4300: 5 new companies</title></path>
+<path d="M371.1,348.0 v-120.6 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v120.6 z" fill="#257de0"><title>up to request 4400: 9 new companies</title></path>
+<path d="M378.5,348.0 v-79.5 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v79.5 z" fill="#257de0"><title>up to request 4500: 6 new companies</title></path>
+<path d="M385.8,348.0 v-65.8 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v65.8 z" fill="#257de0"><title>up to request 4600: 5 new companies</title></path>
+<path d="M393.1,348.0 v-24.7 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v24.7 z" fill="#257de0"><title>up to request 4700: 2 new companies</title></path>
+<path d="M400.4,348.0 v-38.4 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v38.4 z" fill="#257de0"><title>up to request 4800: 3 new companies</title></path>
+<text x="403.0" y="366" font-size="11.5" text-anchor="middle" fill="#666666">4,800</text>
+<path d="M407.7,348.0 v-38.4 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v38.4 z" fill="#257de0"><title>up to request 4900: 3 new companies</title></path>
+<path d="M415.0,348.0 v-38.4 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v38.4 z" fill="#257de0"><title>up to request 5000: 3 new companies</title></path>
+<path d="M422.3,348.0 v-65.8 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v65.8 z" fill="#257de0"><title>up to request 5100: 5 new companies</title></path>
+<path d="M429.6,348.0 v-148.0 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v148.0 z" fill="#257de0"><title>up to request 5200: 11 new companies</title></path>
+<path d="M436.9,348.0 v-120.6 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v120.6 z" fill="#257de0"><title>up to request 5300: 9 new companies</title></path>
+<path d="M444.2,348.0 v-120.6 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v120.6 z" fill="#257de0"><title>up to request 5400: 9 new companies</title></path>
+<path d="M451.5,348.0 v-120.6 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v120.6 z" fill="#257de0"><title>up to request 5500: 9 new companies</title></path>
+<path d="M458.8,348.0 v-52.1 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v52.1 z" fill="#257de0"><title>up to request 5600: 4 new companies</title></path>
+<path d="M466.1,348.0 v-93.2 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v93.2 z" fill="#257de0"><title>up to request 5700: 7 new companies</title></path>
+<path d="M473.4,348.0 v-120.6 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v120.6 z" fill="#257de0"><title>up to request 5800: 9 new companies</title></path>
+<path d="M480.7,348.0 v-175.4 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v175.4 z" fill="#257de0"><title>up to request 5900: 13 new companies</title></path>
+<path d="M488.0,348.0 v-175.4 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v175.4 z" fill="#257de0"><title>up to request 6000: 13 new companies</title></path>
+<text x="490.7" y="366" font-size="11.5" text-anchor="middle" fill="#666666">6,000</text>
+<path d="M495.3,348.0 v-148.0 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v148.0 z" fill="#257de0"><title>up to request 6100: 11 new companies</title></path>
+<path d="M502.7,348.0 v-134.3 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v134.3 z" fill="#257de0"><title>up to request 6200: 10 new companies</title></path>
+<path d="M510.0,348.0 v-148.0 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v148.0 z" fill="#257de0"><title>up to request 6300: 11 new companies</title></path>
+<path d="M517.3,348.0 v-106.9 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v106.9 z" fill="#257de0"><title>up to request 6400: 8 new companies</title></path>
+<path d="M524.6,348.0 v-243.9 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v243.9 z" fill="#257de0"><title>up to request 6500: 18 new companies</title></path>
+<text x="527.2" y="95.4" font-size="12" font-weight="600" text-anchor="middle" fill="#191919">18</text>
+<path d="M531.9,348.0 v-120.6 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v120.6 z" fill="#257de0"><title>up to request 6600: 9 new companies</title></path>
+<path d="M539.2,348.0 v-52.1 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v52.1 z" fill="#257de0"><title>up to request 6700: 4 new companies</title></path>
+<path d="M546.5,348.0 v-134.3 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v134.3 z" fill="#257de0"><title>up to request 6800: 10 new companies</title></path>
+<path d="M553.8,348.0 v-93.2 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v93.2 z" fill="#257de0"><title>up to request 6900: 7 new companies</title></path>
+<path d="M561.1,348.0 v-65.8 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v65.8 z" fill="#257de0"><title>up to request 7000: 5 new companies</title></path>
+<path d="M568.4,348.0 v-161.7 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v161.7 z" fill="#257de0"><title>up to request 7100: 12 new companies</title></path>
+<path d="M575.7,348.0 v-134.3 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v134.3 z" fill="#257de0"><title>up to request 7200: 10 new companies</title></path>
+<text x="578.4" y="366" font-size="11.5" text-anchor="middle" fill="#666666">7,200</text>
+<path d="M583.0,348.0 v-93.2 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v93.2 z" fill="#257de0"><title>up to request 7300: 7 new companies</title></path>
+<path d="M590.3,348.0 v-148.0 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v148.0 z" fill="#257de0"><title>up to request 7400: 11 new companies</title></path>
+<path d="M597.6,348.0 v-120.6 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v120.6 z" fill="#257de0"><title>up to request 7500: 9 new companies</title></path>
+<path d="M604.9,348.0 v-93.2 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v93.2 z" fill="#257de0"><title>up to request 7600: 7 new companies</title></path>
+<path d="M612.2,348.0 v-148.0 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v148.0 z" fill="#257de0"><title>up to request 7700: 11 new companies</title></path>
+<path d="M619.5,348.0 v-38.4 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v38.4 z" fill="#257de0"><title>up to request 7800: 3 new companies</title></path>
+<path d="M626.9,348.0 v-148.0 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v148.0 z" fill="#257de0"><title>up to request 7900: 11 new companies</title></path>
+<path d="M634.2,348.0 v-120.6 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v120.6 z" fill="#257de0"><title>up to request 8000: 9 new companies</title></path>
+<path d="M641.5,348.0 v-65.8 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v65.8 z" fill="#257de0"><title>up to request 8100: 5 new companies</title></path>
+<path d="M648.8,348.0 v-161.7 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v161.7 z" fill="#257de0"><title>up to request 8200: 12 new companies</title></path>
+<path d="M656.1,348.0 v-148.0 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v148.0 z" fill="#257de0"><title>up to request 8300: 11 new companies</title></path>
+<path d="M663.4,348.0 v-79.5 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v79.5 z" fill="#257de0"><title>up to request 8400: 6 new companies</title></path>
+<text x="666.0" y="366" font-size="11.5" text-anchor="middle" fill="#666666">8,400</text>
+<path d="M670.7,348.0 v-52.1 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v52.1 z" fill="#257de0"><title>up to request 8500: 4 new companies</title></path>
+<path d="M678.0,348.0 v-93.2 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v93.2 z" fill="#257de0"><title>up to request 8600: 7 new companies</title></path>
+<path d="M685.3,348.0 v-52.1 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v52.1 z" fill="#257de0"><title>up to request 8700: 4 new companies</title></path>
+<path d="M692.6,348.0 v-79.5 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v79.5 z" fill="#257de0"><title>up to request 8800: 6 new companies</title></path>
+<path d="M699.9,348.0 v-79.5 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v79.5 z" fill="#257de0"><title>up to request 8900: 6 new companies</title></path>
+<path d="M707.2,348.0 v-120.6 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v120.6 z" fill="#257de0"><title>up to request 9000: 9 new companies</title></path>
+<path d="M714.5,348.0 v-79.5 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v79.5 z" fill="#257de0"><title>up to request 9100: 6 new companies</title></path>
+<path d="M721.8,348.0 v-52.1 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v52.1 z" fill="#257de0"><title>up to request 9200: 4 new companies</title></path>
+<path d="M729.1,348.0 v-38.4 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v38.4 z" fill="#257de0"><title>up to request 9300: 3 new companies</title></path>
+<path d="M736.4,348.0 v-38.4 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v38.4 z" fill="#257de0"><title>up to request 9400: 3 new companies</title></path>
+<path d="M743.7,348.0 v-38.4 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v38.4 z" fill="#257de0"><title>up to request 9500: 3 new companies</title></path>
+<path d="M751.0,348.0 v-79.5 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v79.5 z" fill="#257de0"><title>up to request 9600: 6 new companies</title></path>
+<text x="753.7" y="366" font-size="11.5" text-anchor="middle" fill="#666666">9,600</text>
+<path d="M758.4,348.0 v-65.8 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v65.8 z" fill="#257de0"><title>up to request 9700: 5 new companies</title></path>
+<path d="M765.7,348.0 v-79.5 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v79.5 z" fill="#257de0"><title>up to request 9800: 6 new companies</title></path>
+<path d="M773.0,348.0 v-120.6 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v120.6 z" fill="#257de0"><title>up to request 9900: 9 new companies</title></path>
+<path d="M780.3,348.0 v-93.2 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v93.2 z" fill="#257de0"><title>up to request 10000: 7 new companies</title></path>
+<path d="M787.6,348.0 v-134.3 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v134.3 z" fill="#257de0"><title>up to request 10100: 10 new companies</title></path>
+<path d="M794.9,348.0 v-106.9 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v106.9 z" fill="#257de0"><title>up to request 10200: 8 new companies</title></path>
+<path d="M802.2,348.0 v-38.4 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v38.4 z" fill="#257de0"><title>up to request 10300: 3 new companies</title></path>
+<path d="M809.5,348.0 v-79.5 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v79.5 z" fill="#257de0"><title>up to request 10400: 6 new companies</title></path>
+<path d="M816.8,348.0 v-134.3 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v134.3 z" fill="#257de0"><title>up to request 10500: 10 new companies</title></path>
+<path d="M824.1,348.0 v-52.1 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v52.1 z" fill="#257de0"><title>up to request 10600: 4 new companies</title></path>
+<path d="M831.4,348.0 v-120.6 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v120.6 z" fill="#257de0"><title>up to request 10700: 9 new companies</title></path>
+<path d="M838.7,348.0 v-24.7 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v24.7 z" fill="#257de0"><title>up to request 10800: 2 new companies</title></path>
+<text x="841.4" y="366" font-size="11.5" text-anchor="middle" fill="#666666">10,800</text>
+<path d="M846.0,348.0 v-38.4 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v38.4 z" fill="#257de0"><title>up to request 10900: 3 new companies</title></path>
+<path d="M853.3,348.0 v-52.1 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v52.1 z" fill="#257de0"><title>up to request 11000: 4 new companies</title></path>
+<path d="M860.6,348.0 v-65.8 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v65.8 z" fill="#257de0"><title>up to request 11100: 5 new companies</title></path>
+<path d="M867.9,348.0 v-79.5 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v79.5 z" fill="#257de0"><title>up to request 11200: 6 new companies</title></path>
+<path d="M875.2,348.0 v-148.0 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v148.0 z" fill="#257de0"><title>up to request 11300: 11 new companies</title></path>
+<path d="M882.6,348.0 v-38.4 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v38.4 z" fill="#257de0"><title>up to request 11400: 3 new companies</title></path>
+<path d="M889.9,348.0 v-93.2 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v93.2 z" fill="#257de0"><title>up to request 11500: 7 new companies</title></path>
+<path d="M897.2,348.0 v-106.9 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v106.9 z" fill="#257de0"><title>up to request 11600: 8 new companies</title></path>
+<path d="M904.5,348.0 v-93.2 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v93.2 z" fill="#257de0"><title>up to request 11700: 7 new companies</title></path>
+<path d="M911.8,348.0 v-120.6 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v120.6 z" fill="#257de0"><title>up to request 11800: 9 new companies</title></path>
+<path d="M919.1,348.0 v-120.6 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v120.6 z" fill="#257de0"><title>up to request 11900: 9 new companies</title></path>
+<path d="M926.4,348.0 v-93.2 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v93.2 z" fill="#257de0"><title>up to request 12000: 7 new companies</title></path>
+<text x="929.0" y="366" font-size="11.5" text-anchor="middle" fill="#666666">12,000</text>
+<path d="M933.7,348.0 v-24.7 q0,-2.7 2.7,-2.7 h0.0 q2.7,0 2.7,2.7 v24.7 z" fill="#257de0"><title>up to request 12020: 2 new companies</title></path>
+<text x="498.0" y="386" font-size="12" text-anchor="middle" fill="#666666">requests sent so far (robots.txt and redirects included)</text>
+<text x="56" y="410" font-size="12" fill="#191919">Stopped: your limit of 12000 requests is reached</text></svg>

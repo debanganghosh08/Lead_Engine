@@ -1,0 +1,45 @@
+{
+ "name": "commudle-communities",
+ "page": "https://www.commudle.com/communities",
+ "owner": "commudle.com",
+ "request": {
+  "url": "https://json.commudle.com/api/v2/communities/public?limit=6",
+  "method": "GET"
+ },
+ "rows": "data.page",
+ "unwrap": null,
+ "fields": {
+  "data_name": "data.name",
+  "slug": "data.slug",
+  "tags_name": "data.tags[].name",
+  "cursor": "cursor",
+  "data_id": "data.id",
+  "mini_description": "data.mini_description",
+  "members_count": "data.members_count",
+  "location": "data.location",
+  "has_upcoming_events": "data.has_upcoming_events",
+  "completed_events_count": "data.completed_events_count"
+ },
+ "paging": {
+  "where": "query",
+  "name": "after",
+  "kind": "marker",
+  "from": "data.page_info.end_cursor",
+  "learned": "the page did it"
+ },
+ "made": "2026-12-26",
+ "rows_seen_on_page": 1.0,
+ "fixture_rows": 5,
+ "fixture_first": {
+  "data_name": "GDG On Campus KCET",
+  "slug": "gdg-kcet",
+  "tags_name": null,
+  "cursor": "W3sic2Vjb25kcyI6MTc5NzkyNDY3NywibmFub3NlY29uZHMiOjE5MTc4MzAwMH0sNTg3XQ",
+  "data_id": 587,
+  "mini_description": "Google Developer Groups (GDG) on Campus – Khalsa College of Engineering and Technology, Amritsar, is a student-led technology community dedicated to empowering students, developers, and tech enthusiasts through learning, innovation, and collaboration.",
+  "members_count": 6,
+  "location": "Amritsar, Punjab, India",
+  "has_upcoming_events": false,
+  "completed_events_count": 0
+ }
+}

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" width="960" height="420" font-family="system-ui, Segoe UI, sans-serif" role="img" aria-label="New fitting companies found per 100 requests (0 in total)">
+<rect width="960" height="420" fill="#ffffff"/>
+<text x="56" y="28" font-size="17" font-weight="600" fill="#191919">New fitting companies found per 100 requests (0 in total)</text>
+<text x="56" y="48" font-size="12.5" fill="#666666">software, Kerala. Seed: https://infopark.in/companies. Companies on the seed&#x27;s own list are not counted.</text>
+<line x1="56" x2="940" y1="348.0" y2="348.0" stroke="#c2c2c2" stroke-width="1"/><text x="48" y="352.0" font-size="11.5" text-anchor="end" fill="#666666">0</text>
+<line x1="56" x2="940" y1="211.0" y2="211.0" stroke="#e7e7e7" stroke-width="1"/><text x="48" y="215.0" font-size="11.5" text-anchor="end" fill="#666666">1</text>
+<line x1="56" x2="940" y1="74.0" y2="74.0" stroke="#e7e7e7" stroke-width="1"/><text x="48" y="78.0" font-size="11.5" text-anchor="end" fill="#666666">2</text>
+<text x="111.3" y="366" font-size="11.5" text-anchor="middle" fill="#666666">200</text>
+<text x="184.9" y="366" font-size="11.5" text-anchor="middle" fill="#666666">400</text>
+<text x="258.6" y="366" font-size="11.5" text-anchor="middle" fill="#666666">600</text>
+<text x="332.3" y="366" font-size="11.5" text-anchor="middle" fill="#666666">800</text>
+<text x="405.9" y="366" font-size="11.5" text-anchor="middle" fill="#666666">1,000</text>
+<text x="479.6" y="366" font-size="11.5" text-anchor="middle" fill="#666666">1,200</text>
+<text x="553.2" y="366" font-size="11.5" text-anchor="middle" fill="#666666">1,400</text>
+<text x="626.9" y="366" font-size="11.5" text-anchor="middle" fill="#666666">1,600</text>
+<text x="700.6" y="366" font-size="11.5" text-anchor="middle" fill="#666666">1,800</text>
+<text x="774.2" y="366" font-size="11.5" text-anchor="middle" fill="#666666">2,000</text>
+<text x="847.9" y="366" font-size="11.5" text-anchor="middle" fill="#666666">2,200</text>
+<text x="921.6" y="366" font-size="11.5" text-anchor="middle" fill="#666666">2,375</text>
+<text x="498.0" y="386" font-size="12" text-anchor="middle" fill="#666666">requests sent so far (robots.txt and redirects included)</text>
+<text x="56" y="410" font-size="12" fill="#191919">Stopped: it dried up: 2 ways of searching found fewer than 3 new companies in their last 150 requests and sleep (276 pages left unopened), the othe...</text></svg>

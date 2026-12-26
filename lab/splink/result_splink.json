@@ -1,0 +1,75 @@
+{
+ "splink": "5.0.0",
+ "rows": 142108,
+ "seconds_train": 16.8,
+ "seconds_predict": 0.9,
+ "pairs_scored_above_-5": 87725,
+ "by_weight": {
+  "0": {
+   "plants_found": 952,
+   "plants_also_linked_elsewhere": 124,
+   "links_inside_overture": 40232,
+   "two_branches_of_one_official_list_linked": 3013
+  },
+  "4": {
+   "plants_found": 915,
+   "plants_also_linked_elsewhere": 67,
+   "links_inside_overture": 26195,
+   "two_branches_of_one_official_list_linked": 1028
+  },
+  "8": {
+   "plants_found": 862,
+   "plants_also_linked_elsewhere": 35,
+   "links_inside_overture": 18354,
+   "two_branches_of_one_official_list_linked": 394
+  },
+  "10": {
+   "plants_found": 811,
+   "plants_also_linked_elsewhere": 26,
+   "links_inside_overture": 14438,
+   "two_branches_of_one_official_list_linked": 340
+  },
+  "12": {
+   "plants_found": 762,
+   "plants_also_linked_elsewhere": 19,
+   "links_inside_overture": 12833,
+   "two_branches_of_one_official_list_linked": 258
+  },
+  "14": {
+   "plants_found": 754,
+   "plants_also_linked_elsewhere": 15,
+   "links_inside_overture": 11413,
+   "two_branches_of_one_official_list_linked": 204
+  },
+  "16": {
+   "plants_found": 671,
+   "plants_also_linked_elsewhere": 13,
+   "links_inside_overture": 10210,
+   "two_branches_of_one_official_list_linked": 196
+  },
+  "18": {
+   "plants_found": 551,
+   "plants_also_linked_elsewhere": 9,
+   "links_inside_overture": 9342,
+   "two_branches_of_one_official_list_linked": 51
+  },
+  "20": {
+   "plants_found": 514,
+   "plants_also_linked_elsewhere": 4,
+   "links_inside_overture": 8481,
+   "two_branches_of_one_official_list_linked": 41
+  },
+  "22": {
+   "plants_found": 503,
+   "plants_also_linked_elsewhere": 3,
+   "links_inside_overture": 7931,
+   "two_branches_of_one_official_list_linked": 40
+  },
+  "25": {
+   "plants_found": 441,
+   "plants_also_linked_elsewhere": 2,
+   "links_inside_overture": 7009,
+   "two_branches_of_one_official_list_linked": 34
+  }
+ }
+}

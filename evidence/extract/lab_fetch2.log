@@ -1,0 +1,4 @@
+ok                           200     48732 application/xml                    https://www.thehindu.com/business/feeder/default.rss
+ok                           200     46179 text/html                          https://eprocure.gov.in/eprocure/app
+ok                           200    689708 application/pdf                    https://www.bis.gov.in/wp-content/uploads/2025/06/Group_1_11062025.pdf
+{'requests': 5, 'bytes': 784782, 'timeouts': 0}

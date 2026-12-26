@@ -1,0 +1,69 @@
+{
+ "when": "2026-12-26 19:29",
+ "rows": {
+  "ov": 4893713,
+  "lei": 316371,
+  "atp": 108398
+ },
+ "rows_total": 5318482,
+ "pairs_blocked": 11866291,
+ "pairs_compared": 9871790,
+ "links": {
+  "auto/overture-alltheplaces": 22458,
+  "auto/overture-gleif": 14937,
+  "auto/overture-overture": 264859,
+  "review/overture-alltheplaces": 36115,
+  "review/overture-gleif": 29655,
+  "review/overture-overture": 343759
+ },
+ "entities": 5042064,
+ "group_sizes (11 = 11 or more)": {
+  "1": 4795467,
+  "2": 220264,
+  "3": 23246,
+  "4": 2757,
+  "5": 274,
+  "6": 44,
+  "7": 11,
+  "10": 1
+ },
+ "links_held_at_grouping": 25,
+ "planted_copies": {
+  "found": 934,
+  "review_only": 53,
+  "missed": 13,
+  "planted": 1000,
+  "also_linked_to_another_place": 0,
+  "found_by_change": {
+   "abbrev": "64/67",
+   "address spelling": "402/418",
+   "case": "321/337",
+   "legal": "6/6",
+   "no address": "171/186",
+   "no phone": "260/286",
+   "no pin": "167/180",
+   "no website": "180/200",
+   "order": "232/242",
+   "phone format": "455/470",
+   "typo": "506/553"
+  }
+ },
+ "seconds": 1073.5,
+ "seconds_by_step": {
+  "read": 15.4,
+  "clean": 74.0,
+  "profile": 28.1,
+  "block": 35.3,
+  "filter": 149.5,
+  "compare": 698.9,
+  "link": 51.0,
+  "write": 8.7,
+  "score the plants": 9.6
+ },
+ "peak_memory_mb": 3847,
+ "peak_main_process_mb": 3851,
+ "workers": 4,
+ "duckdb_memory_mb": 3400,
+ "ram_free_at_start_mb": 13530,
+ "python": "3.12.3"
+}

@@ -1,0 +1,37 @@
+run grow-uk-eng-3 | seeds ["https://www.btma.org/"] | niche "engineering and manufacturing" | place "United Kingdom" | stop: "your limit of 12000 requests is reached"
+all finished companies by level: {'L3': 868, 'L2': 427, 'L0': 392, 'L1': 160} | of them on the seed's own list: 18 | same company twice: 21
+NEW companies by level: {'L0': 374, 'L3': 852, 'L2': 422, 'L1': 160}
+NEW L3 852 through 34 sources; 25 of them hub sites that list companies
+   257 automate-uk.com
+   102 bcsa.org.uk
+    91 bssa.org.uk
+    69 gambica.org.uk
+    66 shapa.co.uk
+    45 alfed.org.uk
+    40 plastikcity.co.uk
+    27 thebesa.com
+    25 bfpa.co.uk
+    17 spra.org.uk
+    17 lrwa.org.uk
+    16 bcas.org.uk
+    15 galvanizing.org.uk
+     7 afbe.org.uk
+     6 welding-world.com
+     6 mhea.co.uk
+     6 zehnder.co.uk   (partner page of a company)
+     6 epf-uk.org
+     4 ats-packaging.com   (partner page of a company)
+     4 uknest.org
+     4 recyclemetals.org
+     3 cw-chamber.co.uk
+     2 ajax.co.uk   (partner page of a company)
+     2 altech-uk.com   (partner page of a company)
+     2 cneng.co.uk   (partner page of a company)
+     2 campdenbri.co.uk
+     2 drondickson.com   (partner page of a company)
+     2 coesia.com
+     2 slas.org
+     1 bibus.uk   (partner page of a company)
+rule breaks among the new L3: none
+path length (steps from the seed): {3: 439, 4: 15, 5: 54, 6: 17, 7: 27, 8: 6, 9: 110, 10: 6, 11: 157, 13: 21}
+requests by outcome: [('ok', 10274), ('refused:challenge', 311), ('refused:robots_closed', 150), ('refused:robots_unreachable', 141), ('refused:http_403', 70), ('http_error', 70), ('refused:dead_dns', 46), ('refused:robots', 40)]

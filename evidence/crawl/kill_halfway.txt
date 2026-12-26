@@ -1,0 +1,6 @@
+19:34:21 12,549 pages. Killing 5 processes the hard way: [6680, 20360, 24032, 26052, 39908]
+19:34:22 still alive: []
+19:34:24 12,549 pages saved, 22,049 addresses known, 6,130 still to ask, 152 sites parked
+
+19:34:24 started again
+19:47:22 ended with code 15

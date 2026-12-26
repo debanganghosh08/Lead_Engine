@@ -1,0 +1,51 @@
+{
+ "name": "open-vsx",
+ "page": "https://open-vsx.org/",
+ "owner": "open-vsx.org",
+ "request": {
+  "url": "https://open-vsx.org/api/-/search?size=7&sortBy=relevance&sortOrder=desc",
+  "method": "GET"
+ },
+ "rows": "extensions",
+ "unwrap": null,
+ "fields": {
+  "name": "name",
+  "url": "url",
+  "average_rating": "averageRating",
+  "description": "description",
+  "display_name": "displayName",
+  "download_count": "downloadCount",
+  "download": "files.download",
+  "signature": "files.signature",
+  "sha256": "files.sha256",
+  "namespace": "namespace",
+  "review_count": "reviewCount",
+  "timestamp": "timestamp",
+  "version": "version"
+ },
+ "paging": {
+  "where": "query",
+  "name": "offset",
+  "start": 0,
+  "step": 7,
+  "learned": "tried"
+ },
+ "made": "2026-12-26",
+ "rows_seen_on_page": 1.0,
+ "fixture_rows": 5,
+ "fixture_first": {
+  "name": "pyrefly",
+  "url": "https://open-vsx.org/api/meta/pyrefly",
+  "average_rating": 4.5,
+  "description": "Python autocomplete, typechecking, code navigation and more! Powered by Pyrefly, an open-source language server",
+  "display_name": "Pyrefly - Python Language Tooling",
+  "download_count": 100363852,
+  "download": "https://open-vsx.org/api/meta/pyrefly/alpine-arm64/1.5.9005/file/meta.pyrefly-1.5.9005@alpine-arm64.vsix",
+  "signature": "https://open-vsx.org/api/meta/pyrefly/alpine-arm64/1.5.9005/file/meta.pyrefly-1.5.9005@alpine-arm64.sigzip",
+  "sha256": "https://open-vsx.org/api/meta/pyrefly/alpine-arm64/1.5.9005/file/meta.pyrefly-1.5.9005@alpine-arm64.sha256",
+  "namespace": "meta",
+  "review_count": 8,
+  "timestamp": "2026-12-15T22:31:08.501207Z",
+  "version": "1.5.9005"
+ }
+}

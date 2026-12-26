@@ -1,0 +1,28 @@
+Run grow-kerala-software-1
+  seed https://infopark.in/companies | niche: software | place: Kerala
+  491 requests, 2.1 minutes, 9.5 MB in the last session | stopped: it dried up: 1 ways of searching found fewer than 3 new companies in their last 150 requests and sleep (358 pages left unopened), the others have nothing left to open
+  new companies {'L0': 14, 'L1': 5, 'L2': 25} | on the seed's own list (not counted) {'waiting': 351, 'L0': 5, 'L1': 3, 'L2': 24, 'L3': 24} | same company under two addresses 0
+  hubs:
+       0 new L3,   56 read,  407 first found here | infopark.in                  Leading IT Park                                    | lists companies
+       0 new L3,   26 read,   26 first found here | creditorsbar.org             Home                                               | lists companies
+       0 new L3,    4 read,    4 first found here | ala-mn.org                   Home                                               | lists companies
+       0 new L3,    0 read,    0 first found here | adda.org                     American Design Drafting Association               | open
+       0 new L3,    0 read,    0 first found here | clutch.co                    clutch.co                                          | closed
+       0 new L3,    0 read,    0 first found here | iaccindia.com                Indo American Chamber of Commerce                  | open
+       0 new L3,    0 read,    0 first found here | ncbabuyersguide.com          ncbabuyersguide.com                                | closed
+       0 new L3,    0 read,    0 first found here | noviams.com                  noviams.com                                        | closed
+    (1 more sites were tried and are not hubs)
+  ways of searching:
+      407 new in      3 requests | seed                                          | awake 
+      382 new in     28 requests | open list @ infopark.in                       | awake 
+       26 new in      9 requests | try hub @ companies                           | awake 
+       26 new in      3 requests | open list @ creditorsbar.org                  | awake 
+       14 new in     36 requests | look deeper @ companies                       | awake 
+       10 new in     25 requests | open profile @ infopark.in                    | awake 
+        4 new in     14 requests | open list @ hubs of other trades              | awake 
+        0 new in    196 requests | visit @ infopark.in                           | asleep 0 new companies in its last 150 requests
+        0 new in     48 requests | visit @ partner pages of companies            | awake 
+        0 new in      5 requests | try hub @ hubs                                | awake 
+        0 new in    105 requests | visit @ creditorsbar.org                      | awake 
+        0 new in     14 requests | visit @ hubs of other trades                  | awake 
+  graph: {'Company': 452, 'Contact': 223, 'Hub': 9, 'JobBoard': 1, 'Page': 72, 'Place': 22, 'Query': 1} {'HAS_CONTACT': 223, 'HIRES_ON': 1, 'LINKS_TO': 6, 'LISTED_ON': 439, 'LOCATED_AT': 39, 'PARTNER_OF': 14, 'SAME_AS': 1}

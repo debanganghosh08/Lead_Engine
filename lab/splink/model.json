@@ -1,0 +1,336 @@
+{
+    "link_type": "dedupe_only",
+    "probability_two_random_records_match": 1.786291272485737e-06,
+    "retain_matching_columns": false,
+    "retain_intermediate_calculation_columns": false,
+    "additional_columns_to_retain": [],
+    "sql_dialect": "duckdb",
+    "linker_uid": "mckwv6rw",
+    "em_convergence": 0.0001,
+    "max_iterations": 25,
+    "match_weight_column_prefix": "mw_",
+    "term_frequency_adjustment_column_prefix": "tf_",
+    "comparison_vector_value_column_prefix": "gamma_",
+    "unique_id_column_name": "unique_id",
+    "source_dataset_column_name": "source_dataset",
+    "blocking_rules_to_generate_predictions": [
+        {
+            "blocking_rule": "l.\"phones\" = r.\"phones\"",
+            "sql_dialect": "duckdb",
+            "arrays_to_explode": [
+                "phones"
+            ]
+        },
+        {
+            "blocking_rule": "l.\"dom1\" = r.\"dom1\"",
+            "sql_dialect": "duckdb"
+        },
+        {
+            "blocking_rule": "(l.\"pc\" = r.\"pc\") AND (l.\"nm\" = r.\"nm\")",
+            "sql_dialect": "duckdb"
+        },
+        {
+            "blocking_rule": "(l.\"x1\" = r.\"x1\") AND (l.\"y1\" = r.\"y1\") AND (l.\"rw\" = r.\"rw\")",
+            "sql_dialect": "duckdb",
+            "arrays_to_explode": [
+                "rw"
+            ]
+        },
+        {
+            "blocking_rule": "(l.\"x2\" = r.\"x2\") AND (l.\"y2\" = r.\"y2\") AND (l.\"rw\" = r.\"rw\")",
+            "sql_dialect": "duckdb",
+            "arrays_to_explode": [
+                "rw"
+            ]
+        }
+    ],
+    "comparisons": [
+        {
+            "output_column_name": "name",
+            "comparison_levels": [
+                {
+                    "sql_condition": "\"nm_l\" IS NULL OR \"nm_r\" IS NULL",
+                    "label_for_charts": "nm is NULL",
+                    "fix_m_probability": false,
+                    "fix_u_probability": false,
+                    "is_null_level": true
+                },
+                {
+                    "sql_condition": "\"nm_l\" = \"nm_r\"",
+                    "label_for_charts": "Exact match on nm",
+                    "m_probability": 0.4737879627920867,
+                    "u_probability": 0.00010195487572718121,
+                    "fix_m_probability": false,
+                    "fix_u_probability": false,
+                    "tf_adjustment_column": "nm",
+                    "tf_adjustment_weight": 1.0
+                },
+                {
+                    "sql_condition": "jaro_winkler_similarity(\"nm_l\", \"nm_r\") >= 0.95",
+                    "label_for_charts": "Jaro-Winkler distance of nm >= 0.95",
+                    "m_probability": 0.029014969506575585,
+                    "u_probability": 5.814127332710945e-06,
+                    "fix_m_probability": false,
+                    "fix_u_probability": false
+                },
+                {
+                    "sql_condition": "len(list_intersect(toks_l, toks_r)) >= 0.6 * greatest(len(toks_l), len(toks_r))",
+                    "label_for_charts": "names share 0.6",
+                    "m_probability": 0.06449824431716467,
+                    "u_probability": 0.00015781202760215422,
+                    "fix_m_probability": false,
+                    "fix_u_probability": false
+                },
+                {
+                    "sql_condition": "jaro_winkler_similarity(\"nm_l\", \"nm_r\") >= 0.85",
+                    "label_for_charts": "Jaro-Winkler distance of nm >= 0.85",
+                    "m_probability": 0.04071952196145734,
+                    "u_probability": 0.0004906708173998558,
+                    "fix_m_probability": false,
+                    "fix_u_probability": false
+                },
+                {
+                    "sql_condition": "len(list_intersect(toks_l, toks_r)) >= 0.3 * greatest(len(toks_l), len(toks_r))",
+                    "label_for_charts": "names share 0.3",
+                    "m_probability": 0.1079898971231988,
+                    "u_probability": 0.003077542185646747,
+                    "fix_m_probability": false,
+                    "fix_u_probability": false
+                },
+                {
+                    "sql_condition": "ELSE",
+                    "label_for_charts": "All other comparisons",
+                    "m_probability": 0.28398940429951697,
+                    "u_probability": 0.9961662059662914,
+                    "fix_m_probability": false,
+                    "fix_u_probability": false
+                }
+            ],
+            "comparison_description": "CustomComparison"
+        },
+        {
+            "output_column_name": "phones",
+            "comparison_levels": [
+                {
+                    "sql_condition": "\"phones_l\" IS NULL OR \"phones_r\" IS NULL",
+                    "label_for_charts": "phones is NULL",
+                    "fix_m_probability": false,
+                    "fix_u_probability": false,
+                    "is_null_level": true
+                },
+                {
+                    "sql_condition": "array_length(list_intersect(\"phones_l\", \"phones_r\")) >= 1",
+                    "label_for_charts": "Array intersection size >= 1",
+                    "m_probability": 0.8041500744338026,
+                    "u_probability": 4.639160311983531e-06,
+                    "fix_m_probability": false,
+                    "fix_u_probability": false
+                },
+                {
+                    "sql_condition": "ELSE",
+                    "label_for_charts": "All other comparisons",
+                    "m_probability": 0.39169985113239475,
+                    "u_probability": 0.999995360839688,
+                    "fix_m_probability": false,
+                    "fix_u_probability": false
+                }
+            ],
+            "comparison_description": "ArrayIntersectAtSizes"
+        },
+        {
+            "output_column_name": "dom",
+            "comparison_levels": [
+                {
+                    "sql_condition": "\"dom_l\" IS NULL OR \"dom_r\" IS NULL",
+                    "label_for_charts": "dom is NULL",
+                    "fix_m_probability": false,
+                    "fix_u_probability": false,
+                    "is_null_level": true
+                },
+                {
+                    "sql_condition": "\"dom_l\" = \"dom_r\"",
+                    "label_for_charts": "Exact match on dom",
+                    "m_probability": 0.8274297560436454,
+                    "u_probability": 0.002350044762757386,
+                    "fix_m_probability": false,
+                    "fix_u_probability": false,
+                    "tf_adjustment_column": "dom",
+                    "tf_adjustment_weight": 1.0
+                },
+                {
+                    "sql_condition": "ELSE",
+                    "label_for_charts": "All other comparisons",
+                    "m_probability": 0.17257024395635465,
+                    "u_probability": 0.9976499552372426,
+                    "fix_m_probability": false,
+                    "fix_u_probability": false
+                }
+            ],
+            "comparison_description": "ExactMatch"
+        },
+        {
+            "output_column_name": "lat_lon",
+            "comparison_levels": [
+                {
+                    "sql_condition": "(\"lat_l\" IS NULL OR \"lat_r\" IS NULL) OR (\"lon_l\" IS NULL OR \"lon_r\" IS NULL)",
+                    "label_for_charts": "(lat is NULL) OR (lon is NULL)",
+                    "fix_m_probability": false,
+                    "fix_u_probability": false,
+                    "is_null_level": true
+                },
+                {
+                    "sql_condition": "\n        cast(\n            acos(\n                \n        case\n            when (\n        sin( radians(\"lat_l\") ) * sin( radians(\"lat_r\") ) +\n        cos( radians(\"lat_l\") ) * cos( radians(\"lat_r\") )\n            * cos( radians(\"lon_r\" - \"lon_l\") )\n    ) > 1 then 1\n            when (\n        sin( radians(\"lat_l\") ) * sin( radians(\"lat_r\") ) +\n        cos( radians(\"lat_l\") ) * cos( radians(\"lat_r\") )\n            * cos( radians(\"lon_r\" - \"lon_l\") )\n    ) < -1 then -1\n            else (\n        sin( radians(\"lat_l\") ) * sin( radians(\"lat_r\") ) +\n        cos( radians(\"lat_l\") ) * cos( radians(\"lat_r\") )\n            * cos( radians(\"lon_r\" - \"lon_l\") )\n    )\n        end\n    \n            ) * 6371\n            as float\n        )\n     <= 0.05",
+                    "label_for_charts": "Distance less than 0.05km",
+                    "m_probability": 0.06145033638663218,
+                    "u_probability": 0.00018387640798001048,
+                    "fix_m_probability": false,
+                    "fix_u_probability": false
+                },
+                {
+                    "sql_condition": "\n        cast(\n            acos(\n                \n        case\n            when (\n        sin( radians(\"lat_l\") ) * sin( radians(\"lat_r\") ) +\n        cos( radians(\"lat_l\") ) * cos( radians(\"lat_r\") )\n            * cos( radians(\"lon_r\" - \"lon_l\") )\n    ) > 1 then 1\n            when (\n        sin( radians(\"lat_l\") ) * sin( radians(\"lat_r\") ) +\n        cos( radians(\"lat_l\") ) * cos( radians(\"lat_r\") )\n            * cos( radians(\"lon_r\" - \"lon_l\") )\n    ) < -1 then -1\n            else (\n        sin( radians(\"lat_l\") ) * sin( radians(\"lat_r\") ) +\n        cos( radians(\"lat_l\") ) * cos( radians(\"lat_r\") )\n            * cos( radians(\"lon_r\" - \"lon_l\") )\n    )\n        end\n    \n            ) * 6371\n            as float\n        )\n     <= 0.16",
+                    "label_for_charts": "Distance less than 0.16km",
+                    "m_probability": 0.03487733311173041,
+                    "u_probability": 0.000394826642901863,
+                    "fix_m_probability": false,
+                    "fix_u_probability": false
+                },
+                {
+                    "sql_condition": "\n        cast(\n            acos(\n                \n        case\n            when (\n        sin( radians(\"lat_l\") ) * sin( radians(\"lat_r\") ) +\n        cos( radians(\"lat_l\") ) * cos( radians(\"lat_r\") )\n            * cos( radians(\"lon_r\" - \"lon_l\") )\n    ) > 1 then 1\n            when (\n        sin( radians(\"lat_l\") ) * sin( radians(\"lat_r\") ) +\n        cos( radians(\"lat_l\") ) * cos( radians(\"lat_r\") )\n            * cos( radians(\"lon_r\" - \"lon_l\") )\n    ) < -1 then -1\n            else (\n        sin( radians(\"lat_l\") ) * sin( radians(\"lat_r\") ) +\n        cos( radians(\"lat_l\") ) * cos( radians(\"lat_r\") )\n            * cos( radians(\"lon_r\" - \"lon_l\") )\n    )\n        end\n    \n            ) * 6371\n            as float\n        )\n     <= 0.5",
+                    "label_for_charts": "Distance less than 0.5km",
+                    "m_probability": 0.07276860545211888,
+                    "u_probability": 0.0028844906454287534,
+                    "fix_m_probability": false,
+                    "fix_u_probability": false
+                },
+                {
+                    "sql_condition": "\n        cast(\n            acos(\n                \n        case\n            when (\n        sin( radians(\"lat_l\") ) * sin( radians(\"lat_r\") ) +\n        cos( radians(\"lat_l\") ) * cos( radians(\"lat_r\") )\n            * cos( radians(\"lon_r\" - \"lon_l\") )\n    ) > 1 then 1\n            when (\n        sin( radians(\"lat_l\") ) * sin( radians(\"lat_r\") ) +\n        cos( radians(\"lat_l\") ) * cos( radians(\"lat_r\") )\n            * cos( radians(\"lon_r\" - \"lon_l\") )\n    ) < -1 then -1\n            else (\n        sin( radians(\"lat_l\") ) * sin( radians(\"lat_r\") ) +\n        cos( radians(\"lat_l\") ) * cos( radians(\"lat_r\") )\n            * cos( radians(\"lon_r\" - \"lon_l\") )\n    )\n        end\n    \n            ) * 6371\n            as float\n        )\n     <= 2",
+                    "label_for_charts": "Distance less than 2km",
+                    "m_probability": 0.3695877737602938,
+                    "u_probability": 0.03264313875900346,
+                    "fix_m_probability": false,
+                    "fix_u_probability": false
+                },
+                {
+                    "sql_condition": "\n        cast(\n            acos(\n                \n        case\n            when (\n        sin( radians(\"lat_l\") ) * sin( radians(\"lat_r\") ) +\n        cos( radians(\"lat_l\") ) * cos( radians(\"lat_r\") )\n            * cos( radians(\"lon_r\" - \"lon_l\") )\n    ) > 1 then 1\n            when (\n        sin( radians(\"lat_l\") ) * sin( radians(\"lat_r\") ) +\n        cos( radians(\"lat_l\") ) * cos( radians(\"lat_r\") )\n            * cos( radians(\"lon_r\" - \"lon_l\") )\n    ) < -1 then -1\n            else (\n        sin( radians(\"lat_l\") ) * sin( radians(\"lat_r\") ) +\n        cos( radians(\"lat_l\") ) * cos( radians(\"lat_r\") )\n            * cos( radians(\"lon_r\" - \"lon_l\") )\n    )\n        end\n    \n            ) * 6371\n            as float\n        )\n     <= 10",
+                    "label_for_charts": "Distance less than 10km",
+                    "m_probability": 0.38311901435471796,
+                    "u_probability": 0.39678159882228853,
+                    "fix_m_probability": false,
+                    "fix_u_probability": false
+                },
+                {
+                    "sql_condition": "ELSE",
+                    "label_for_charts": "All other comparisons",
+                    "m_probability": 0.07819693693450688,
+                    "u_probability": 0.5671120687223974,
+                    "fix_m_probability": false,
+                    "fix_u_probability": false
+                }
+            ],
+            "comparison_description": "DistanceInKMAtThresholds"
+        },
+        {
+            "output_column_name": "pc",
+            "comparison_levels": [
+                {
+                    "sql_condition": "\"pc_l\" IS NULL OR \"pc_r\" IS NULL",
+                    "label_for_charts": "pc is NULL",
+                    "fix_m_probability": false,
+                    "fix_u_probability": false,
+                    "is_null_level": true
+                },
+                {
+                    "sql_condition": "\"pc_l\" = \"pc_r\"",
+                    "label_for_charts": "Exact match on pc",
+                    "m_probability": 0.7466648516203364,
+                    "u_probability": 0.014831248330971016,
+                    "fix_m_probability": false,
+                    "fix_u_probability": false
+                },
+                {
+                    "sql_condition": "ELSE",
+                    "label_for_charts": "All other comparisons",
+                    "m_probability": 0.25333514837966364,
+                    "u_probability": 0.985168751669029,
+                    "fix_m_probability": false,
+                    "fix_u_probability": false
+                }
+            ],
+            "comparison_description": "ExactMatch"
+        },
+        {
+            "output_column_name": "address",
+            "comparison_levels": [
+                {
+                    "sql_condition": "\"aw_l\" IS NULL OR \"aw_r\" IS NULL",
+                    "label_for_charts": "aw is NULL",
+                    "fix_m_probability": false,
+                    "fix_u_probability": false,
+                    "is_null_level": true
+                },
+                {
+                    "sql_condition": "len(list_intersect(aw_l, aw_r)) >= 0.8 * least(len(aw_l), len(aw_r))",
+                    "label_for_charts": "addresses share 0.8",
+                    "m_probability": 0.38165959594616755,
+                    "u_probability": 0.0005940095645607853,
+                    "fix_m_probability": false,
+                    "fix_u_probability": false
+                },
+                {
+                    "sql_condition": "len(list_intersect(aw_l, aw_r)) >= 0.5 * least(len(aw_l), len(aw_r))",
+                    "label_for_charts": "addresses share 0.5",
+                    "m_probability": 0.11228356990274524,
+                    "u_probability": 0.03380065441731689,
+                    "fix_m_probability": false,
+                    "fix_u_probability": false
+                },
+                {
+                    "sql_condition": "len(list_intersect(aw_l, aw_r)) >= 0.25 * least(len(aw_l), len(aw_r))",
+                    "label_for_charts": "addresses share 0.25",
+                    "m_probability": 0.21012387554889186,
+                    "u_probability": 0.12286181726654921,
+                    "fix_m_probability": false,
+                    "fix_u_probability": false
+                },
+                {
+                    "sql_condition": "ELSE",
+                    "label_for_charts": "All other comparisons",
+                    "m_probability": 0.2959329586021953,
+                    "u_probability": 0.8427435187515732,
+                    "fix_m_probability": false,
+                    "fix_u_probability": false
+                }
+            ],
+            "comparison_description": "CustomComparison"
+        },
+        {
+            "output_column_name": "money",
+            "comparison_levels": [
+                {
+                    "sql_condition": "\"money_l\" IS NULL OR \"money_r\" IS NULL",
+                    "label_for_charts": "money is NULL",
+                    "fix_m_probability": false,
+                    "fix_u_probability": false,
+                    "is_null_level": true
+                },
+                {
+                    "sql_condition": "\"money_l\" = \"money_r\"",
+                    "label_for_charts": "Exact match on money",
+                    "m_probability": 0.9707243145694735,
+                    "u_probability": 0.8940021071643588,
+                    "fix_m_probability": false,
+                    "fix_u_probability": false
+                },
+                {
+                    "sql_condition": "ELSE",
+                    "label_for_charts": "All other comparisons",
+                    "m_probability": 0.029275685430526464,
+                    "u_probability": 0.10599789283564118,
+                    "fix_m_probability": false,
+                    "fix_u_probability": false
+                }
+            ],
+            "comparison_description": "ExactMatch"
+        }
+    ]
+}

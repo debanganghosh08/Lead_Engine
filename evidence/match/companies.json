@@ -1,0 +1,69 @@
+{
+ "when": "2026-12-26 19:49",
+ "seconds": 128.2,
+ "counts": {
+  "Overture rows on disk, India": {
+   "value": 4969985,
+   "sql": "SELECT count(*) FROM 'data/overture/*/parts/*.parquet' WHERE country = 'IN'"
+  },
+  "Overture rows left out: closed, no name, or taken from AllThePlaces": {
+   "value": {
+    "closed": 102,
+    "from AllThePlaces": 76170
+   },
+   "sql": "SELECT CASE WHEN coalesce(status, '') LIKE '%closed%' THEN 'closed' WHEN trim(coalesce(name, '')) = '' THEN 'no name' ELSE 'from AllThePlaces' END AS why, count(*) FROM 'data/overture/*/parts/*.parquet' WHERE country = 'IN' AND (coalesce(status, '') LIKE '%closed%' OR trim(coalesce(name, '')) = '' OR list_contains(datasets, 'AllThePlaces')) GROUP BY 1"
+  },
+  "rows cleaned and matched": {
+   "value": 5318482,
+   "sql": "SELECT count(*) FROM 'data/match/place_company.parquet'"
+  },
+  "rows by source": {
+   "value": {
+    "ov": 4893713,
+    "lei": 316371,
+    "atp": 108398
+   },
+   "sql": "SELECT src, count(*) FROM 'data/match/place_company.parquet' GROUP BY 1 ORDER BY 2 DESC"
+  },
+  "rows with a phone or a website": {
+   "value": 3850185,
+   "sql": "SELECT count(*) FROM 'data/match/place_company.parquet' WHERE has_phone OR has_website"
+  },
+  "rows with a phone or an own website": {
+   "value": 3818822,
+   "sql": "SELECT count(*) FROM 'data/match/place_company.parquet' WHERE has_phone OR own_domain IS NOT NULL"
+  },
+  "distinct places after SAME_AS links": {
+   "value": 5042064,
+   "sql": "SELECT count(DISTINCT entity) FROM 'data/match/place_company.parquet'"
+  },
+  "distinct companies": {
+   "value": 4180176,
+   "sql": "SELECT count(*) FROM 'data/companies.parquet'"
+  },
+  "distinct companies with an Overture or AllThePlaces row": {
+   "value": 3877165,
+   "sql": "SELECT count(*) FROM 'data/companies.parquet' WHERE sources <> ['lei']"
+  },
+  "distinct companies with an own website": {
+   "value": 817499,
+   "sql": "SELECT count(*) FROM 'data/companies.parquet' WHERE website_kind = 'own'"
+  },
+  "distinct own websites (domains)": {
+   "value": 820393,
+   "sql": "SELECT count(DISTINCT own_domain) FROM 'data/match/place_company.parquet'"
+  },
+  "companies by kind of key": {
+   "value": {
+    "phone": 1836513,
+    "place id": 1526164,
+    "own domain": 817499
+   },
+   "sql": "SELECT CASE WHEN key LIKE 'tel:%' THEN 'phone' WHEN key LIKE 'place:%' THEN 'place id' ELSE 'own domain' END AS k, count(*) FROM 'data/companies.parquet' GROUP BY 1 ORDER BY 2 DESC"
+  },
+  "companies with 2 or more places": {
+   "value": 180697,
+   "sql": "SELECT count(*) FROM 'data/companies.parquet' WHERE places > 1"
+  }
+ }
+}

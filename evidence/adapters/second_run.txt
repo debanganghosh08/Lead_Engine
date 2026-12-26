@@ -1,0 +1,30 @@
+### second run: https://unstop.com/hackathons
+Adapter 'unstop-hackathons' (made 2026-12-26) knows this page. No browser needed.
+  page 1: 18 new rows, 18 in all
+  page 2: 18 new rows, 36 in all
+  page 3: 18 new rows, 54 in all
+  page 4: 18 new rows, 72 in all
+  page 5: 17 new rows, 89 in all
+89 rows in 6s, stopped: page limit
+89 rows, read by: site adapter, no browser
+### second run: https://open-vsx.org/
+Adapter 'open-vsx' (made 2026-12-26) knows this page. No browser needed.
+  page 1: 7 new rows, 7 in all
+  page 2: 7 new rows, 14 in all
+  page 3: 7 new rows, 21 in all
+  page 4: 7 new rows, 28 in all
+  page 5: 7 new rows, 35 in all
+35 rows in 11s, stopped: page limit
+35 rows, read by: site adapter, no browser
+### second run: https://www.commudle.com/communities
+Adapter 'commudle-communities' (made 2026-12-26) knows this page. No browser needed.
+  page 1: 6 new rows, 6 in all
+  page 2: 6 new rows, 12 in all
+  page 3: 6 new rows, 18 in all
+  page 4: 6 new rows, 24 in all
+  page 5: 6 new rows, 30 in all
+  page 6: 6 new rows, 36 in all
+  page 7: 6 new rows, 42 in all
+  page 8: 6 new rows, 48 in all
+48 rows in 11s, stopped: page limit
+48 rows, read by: site adapter, no browser
